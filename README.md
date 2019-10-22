@@ -1,6 +1,6 @@
 # Fiati music font
 
-Fiati is an OpenType music font with fingering diagram/chart for multiple musical instruments. Because mainly wind instruments need those diagrams for teaching and learning, we have decided to call this font _fiati_ ("winds" in Italian, the abbreviation for that instrument category).
+Fiati is an OpenType music font with fingering diagram/chart for multiple musical instruments. Because mainly wind instruments need those diagrams for teaching and learning, we have decided to call this font _fiati_ (plural of "breath" in Italian, a simplified way of calling that instrument category).
 
 ## Introduction
 
@@ -20,4 +20,4 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. [Th
 
 ## Repository Layout
 
-This font repository structure is inspired by [Unified Font Repository v0.3](https://github.com/unified-font-repository/Unified-Font-Repository).
+This font repository structure is inspired by [SIL Font Development](https://silnrsi.github.io/silfontdev/en-US/Repository_Structures.html).
