@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE156" format="2">
-  <advance width="0"/>
   <unicode hex="E156"/>
-  <key>note</key>
-  <string>oboeRHCBananaClosed</string>
   <outline>
     <contour>
       <point x="169" y="117" type="line"/>

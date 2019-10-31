@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE160" format="2">
-  <advance width="0"/>
   <unicode hex="E160"/>
-  <key>note</key>
-  <string>oboeLH1stFingerHalfClosed</string>
   <outline>
     <contour>
       <point x="110" y="823" type="line"/>

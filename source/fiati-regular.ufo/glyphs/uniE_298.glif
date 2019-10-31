@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE298" format="2">
-  <advance width="0"/>
   <unicode hex="E298"/>
-  <key>note</key>
-  <string>saxophoneRHLowCClosed</string>
   <outline>
     <contour>
       <point x="18" y="48" type="line"/>

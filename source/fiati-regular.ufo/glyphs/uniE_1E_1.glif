@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE1E1" format="2">
-  <advance width="0"/>
   <unicode hex="E1E1"/>
-  <key>note</key>
-  <string>bassoonChartThumbsHands</string>
   <outline>
     <contour>
       <point x="310" y="547" type="line"/>

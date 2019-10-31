@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE334" format="2">
-  <advance width="0"/>
   <unicode hex="E334"/>
-  <key>note</key>
-  <string>recorderRH2ndDoubleHoleLeftHalfClosedLeft</string>
   <outline>
     <contour>
       <point x="193" y="91" type="curve"/>

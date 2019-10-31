@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE0C9" format="2">
-  <advance width="0"/>
   <unicode hex="E0C9"/>
-  <key>note</key>
-  <string>clarinetLH3rdFingerHalfClosedRight</string>
   <outline>
     <contour>
       <point x="119" y="589" type="line"/>

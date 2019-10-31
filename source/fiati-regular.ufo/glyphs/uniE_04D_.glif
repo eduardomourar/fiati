@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE04D" format="2">
-  <advance width="0"/>
   <unicode hex="E04D"/>
-  <key>note</key>
-  <string>fluteRHGizmoTrill</string>
   <outline>
     <contour>
       <point x="182" y="-8" type="curve"/>

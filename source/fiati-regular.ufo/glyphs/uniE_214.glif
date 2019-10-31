@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE214" format="2">
-  <advance width="0"/>
   <unicode hex="E214"/>
-  <key>note</key>
-  <string>bassoonLHLowEFlatTrill</string>
   <outline>
     <contour>
       <point x="471" y="592" type="line"/>

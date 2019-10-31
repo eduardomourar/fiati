@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE184" format="2">
-  <advance width="0"/>
   <unicode hex="E184"/>
-  <key>note</key>
-  <string>oboeRHGSharpTrill</string>
   <outline>
     <contour>
       <point x="8" y="337" type="line"/>

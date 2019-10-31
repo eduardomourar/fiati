@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE217" format="2">
-  <advance width="0"/>
   <unicode hex="E217"/>
-  <key>note</key>
-  <string>bassoonRH1stFingerTrill</string>
   <outline>
     <contour>
       <point x="488" y="391" type="curve"/>

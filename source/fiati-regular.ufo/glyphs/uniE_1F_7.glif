@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE1F7" format="2">
-  <advance width="0"/>
   <unicode hex="E1F7"/>
-  <key>note</key>
-  <string>bassoonLTWhisperKeyClosed</string>
   <outline>
     <contour>
       <point x="203" y="660" type="curve"/>

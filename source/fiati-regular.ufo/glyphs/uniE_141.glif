@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE141" format="2">
-  <advance width="0"/>
   <unicode hex="E141"/>
-  <key>note</key>
-  <string>oboeLH3rdOctaveClosed</string>
   <outline>
     <contour>
       <point x="20" y="995" type="line"/>

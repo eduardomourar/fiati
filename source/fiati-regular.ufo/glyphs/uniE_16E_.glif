@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE16E" format="2">
-  <advance width="0"/>
   <unicode hex="E16E"/>
-  <key>note</key>
-  <string>oboeRH2ndFingerQuarterClosedLeft</string>
   <outline>
     <contour>
       <point x="74" y="316" type="line"/>

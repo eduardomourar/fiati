@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE1EA" format="2">
-  <advance width="0"/>
   <unicode hex="E1EA"/>
-  <key>note</key>
-  <string>bassoonRHCSharpTrillClosed</string>
   <outline>
     <contour>
       <point x="447" y="461" type="curve"/>

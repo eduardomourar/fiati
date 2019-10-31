@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE2B3" format="2">
-  <advance width="0"/>
   <unicode hex="E2B3"/>
-  <key>note</key>
-  <string>saxophoneRHFSharpAlternateTrill</string>
   <outline>
     <contour>
       <point x="55" y="115" type="line"/>

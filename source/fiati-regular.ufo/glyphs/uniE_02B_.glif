@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE02B" format="2">
-  <advance width="0"/>
   <unicode hex="E02B"/>
-  <key>note</key>
-  <string>fluteLH2ndFingerHalfClosedRight</string>
   <outline>
     <contour>
       <point x="238" y="827" type="curve"/>

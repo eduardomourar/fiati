@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE023" format="2">
-  <advance width="0"/>
   <unicode hex="E023"/>
-  <key>note</key>
-  <string>fluteRH3rdFingerRingOnly</string>
   <outline>
     <contour>
       <point x="191" y="158" type="curve" smooth="yes"/>

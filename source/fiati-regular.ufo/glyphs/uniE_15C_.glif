@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE15C" format="2">
-  <advance width="0"/>
   <unicode hex="E15C"/>
-  <key>note</key>
-  <string>oboeLH3rdFingerRingOnly</string>
   <outline>
     <contour>
       <point x="93" y="654" type="line"/>

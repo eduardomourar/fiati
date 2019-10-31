@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE321" format="2">
-  <advance width="0"/>
   <unicode hex="E321"/>
-  <key>note</key>
-  <string>recorderLHThumbClosed</string>
   <outline>
     <contour>
       <point x="128" y="1019" type="curve" smooth="yes"/>

@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE140" format="2">
-  <advance width="0"/>
   <unicode hex="E140"/>
-  <key>note</key>
-  <string>oboeChart</string>
   <outline>
     <contour>
       <point x="162" y="961" type="line"/>

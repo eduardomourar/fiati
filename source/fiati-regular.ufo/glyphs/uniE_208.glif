@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE208" format="2">
-  <advance width="0"/>
   <unicode hex="E208"/>
-  <key>note</key>
-  <string>bassoonRH1stFingerQuarterClosed</string>
   <outline>
     <contour>
       <point x="553" y="450" type="line"/>

@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE34A" format="2">
-  <advance width="0"/>
   <unicode hex="E34A"/>
-  <key>note</key>
-  <string>recorderLHThumbQuarterClosedRight</string>
   <outline>
     <contour>
       <point x="97" y="965" type="curve"/>

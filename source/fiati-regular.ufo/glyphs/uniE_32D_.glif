@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uniE32D" format="2">
-  <advance width="0"/>
   <unicode hex="E32D"/>
-  <key>note</key>
-  <string>recorderLH1stFingerHalfClosedLeft</string>
   <outline>
     <contour>
       <point x="250" y="1080" type="curve"/>
