@@ -1,0 +1,22 @@
+version: '3.3'
+services:
+  smith-font:
+    build:
+      context: .
+    image: eduardomourar/smith-font
+    container_name: smith-font
+    command:
+    - /bin/bash
+    # - preflight
+    - -c
+    - |
+      smith configure -vvv
+      smith build -vvv
+      smith test
+      smith ttfcheck
+      smith fontlint
+      cp ./*.txt results/
+      cd ./results
+      zip -R fiati.zip "*.txt" "*.otf" "*.ttf" "*.woff"
+    volumes:
+      - './results:/usr/local/src/results'

@@ -1,5 +1,4 @@
 
-#Mark attachment classes (defined in GDEF, used in lookupflags)
 
 @GDEF_Simple = [\uniE000 \uniE001 \uniE002 \uniE003 \uniE004 \uniE005 \uniE006 
 	\uniE007 \uniE008 \uniE009 \uniE00A \uniE00B \uniE00C \uniE00D \uniE00E \uniE00F 
@@ -54,3 +53,4 @@ table GDEF {
   GlyphClassDef @GDEF_Simple, , , ;
 
 } GDEF;
+
