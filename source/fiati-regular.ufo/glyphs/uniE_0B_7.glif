@@ -3,21 +3,21 @@
   <unicode hex="E0B7"/>
   <outline>
     <contour>
-      <point x="66" y="56" type="line"/>
-      <point x="70" y="56"/>
-      <point x="77" y="58"/>
-      <point x="77" y="62" type="curve" smooth="yes"/>
-      <point x="77" y="76" type="line" smooth="yes"/>
-      <point x="77" y="79"/>
-      <point x="70" y="81"/>
-      <point x="66" y="81" type="curve"/>
-      <point x="60" y="81"/>
-      <point x="53" y="79"/>
-      <point x="53" y="76" type="curve" smooth="yes"/>
-      <point x="53" y="62" type="line" smooth="yes"/>
-      <point x="53" y="58"/>
-      <point x="60" y="56"/>
-      <point x="66" y="56" type="curve"/>
+      <point x="66" y="53" type="line"/>
+      <point x="60" y="53"/>
+      <point x="50" y="55"/>
+      <point x="50" y="62" type="curve" smooth="yes"/>
+      <point x="50" y="76" type="line" smooth="yes"/>
+      <point x="50" y="82"/>
+      <point x="60" y="84"/>
+      <point x="64" y="84" type="curve" smooth="yes"/>
+      <point x="70" y="84"/>
+      <point x="80" y="82"/>
+      <point x="80" y="76" type="curve" smooth="yes"/>
+      <point x="80" y="62" type="line" smooth="yes"/>
+      <point x="80" y="55"/>
+      <point x="70" y="53"/>
+      <point x="66" y="53" type="curve"/>
     </contour>
   </outline>
 </glyph>
