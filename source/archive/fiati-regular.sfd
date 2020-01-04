@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1572567686
-ModificationTime: 1578130383
+ModificationTime: 1578132767
 PfmFamily: 16
 TTFWeight: 400
 TTFWidth: 5
@@ -2065,7 +2065,7 @@ NameList: AGL For New Fonts
 DisplaySize: -128
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 296 8 4
+WinInfo: 336 8 4
 BeginPrivate: 7
 BlueFuzz 1 1
 BlueScale 8 0.039625
@@ -10485,26 +10485,26 @@ GlyphClass: 2
 LayerCount: 2
 Fore
 SplineSet
-16 851 m 257
- 12 851 7 853 4 857 c 256
- 1 860 0 865 0 870 c 256
- 0 871 4 896 13 896 c 256
- 15 896 19 894 21 893 c 257
- 50 883 l 257
- 55 880 57 876 57 872 c 256
- 57 868 55 851 44 851 c 257
- 16 851 l 257
-13 888 m 257
- 12 887 10 884 8 869 c 256
- 8 865 9 863 10 862 c 256
- 12 860 14 859 16 859 c 258
- 16 859 16 859 44 859 c 257
- 45 859 46 861 47 864 c 256
- 49 867 49 871 49 872 c 256
- 49 873 48 875 47 875 c 257
- 19 886 l 257
- 16 886 14 887 13 888 c 257
- 13 888 l 257
+16 851 m 261
+ 12 851 7 853 4 857 c 260
+ 1 860 0 865 0 870 c 260
+ 0 871 4 896 13 896 c 260
+ 15 896 19 894 21 893 c 261
+ 50 883 l 261
+ 55 880 57 876 57 872 c 260
+ 57 868 55 851 44 851 c 261
+ 16 851 l 261
+13 888 m 261
+ 12 887 10 884 8 869 c 260
+ 8 865 9 863 10 862 c 260
+ 12 860 14 859 16 859 c 262
+ 16 859 16 859 44 859 c 261
+ 45 859 46 861 47 864 c 260
+ 49 867 49 871 49 872 c 260
+ 49 873 48 875 47 875 c 261
+ 19 886 l 261
+ 16 886 14 887 13 888 c 261
+ 13 888 l 261
 EndSplineSet
 Validated: 1
 EndChar
@@ -10669,7 +10669,7 @@ GlifName: uniE_28A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
-Flags: HWO
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
@@ -10689,16 +10689,17 @@ GlifName: uniE_28B_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-184 467 m 257
- 123 467 l 257
- 123 483 137 497 154 497 c 256
- 170 497 184 483 184 467 c 257
- 184 467 l 257
+188 467 m 258
+ 188 486 173 501 154 501 c 256
+ 135 501 119 486 119 467 c 258
+ 119 463 l 257
+ 188 463 l 257
+ 188 467 l 258
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE28C
@@ -10707,16 +10708,16 @@ GlifName: uniE_28C_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-185 419 m 257
- 160 419 l 257
- 160 455 l 257
- 185 455 l 257
- 185 419 l 257
+156 415 m 257
+ 189 415 l 257
+ 189 459 l 257
+ 156 459 l 257
+ 156 415 l 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE28D
@@ -10725,16 +10726,16 @@ GlifName: uniE_28D_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-148 419 m 257
- 123 419 l 257
- 123 455 l 257
- 148 455 l 257
- 148 419 l 257
+119 415 m 257
+ 152 415 l 257
+ 152 459 l 257
+ 119 459 l 257
+ 119 415 l 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE28E
@@ -10743,16 +10744,17 @@ GlifName: uniE_28E_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-123 407 m 257
- 184 407 l 257
- 184 391 170 377 154 377 c 256
- 137 377 123 391 123 407 c 257
- 123 407 l 257
+119 407 m 258
+ 119 388 135 373 154 373 c 256
+ 173 373 188 388 188 407 c 258
+ 188 411 l 257
+ 119 411 l 257
+ 119 407 l 258
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE28F
@@ -10761,18 +10763,18 @@ GlifName: uniE_28F_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-27 329 m 257
- 27 322 22 317 15 317 c 257
- 9 317 4 322 4 329 c 257
- 4 354 l 257
- 4 360 9 365 15 365 c 257
- 22 365 27 360 27 354 c 257
- 27 329 l 257
+31 354 m 258
+ 31 362 24 369 15 369 c 256
+ 7 369 0 362 0 354 c 258
+ 0 329 l 258
+ 0 320 7 313 15 313 c 256
+ 24 313 31 320 31 329 c 258
+ 31 354 l 258
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE290
@@ -10781,18 +10783,18 @@ GlifName: uniE_290
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-27 270 m 257
- 27 264 22 259 15 259 c 257
- 9 259 4 264 4 270 c 257
- 4 295 l 257
- 4 301 9 307 15 307 c 257
- 22 307 27 301 27 295 c 257
- 27 270 l 257
+31 295 m 258
+ 31 304 24 311 15 311 c 256
+ 7 311 0 304 0 295 c 258
+ 0 270 l 258
+ 0 261 7 255 15 255 c 256
+ 24 255 31 261 31 270 c 258
+ 31 295 l 258
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE291
@@ -10801,18 +10803,18 @@ GlifName: uniE_291
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-27 211 m 257
- 27 205 22 200 15 200 c 257
- 9 200 4 205 4 211 c 257
- 4 236 l 257
- 4 243 9 248 15 248 c 257
- 22 248 27 243 27 236 c 257
- 27 211 l 257
+31 236 m 258
+ 31 245 24 252 15 252 c 256
+ 7 252 0 245 0 236 c 258
+ 0 211 l 258
+ 0 203 7 196 15 196 c 256
+ 24 196 31 203 31 211 c 258
+ 31 236 l 258
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE292
@@ -10821,18 +10823,18 @@ GlifName: uniE_292
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-55 208 m 257
- 55 203 52 200 48 200 c 257
- 44 200 40 203 40 208 c 257
- 40 269 l 257
- 40 273 44 277 48 277 c 257
- 52 277 55 273 55 269 c 257
- 55 208 l 257
+36 208 m 258
+ 36 201 41 196 48 196 c 256
+ 54 196 59 201 59 208 c 258
+ 59 269 l 258
+ 59 275 54 281 48 281 c 256
+ 41 281 36 275 36 269 c 258
+ 36 208 l 258
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE293
@@ -10841,17 +10843,17 @@ GlifName: uniE_293
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-141 290 m 257
- 141 270 125 253 104 253 c 256
- 84 253 67 270 67 290 c 256
- 67 310 84 327 104 327 c 256
- 125 327 141 310 141 290 c 257
- 141 290 l 257
+104 331 m 257
+ 82 331 63 313 63 290 c 256
+ 63 267 82 249 104 249 c 256
+ 127 249 145 267 145 290 c 256
+ 145 313 127 331 104 331 c 257
+ 104 331 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE294
@@ -10860,17 +10862,17 @@ GlifName: uniE_294
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-141 188 m 257
- 141 168 125 151 104 151 c 256
- 84 151 67 168 67 188 c 256
- 67 208 84 225 104 225 c 256
- 125 225 141 208 141 188 c 257
- 141 188 l 257
+104 229 m 257
+ 82 229 63 211 63 188 c 256
+ 63 165 82 147 104 147 c 256
+ 127 147 145 165 145 188 c 256
+ 145 211 127 229 104 229 c 257
+ 104 229 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE295
@@ -10879,22 +10881,23 @@ GlifName: uniE_295
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-84 136 m 257
- 84 134 73 133 67 132 c 256
- 61 131 59 130 56 121 c 256
- 54 116 50 114 47 114 c 256
- 44 114 41 116 41 120 c 257
- 41 153 l 257
- 41 157 44 159 48 159 c 256
- 51 159 54 157 56 153 c 256
- 59 143 61 142 67 141 c 256
- 73 140 84 139 84 136 c 257
- 84 136 l 257
+37 120 m 258
+ 37 115 42 110 48 110 c 256
+ 52 110 57 113 59 119 c 256
+ 63 128 64 128 68 128 c 257
+ 69 129 71 129 72 129 c 256
+ 82 130 88 131 88 137 c 256
+ 88 142 82 143 72 144 c 257
+ 71 144 69 144 68 145 c 257
+ 64 145 63 145 59 154 c 256
+ 57 161 52 163 48 163 c 256
+ 42 163 37 159 37 153 c 258
+ 37 120 l 258
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE296
@@ -10903,17 +10906,17 @@ GlifName: uniE_296
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-141 86 m 257
- 141 66 125 49 104 49 c 256
- 84 49 67 66 67 86 c 256
- 67 106 84 123 104 123 c 256
- 125 123 141 106 141 86 c 257
- 141 86 l 257
+104 127 m 257
+ 82 127 63 109 63 86 c 256
+ 63 63 82 45 104 45 c 256
+ 127 45 145 63 145 86 c 256
+ 145 109 127 127 104 127 c 257
+ 104 127 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE297
@@ -10985,16 +10988,15 @@ GlifName: uniE_29A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-104 841 m 257
- 84 841 67 824 67 804 c 257
- 141 804 l 257
- 141 824 125 841 104 841 c 257
- 104 841 l 257
+145 804 m 257
+ 145 826 127 845 104 845 c 256
+ 82 845 63 826 63 804 c 257
+ 145 804 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE29B
@@ -11003,16 +11005,15 @@ GlifName: uniE_29B_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-104 692 m 257
- 84 692 67 675 67 655 c 257
- 141 655 l 257
- 141 675 125 692 104 692 c 257
- 104 692 l 257
+145 655 m 257
+ 145 677 127 696 104 696 c 256
+ 82 696 63 677 63 655 c 257
+ 145 655 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE29C
@@ -11021,16 +11022,15 @@ GlifName: uniE_29C_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-104 590 m 257
- 84 590 67 573 67 553 c 257
- 141 553 l 257
- 141 573 125 590 104 590 c 257
- 104 590 l 257
+145 553 m 261
+ 145 575 127 594 104 594 c 256
+ 82 594 63 575 63 553 c 257
+ 145 553 l 261
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE29D
@@ -11039,16 +11039,27 @@ GlifName: uniE_29D_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-104 328 m 257
- 84 328 67 311 67 291 c 257
- 141 291 l 257
- 141 311 125 328 104 328 c 257
- 104 328 l 257
+145 290 m 260
+ 145 313 127 331 104 331 c 257
+ 104 331 l 257
+ 82 331 63 313 63 290 c 260
+ 145 290 l 260
+  Spiro
+    145 290 {
+    139.492 310.834 o
+    124.834 325.492 o
+    104 331 v
+    104 331 v
+    83.6108 325.492 o
+    68.7299 310.834 o
+    63 290 o
+    0 0 z
+  EndSpiro
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE29E
@@ -11057,16 +11068,16 @@ GlifName: uniE_29E_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-104 226 m 257
- 84 226 67 209 67 189 c 257
- 141 189 l 257
- 141 209 125 226 104 226 c 257
- 104 226 l 257
+145 188 m 260
+ 145 211 127 229 104 229 c 257
+ 104 229 l 257
+ 82 229 63 211 63 188 c 260
+ 145 188 l 260
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE29F
@@ -11075,16 +11086,16 @@ GlifName: uniE_29F_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-104 123 m 257
- 84 123 67 106 67 86 c 257
- 141 86 l 257
- 141 106 125 123 104 123 c 257
- 104 123 l 257
+145 86 m 260
+ 145 109 127 127 104 127 c 257
+ 104 127 l 257
+ 82 127 63 109 63 86 c 260
+ 145 86 l 260
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE2A0
