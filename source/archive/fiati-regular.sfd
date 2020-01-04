@@ -21,8 +21,8 @@ FSType: 0
 OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
-CreationTime: 1572557957
-ModificationTime: 1572566048
+CreationTime: 1572567686
+ModificationTime: 1578130383
 PfmFamily: 16
 TTFWeight: 400
 TTFWidth: 5
@@ -63,40 +63,39 @@ PickledDataWithLists: "(dp1
 S'openTypeHheaDescender'
 p2
 I-2012
-sS'openTypeOS2CodePageRanges'
+sS'xHeight'
 p3
-(lp4
-I0
-aI1
-asS'postscriptFullName'
-p5
+I275
+sS'postscriptFullName'
+p4
 S'Fiati Regular'
+p5
+sS'openTypeOS2WeightClass'
 p6
-sS'openTypeNameManufacturer'
-p7
-S'Steinberg Media Technologies GmbH'
-p8
+I400
 sS'openTypeOS2TypoDescender'
-p9
+p7
 I-2012
 sS'capHeight'
-p10
+p8
 I475
 sS'guidelines'
-p11
-(lp12
-(dp13
+p9
+(lp10
+(dp11
 S'y'
 F857.5
 sS'x'
 I500
 sS'angle'
-p14
+p12
 I0
-sasS'openTypeOS2SuperscriptXSize'
+sasS'public.glyphOrder'
+p13
+(lp14
+S'.notdef'
 p15
-I700
-sS'public.postscriptNames'
+asS'public.postscriptNames'
 p16
 (dp17
 S'recorderLH2ndFingerClosed'
@@ -127,9 +126,9 @@ sS'saxophoneRH1stFingerTrill'
 p30
 S'uniE2B1'
 p31
-sS'clarinetLHFTrill'
+sS'oboeLH2ndFingerHalfClosedRight'
 p32
-S'uniE0E2'
+S'uniE166'
 p33
 sS'saxophoneLH3rdFingerClosed'
 p34
@@ -183,1625 +182,1625 @@ sS'recorderRH2ndDoubleHoleRightQuarterClosedLeft'
 p58
 S'uniE349'
 p59
-sS'bassoonLTHighATrill'
+sS'saxophoneRH2ndFingerTrill'
 p60
-S'uniE220'
+S'uniE2B2'
 p61
-sS'clarinetRHFTrill'
+sS'bassoonLTHighATrill'
 p62
-S'uniE0F0'
+S'uniE220'
 p63
-sS'oboeRH2ndFingerQuarterClosedLeft'
+sS'clarinetRHFTrill'
 p64
-S'uniE16E'
+S'uniE0F0'
 p65
-sS'bassoonLHHighEFlatClosed'
+sS'oboeRH2ndFingerQuarterClosedLeft'
 p66
-S'uniE1E4'
+S'uniE16E'
 p67
-sS'clarinetRH3rdSideClosed'
+sS'bassoonLHHighEFlatClosed'
 p68
-S'uniE0B0'
+S'uniE1E4'
 p69
-sS'oboeRH3rdFingerHalfClosedRight'
+sS'clarinetRH3rdSideClosed'
 p70
-S'uniE16A'
+S'uniE0B0'
 p71
-sS'clarinetRegisterTrill'
+sS'oboeRH3rdFingerHalfClosedRight'
 p72
-S'uniE0D9'
+S'uniE16A'
 p73
-sS'bassoonLTHighDClosed'
+sS'clarinetRegisterTrill'
 p74
-S'uniE1F3'
+S'uniE0D9'
 p75
-sS'oboeRH3rdFingerTrill'
+sS'bassoonLTHighDClosed'
 p76
-S'uniE189'
+S'uniE1F3'
 p77
-sS'oboeRH3rdFingerRingOnly'
+sS'oboeRH3rdFingerTrill'
 p78
-S'uniE15F'
+S'uniE189'
 p79
-sS'fluteRH2ndFingerRingOnly'
+sS'oboeRH3rdFingerRingOnly'
 p80
-S'uniE022'
+S'uniE15F'
 p81
-sS'recorderLHThumbClosed'
+sS'fluteRH2ndFingerRingOnly'
 p82
-S'uniE321'
+S'uniE022'
 p83
-sS'clarinetRH3rdFingerQuarterClosedLeft'
+sS'recorderLHThumbClosed'
 p84
-S'uniE0D2'
+S'uniE321'
 p85
-sS'saxophoneLHLowBTrill'
+sS'clarinetRH3rdFingerQuarterClosedLeft'
 p86
-S'uniE2AB'
+S'uniE0D2'
 p87
-sS'fluteRH3rdFingerHalfClosedLeft'
+sS'saxophoneLHLowBTrill'
 p88
-S'uniE029'
+S'uniE2AB'
 p89
-sS'clarinetRegisterClosed'
+sS'fluteRH3rdFingerHalfClosedLeft'
 p90
-S'uniE0A2'
+S'uniE029'
 p91
-sS'clarinetLH2ndFingerHalfClosedRight'
-p92
-S'uniE0C8'
-p93
-sS'clarinetRHGSharpTrill'
-p94
-S'uniE0EE'
-p95
-sS'recorderLH1stFingerQuarterClosedRight'
-p96
-S'uniE34B'
-p97
-sS'clarinetRHBTrill'
-p98
-S'uniE0EB'
-p99
-sS'recorderLH1stFingerTrill'
-p100
-S'uniE355'
-p101
-sS'clarinetRH1stSideClosed'
-p102
-S'uniE0AE'
-p103
-sS'clarinetRHFSharpClosed'
-p104
-S'uniE0B6'
-p105
-sS'clarinetLH1stFingerQuarterClosedRight'
-p106
-S'uniE0D3'
-p107
-sS'fluteRHGizmoClosed'
-p108
-S'uniE017'
-p109
-sS'recorderRH2ndDoubleHoleRightHalfClosedRight'
-p110
-S'uniE33F'
-p111
-sS'fluteRH3rdFingerQuarterClosedRight'
-p112
-S'uniE03B'
-p113
-sS'fluteKingmaDUpLeverClosed'
-p114
-S'uniE01E'
-p115
-sS'fluteBFoot'
-p116
-S'uniE002'
-p117
-sS'oboeLH3rdFingerRingOnly'
-p118
-S'uniE15C'
-p119
-sS'recorderLHThumbHalfClosedLeft'
-p120
-S'uniE32C'
-p121
-sS'oboeRHFTrill'
-p122
-S'uniE188'
-p123
-sS'oboeLH1stFingerHalfClosed'
-p124
-S'uniE160'
-p125
-sS'bassoonLHHighEFlatTrill'
-p126
-S'uniE211'
-p127
-sS'fluteRH1stFingerRingOnly'
-p128
-S'uniE021'
-p129
-sS'bassoonRH1stFingerHalfClosed'
-p130
-S'uniE203'
-p131
-sS'saxophoneRH2ndFingerClosed'
-p132
-S'uniE294'
-p133
-sS'fluteRH2ndFingerTrill'
-p134
-S'uniE046'
-p135
-sS'bassoonRHCSharpTrillClosed'
-p136
-S'uniE1EA'
-p137
-sS'saxophoneLHGSharpTrill'
-p138
-S'uniE2A9'
-p139
-sS'clarinetLH2ndFingerRingOnly'
-p140
-S'uniE0BC'
-p141
-sS'oboeLH2ndFingerQuarterClosedRight'
-p142
-S'uniE170'
-p143
-sS'saxophoneRHBFlatSideTrill'
-p144
-S'uniE2AF'
-p145
-sS'bassoonRHLowGClosed'
-p146
-S'uniE1EF'
-p147
-sS'fluteKingmaDUpLeverTrill'
-p148
-S'uniE054'
-p149
 sS'saxophoneLHGSharpClosed'
-p150
+p92
 S'uniE28B'
-p151
-sS'clarinetRH1stFingerRingOnly'
-p152
-S'uniE0BE'
-p153
-sS'saxophoneLH2ndFingerClosed'
-p154
-S'uniE286'
-p155
-sS'oboeRHLowEFlatKeyClosed'
-p156
-S'uniE159'
-p157
-sS'oboeLH2ndFingerQuarterClosedLeft'
-p158
-S'uniE16B'
-p159
-sS'saxophoneRHHighFSharpClosed'
-p160
-S'uniE292'
-p161
-sS'bassoonLTHighBTrill'
-p162
-S'uniE21F'
-p163
-sS'clarinetRHGSharpClosed'
-p164
-S'uniE0B7'
-p165
-sS'fluteRH3rdFingerClosed'
-p166
-S'uniE012'
-p167
-sS'fluteRHDTrillTrill'
-p168
-S'uniE045'
-p169
-sS'oboeRH2ndFingerHalfClosedRight'
-p170
-S'uniE169'
-p171
-sS'saxophoneLHOctaveClosed'
-p172
-S'uniE282'
-p173
-sS'clarinetLHGSharpClosed'
-p174
-S'uniE0A5'
-p175
-sS'clarinetLH1stFingerHalfClosedRight'
-p176
-S'uniE0C7'
-p177
-sS'bassoonRTLowFSharpClosed'
-p178
-S'uniE1FE'
-p179
-sS'recorderLH2ndFingerHalfClosedRight'
-p180
-S'uniE338'
-p181
-sS'recorderRH1stDoubleHoleRightClosed'
-p182
-S'uniE328'
-p183
-sS'oboeRHFClosed'
-p184
-S'uniE154'
-p185
-sS'fluteRH1stFingerQuarterClosedRight'
-p186
-S'uniE039'
-p187
-sS'oboeLH2ndFingerHalfClosedLeft'
-p188
-S'uniE161'
-p189
-sS'clarinetRHFSharpTrill'
-p190
-S'uniE0ED'
-p191
-sS'fluteRH1stFingerClosed'
-p192
-S'uniE00E'
-p193
-sS'bassoonLH2ndFingerClosed'
-p194
-S'uniE1E5'
-p195
-sS'clarinetChart'
-p196
-S'uniE0A0'
-p197
-sS'bassoonRTAFlatTrill'
-p198
-S'uniE22A'
-p199
-sS'recorderRH1stDoubleHoleLeftTrill'
-p200
-S'uniE35A'
-p201
-sS'oboeLH3rdFingerHalfClosedRight'
-p202
-S'uniE167'
-p203
-sS'recorderRH2ndDoubleHoleLeftHalfClosedRight'
-p204
-S'uniE33E'
-p205
-sS'bassoonChartThumbsHands'
-p206
-S'uniE1E1'
-p207
-sS'clarinetRH3rdFingerQuarterClosedRight'
-p208
-S'uniE0D8'
-p209
-sS'oboeRH1stFingerClosed'
-p210
-S'uniE151'
-p211
-sS'bassoonLH3rdFingerThreeQuartersClosed'
-p212
-S'uniE20C'
-p213
-sS'saxophoneLHBFlatTrill'
-p214
-S'uniE2A3'
-p215
-sS'saxophoneChart'
-p216
-S'uniE280'
-p217
-sS'fluteOpenHoleSystem'
-p218
-S'uniE004'
-p219
-sS'bassoonRHLowFClosed'
-p220
-S'uniE1F0'
-p221
-sS'bassoonLTHighBClosed'
-p222
-S'uniE1F4'
-p223
-sS'clarinetLH1stFingerQuarterClosedLeft'
-p224
-S'uniE0CD'
-p225
-sS'bassoonRHFSharpTrill'
-p226
-S'uniE21C'
-p227
-sS'fluteLH3rdFingerClosed'
-p228
-S'uniE00A'
-p229
-sS'fluteRHCSharpTrillTrill'
-p230
-S'uniE042'
-p231
-sS'recorderRH1stFingerClosed'
-p232
-S'uniE325'
-p233
-sS'recorderRH1stDoubleHoleLeftQuarterClosedLeft'
-p234
-S'uniE346'
-p235
-sS'fluteLH2ndFingerQuarterClosedLeft'
-p236
-S'uniE031'
-p237
-sS'clarinetBassEFlatClosed'
-p238
-S'uniE0BA'
-p239
-sS'clarinetLH3rdFingerTrill'
-p240
-S'uniE0E0'
-p241
-sS'saxophoneLHLowBClosed'
-p242
-S'uniE28D'
-p243
-sS'oboeRH1stFingerRingOnly'
-p244
-S'uniE15D'
-p245
-sS'fluteKingmaBbUpLeverTrill'
-p246
-S'uniE050'
-p247
-sS'oboeLHDTrillTrill'
-p248
-S'uniE17A'
-p249
-sS'fluteRH2ndFingerHalfClosedRight'
-p250
-S'uniE02E'
-p251
-sS'clarinetLH3rdFingerQuarterClosedRight'
-p252
-S'uniE0D5'
-p253
-sS'recorderRH1stFingerHalfClosedLeft'
-p254
-S'uniE330'
-p255
-sS'clarinetRH3rdFingerHalfClosedRight'
-p256
-S'uniE0CC'
-p257
-sS'clarinetRH4thSideTrill'
-p258
-S'uniE0E8'
-p259
-sS'fluteLH3rdFingerQuarterClosedRight'
-p260
-S'uniE038'
-p261
-sS'bassoonLH1stFingerHalfClosed'
-p262
-S'uniE200'
-p263
-sS'saxophoneLH2ndFingerHalfClosed'
-p264
-S'uniE29B'
-p265
-sS'recorderRH1stFingerTrill'
-p266
-S'uniE358'
-p267
-sS'bassoonLH2ndFingerHalfClosed'
-p268
-S'uniE201'
-p269
-sS'bassoonLH1stFingerQuarterClosed'
-p270
-S'uniE205'
-p271
-sS'recorderRH1stFingerQuarterClosedLeft'
-p272
-S'uniE344'
-p273
-sS'fluteRHDSharpTrillTrill'
-p274
-S'uniE047'
-p275
-sS'fluteRHDTrillClosed'
-p276
-S'uniE00F'
-p277
-sS'recorderRH2ndDoubleHoleLeftHalfClosedLeft'
-p278
-S'uniE334'
-p279
-sS'fluteRH3rdFingerTrill'
-p280
-S'uniE048'
-p281
-sS'saxophoneLHFrontFTrill'
-p282
-S'uniE2A1'
-p283
-sS'oboeRH2ndFingerTrill'
-p284
-S'uniE187'
-p285
-sS'oboeRHATrill'
-p286
-S'uniE183'
-p287
-sS'oboeLH1stOctaveTrill'
-p288
-S'uniE176'
-p289
-sS'clarinetLHEFlatClosed'
-p290
-S'uniE0A8'
-p291
-sS'recorderRH2ndDoubleHoleLeftTrill'
-p292
-S'uniE35C'
-p293
-sS'bassoonRHAFlatClosed'
-p294
-S'uniE1F2'
-p295
-sS'fluteRH2ndFingerQuarterClosedRight'
-p296
-S'uniE03A'
-p297
-sS'fluteKingmaGUpLeverTrill'
-p298
-S'uniE052'
-p299
-sS'fluteRHLowBTrill'
-p300
-S'uniE04C'
-p301
-sS'recorderRH1stDoubleHoleRightTrill'
-p302
-S'uniE35B'
-p303
-sS'clarinetRHEClosed'
-p304
-S'uniE0B8'
-p305
-sS'fluteLH1stFingerHalfClosedRight'
-p306
-S'uniE02A'
-p307
-sS'bassoonRTLowEClosed'
-p308
-S'uniE1FD'
-p309
-sS'oboeLH1stOctaveClosed'
-p310
-S'uniE142'
-p311
-sS'oboeLHEFlatClosed'
-p312
-S'uniE14C'
-p313
-sS'saxophoneLH1stFingerTrill'
-p314
-S'uniE2A2'
-p315
-sS'fluteLH1stFingerClosed'
-p316
-S'uniE008'
-p317
-sS'oboeRH3rdFingerClosed'
-p318
-S'uniE155'
-p319
-sS'bassoonRH1stFingerThreeQuartersClosed'
-p320
-S'uniE20D'
-p321
-sS'clarinetRH1stFingerHalfClosedLeft'
-p322
-S'uniE0C4'
-p323
-sS'oboeRH1stFingerQuarterClosedRight'
-p324
-S'uniE172'
-p325
-sS'recorderLH1stFingerQuarterClosedLeft'
-p326
-S'uniE341'
-p327
-sS'bassoonLH3rdFingerQuarterClosed'
-p328
-S'uniE207'
-p329
-sS'fluteLH3rdFingerRingOnly'
-p330
-S'uniE020'
-p331
-sS'fluteLH3rdFingerHalfClosedRight'
-p332
-S'uniE02C'
-p333
-sS'bassoonLH2ndFingerTrill'
-p334
-S'uniE212'
-p335
-sS'clarinetRH2ndSideTrill'
-p336
-S'uniE0E6'
-p337
-sS'bassoonRH2ndFingerQuarterClosed'
-p338
-S'uniE209'
-p339
-sS'clarinetRH2ndSideClosed'
-p340
-S'uniE0AF'
-p341
-sS'bassoonLTWhisperKeyClosed'
-p342
-S'uniE1F7'
-p343
-sS'fluteKingmaBUpLeverClosed'
-p344
-S'uniE01B'
-p345
-sS'saxophoneLH3rdFingerTrill'
-p346
-S'uniE2A5'
-p347
-sS'saxophoneLHLowCSharpTrill'
-p348
-S'uniE2AA'
-p349
-sS'recorderRH2ndFingerHalfClosedLeft'
-p350
-S'uniE331'
-p351
-sS'bassoonLTLowBFlatClosed'
-p352
-S'uniE1F8'
-p353
-sS'bassoonLH1stFingerTrill'
-p354
-S'uniE210'
-p355
-sS'clarinetRH1stFingerHalfClosedRight'
-p356
-S'uniE0CA'
-p357
-sS'fluteKingmaGUpLeverClosed'
-p358
-S'uniE01C'
-p359
-sS'fluteRHBFlatTrillClosed'
-p360
-S'uniE00D'
-p361
-sS'clarinetRH2ndFingerTrill'
-p362
-S'uniE0EA'
-p363
-sS'fluteRHBFlatTrillTrill'
-p364
-S'uniE043'
-p365
-sS'saxophoneRHCSideClosed'
-p366
-S'uniE290'
-p367
-sS'oboeRH3rdFingerQuarterClosedRight'
-p368
-S'uniE174'
-p369
-sS'fluteRHDSharpTrillClosed'
-p370
-S'uniE011'
-p371
-sS'oboeRH1stFingerTrill'
-p372
-S'uniE185'
-p373
-sS'saxophoneBaritoneLHLowAClosed'
-p374
-S'uniE299'
-p375
-sS'clarinetRH2ndFingerQuarterClosedLeft'
-p376
-S'uniE0D1'
-p377
-sS'clarinetRH4thSideClosed'
-p378
-S'uniE0B1'
-p379
-sS'recorderRH2ndFingerTrill'
-p380
-S'uniE359'
-p381
-sS'fluteKingmaAuxCSharpTrillClosed'
-p382
-S'uniE019'
-p383
-sS'fluteLH1stFingerQuarterClosedRight'
-p384
-S'uniE036'
-p385
-sS'bassoonRHCSharpTrillTrill'
-p386
-S'uniE216'
-p387
-sS'oboeLHLowBClosed'
-p388
-S'uniE14B'
-p389
-sS'oboeLH3rdFingerQuarterClosedRight'
-p390
-S'uniE171'
-p391
-sS'clarinetLHGSharpAltTrill'
-p392
-S'uniE0E3'
-p393
-sS'recorderChart'
-p394
-S'uniE320'
-p395
-sS'bassoonLH3rdFingerRingTrill'
-p396
-S'uniE213'
-p397
-sS'oboeLH3rdFingerTrill'
-p398
-S'uniE17D'
-p399
-sS'fluteKingmaCUpLeverClosed'
-p400
-S'uniE018'
-p401
-sS'oboeLHLowBFlatTrill'
-p402
-S'uniE182'
-p403
-sS'fluteLH1stFingerQuarterClosedLeft'
-p404
-S'uniE030'
-p405
-sS'fluteKingmaFSharpBarTrill'
-p406
-S'uniE053'
-p407
-sS'saxophoneLHBFlatClosed'
-p408
-S'uniE285'
-p409
-sS'clarinetRHBClosed'
-p410
-S'uniE0B4'
-p411
-sS'recorderRH1stFingerQuarterClosedRight'
-p412
-S'uniE34E'
-p413
-sS'fluteRH1stFingerHalfClosedLeft'
-p414
-S'uniE027'
-p415
-sS'recorderRH2ndDoubleHoleLeftClosed'
-p416
-S'uniE329'
-p417
-sS'recorderLH3rdFingerQuarterClosedLeft'
-p418
-S'uniE343'
-p419
-sS'bassoonLHHighETrill'
-p420
-S'uniE20F'
-p421
-sS'bassoonLTLowCClosed'
-p422
-S'uniE1FA'
-p423
-sS'bassoonRH2ndFingerTrill'
-p424
-S'uniE218'
-p425
-sS'clarinetRH3rdFingerHalfClosedLeft'
-p426
-S'uniE0C6'
-p427
-sS'recorderLHThumbTrill'
-p428
-S'uniE354'
-p429
-sS'fluteRH2ndFingerQuarterClosedLeft'
-p430
-S'uniE034'
-p431
-sS'bassoonRH2ndFingerRingClosed'
-p432
-S'uniE1EC'
-p433
-sS'recorderRH2ndDoubleHoleLeftQuarterClosedLeft'
-p434
-S'uniE348'
-p435
-sS'fluteRHEFlatPaddleClosed'
-p436
-S'uniE013'
-p437
-sS'clarinetLHGSharpAltClosed'
-p438
-S'uniE0AC'
-p439
-sS'saxophoneRH3rdFingerTrill'
-p440
-S'uniE2B4'
-p441
-sS'bassoonRH2ndFingerClosed'
-p442
-S'uniE1ED'
-p443
-sS'oboeLH2ndFingerHalfClosedRight'
-p444
-S'uniE166'
-p445
-sS'clarinetRHETrill'
-p446
-S'uniE0EF'
-p447
-sS'saxophoneLH1stFingerHalfClosed'
-p448
-S'uniE29A'
-p449
-sS'fluteChart'
-p450
-S'uniE000'
-p451
-sS'recorderLH2ndFingerHalfClosedLeft'
-p452
-S'uniE32E'
-p453
-sS'fluteLH2ndFingerTrill'
-p454
-S'uniE03F'
-p455
-sS'fluteRHLowBClosed'
-p456
-S'uniE016'
-p457
-sS'fluteRH3rdFingerQuarterClosedLeft'
-p458
-S'uniE035'
-p459
-sS'clarinetRH3rdSideTrill'
-p460
-S'uniE0E7'
-p461
-sS'recorderLH2ndFingerQuarterClosedLeft'
-p462
-S'uniE342'
-p463
-sS'bassoonLTLowDTrill'
-p464
-S'uniE226'
-p465
+p93
+sS'clarinetLH2ndFingerHalfClosedRight'
+p94
+S'uniE0C8'
+p95
+sS'clarinetRHGSharpTrill'
+p96
+S'uniE0EE'
+p97
+sS'recorderLH1stFingerQuarterClosedRight'
+p98
+S'uniE34B'
+p99
+sS'clarinetRHBTrill'
+p100
+S'uniE0EB'
+p101
+sS'recorderLH1stFingerTrill'
+p102
+S'uniE355'
+p103
+sS'saxophoneBaritoneLHLowAOpen'
+p104
+S'uniE281'
+p105
+sS'clarinetRH1stSideClosed'
+p106
+S'uniE0AE'
+p107
+sS'clarinetRHFSharpClosed'
+p108
+S'uniE0B6'
+p109
+sS'clarinetLH1stFingerQuarterClosedRight'
+p110
+S'uniE0D3'
+p111
+sS'fluteRHGizmoClosed'
+p112
+S'uniE017'
+p113
+sS'recorderRH2ndDoubleHoleRightHalfClosedRight'
+p114
+S'uniE33F'
+p115
+sS'fluteRH3rdFingerQuarterClosedRight'
+p116
+S'uniE03B'
+p117
+sS'fluteKingmaDUpLeverClosed'
+p118
+S'uniE01E'
+p119
+sS'fluteBFoot'
+p120
+S'uniE002'
+p121
+sS'oboeLH3rdFingerRingOnly'
+p122
+S'uniE15C'
+p123
+sS'recorderLHThumbHalfClosedLeft'
+p124
+S'uniE32C'
+p125
+sS'oboeRHFTrill'
+p126
+S'uniE188'
+p127
+sS'oboeLH1stFingerHalfClosed'
+p128
+S'uniE160'
+p129
+sS'bassoonLHHighEFlatTrill'
+p130
+S'uniE211'
+p131
+sS'fluteRH1stFingerRingOnly'
+p132
+S'uniE021'
+p133
+sS'bassoonRH1stFingerHalfClosed'
+p134
+S'uniE203'
+p135
+sS'saxophoneRH2ndFingerClosed'
+p136
+S'uniE294'
+p137
+sS'fluteRH2ndFingerTrill'
+p138
+S'uniE046'
+p139
+sS'bassoonRHCSharpTrillClosed'
+p140
+S'uniE1EA'
+p141
+sS'saxophoneLHGSharpTrill'
+p142
+S'uniE2A9'
+p143
+sS'clarinetLH2ndFingerRingOnly'
+p144
+S'uniE0BC'
+p145
+sS'oboeLH2ndFingerQuarterClosedRight'
+p146
+S'uniE170'
+p147
+sS'saxophoneRHBFlatSideTrill'
+p148
+S'uniE2AF'
+p149
 sS'saxophoneLHFrontFClosed'
-p466
+p150
 S'uniE283'
-p467
-sS'saxophoneRH3rdFingerClosed'
-p468
-S'uniE296'
-p469
-sS'clarinetLHGSharpTrill'
-p470
-S'uniE0DC'
-p471
-sS'recorderLH2ndFingerTrill'
-p472
-S'uniE356'
-p473
-sS'clarinetRH1stSideTrill'
-p474
-S'uniE0E5'
-p475
-sS'clarinetRH2ndFingerRingOnly'
-p476
-S'uniE0BF'
-p477
-sS'recorderRH2ndFingerQuarterClosedLeft'
-p478
-S'uniE345'
-p479
-sS'oboeLH1stFingerRingOnly'
-p480
-S'uniE15A'
-p481
-sS'clarinetLH2ndFingerTrill'
-p482
-S'uniE0DE'
-p483
-sS'bassoonLH1stFingerClosed'
-p484
-S'uniE1E3'
-p485
-sS'saxophoneLH2ndFingerTrill'
-p486
-S'uniE2A4'
-p487
-sS'oboeRH1stFingerQuarterClosedLeft'
-p488
-S'uniE16D'
-p489
-sS'oboeRH3rdFingerQuarterClosedLeft'
-p490
-S'uniE16F'
-p491
-sS'saxophoneLHEFlatPalmClosed'
-p492
-S'uniE288'
-p493
-sS'clarinetLH3rdFingerQuarterClosedLeft'
-p494
-S'uniE0CF'
-p495
-sS'recorderRH1stDoubleHoleRightHalfClosedLeft'
-p496
-S'uniE333'
-p497
-sS'bassoonRH1stFingerQuarterClosed'
-p498
-S'uniE208'
-p499
-sS'oboeLH3rdFingerHalfClosedLeft'
-p500
-S'uniE162'
-p501
-sS'fluteRHGizmoTrill'
-p502
-S'uniE04D'
-p503
-sS'fluteLH2ndFingerQuarterClosedRight'
-p504
-S'uniE037'
-p505
-sS'recorderRH2ndDoubleHoleRightClosed'
-p506
-S'uniE32A'
-p507
-sS'fluteKingmaAuxCSharpTrillTrill'
-p508
-S'uniE04F'
-p509
-sS'fluteRHCSharpTrill'
-p510
-S'uniE003'
-p511
-sS'bassoonLH1stFingerThreeQuartersClosed'
-p512
-S'uniE20A'
-p513
-sS'bassoonRTLowFSharpTrill'
-p514
-S'uniE229'
-p515
-sS'oboeRH1stFingerHalfClosedLeft'
-p516
-S'uniE163'
-p517
-sS'bassoonRH2ndFingerHalfClosed'
-p518
-S'uniE204'
-p519
-sS'recorderRH2ndFingerQuarterClosedRight'
-p520
-S'uniE34F'
-p521
-sS'oboeLHLowBTrill'
-p522
-S'uniE17F'
-p523
-sS'oboeLHBTrillClosed'
-p524
-S'uniE145'
-p525
-sS'fluteRHEFlatPaddleTrill'
-p526
-S'uniE049'
-p527
-sS'oboeLH1stFingerTrill'
-p528
-S'uniE177'
-p529
-sS'clarinetLH1stFingerTrill'
-p530
-S'uniE0DD'
-p531
-sS'saxophoneRHBFlatSideClosed'
-p532
-S'uniE291'
-p533
-sS'recorderRH1stDoubleHoleLeftHalfClosedRight'
-p534
-S'uniE33C'
-p535
-sS'oboeLH2ndOctaveClosed'
-p536
-S'uniE144'
-p537
-sS'recorderLHThumbHalfClosedRight'
-p538
-S'uniE336'
-p539
-sS'oboeRHDTrillClosed'
-p540
-S'uniE152'
-p541
-sS'fluteRH3rdFingerHalfClosedRight'
-p542
-S'uniE02F'
-p543
-sS'fluteKingmaSystem'
-p544
-S'uniE005'
-p545
-sS'fluteLH3rdFingerHalfClosedLeft'
-p546
-S'uniE026'
-p547
-sS'oboeRHLowCTrill'
-p548
-S'uniE18B'
-p549
-sS'oboeLH2ndOctaveTrill'
-p550
-S'uniE178'
-p551
-sS'bassoonChart'
-p552
-S'uniE1E0'
-p553
+p151
+sS'fluteKingmaDUpLeverTrill'
+p152
+S'uniE054'
+p153
+sS'clarinetRegisterClosed'
+p154
+S'uniE0A2'
+p155
+sS'clarinetRH1stFingerRingOnly'
+p156
+S'uniE0BE'
+p157
+sS'oboeRHLowEFlatKeyClosed'
+p158
+S'uniE159'
+p159
+sS'oboeLH2ndFingerQuarterClosedLeft'
+p160
+S'uniE16B'
+p161
+sS'saxophoneRHHighFSharpClosed'
+p162
+S'uniE292'
+p163
+sS'bassoonLTHighBTrill'
+p164
+S'uniE21F'
+p165
+sS'clarinetRHGSharpClosed'
+p166
+S'uniE0B7'
+p167
+sS'fluteRH3rdFingerClosed'
+p168
+S'uniE012'
+p169
+sS'recorderRH1stFingerHalfClosedRight'
+p170
+S'uniE33A'
+p171
+sS'fluteRHDTrillTrill'
+p172
+S'uniE045'
+p173
+sS'oboeRH2ndFingerHalfClosedRight'
+p174
+S'uniE169'
+p175
+sS'saxophoneLHOctaveClosed'
+p176
+S'uniE282'
+p177
+sS'clarinetLHGSharpClosed'
+p178
+S'uniE0A5'
+p179
+sS'clarinetLH1stFingerHalfClosedRight'
+p180
+S'uniE0C7'
+p181
+sS'bassoonRTLowFSharpClosed'
+p182
+S'uniE1FE'
+p183
+sS'recorderLH2ndFingerHalfClosedRight'
+p184
+S'uniE338'
+p185
+sS'oboeRH1stFingerRingOnly'
+p186
+S'uniE15D'
+p187
+sS'oboeRHFClosed'
+p188
+S'uniE154'
+p189
+sS'clarinetRH3rdFingerHalfClosedRight'
+p190
+S'uniE0CC'
+p191
+sS'oboeLH2ndFingerHalfClosedLeft'
+p192
+S'uniE161'
+p193
+sS'clarinetRHFSharpTrill'
+p194
+S'uniE0ED'
+p195
+sS'fluteRH1stFingerClosed'
+p196
+S'uniE00E'
+p197
+sS'bassoonLH2ndFingerClosed'
+p198
+S'uniE1E5'
+p199
+sS'clarinetChart'
+p200
+S'uniE0A0'
+p201
+sS'bassoonRTAFlatTrill'
+p202
+S'uniE22A'
+p203
+sS'recorderRH1stDoubleHoleLeftTrill'
+p204
+S'uniE35A'
+p205
+sS'recorderRH2ndDoubleHoleLeftHalfClosedRight'
+p206
+S'uniE33E'
+p207
+sS'clarinetRH3rdFingerHalfClosedLeft'
+p208
+S'uniE0C6'
+p209
+sS'clarinetRH3rdFingerQuarterClosedRight'
+p210
+S'uniE0D8'
+p211
+sS'oboeRH1stFingerClosed'
+p212
+S'uniE151'
+p213
+sS'bassoonLH3rdFingerThreeQuartersClosed'
+p214
+S'uniE20C'
+p215
+sS'saxophoneLHBFlatTrill'
+p216
+S'uniE2A3'
+p217
+sS'bassoonLH2ndFingerTrill'
+p218
+S'uniE212'
+p219
+sS'fluteOpenHoleSystem'
+p220
+S'uniE004'
+p221
+sS'bassoonRHLowFClosed'
+p222
+S'uniE1F0'
+p223
+sS'bassoonLTHighBClosed'
+p224
+S'uniE1F4'
+p225
+sS'clarinetLH1stFingerQuarterClosedLeft'
+p226
+S'uniE0CD'
+p227
+sS'saxophoneLH2ndFingerClosed'
+p228
+S'uniE286'
+p229
+sS'fluteLH3rdFingerClosed'
+p230
+S'uniE00A'
+p231
+sS'fluteRHCSharpTrillTrill'
+p232
+S'uniE042'
+p233
+sS'recorderRH1stFingerClosed'
+p234
+S'uniE325'
+p235
+sS'recorderRH1stDoubleHoleLeftQuarterClosedLeft'
+p236
+S'uniE346'
+p237
+sS'fluteLH2ndFingerQuarterClosedLeft'
+p238
+S'uniE031'
+p239
+sS'clarinetBassEFlatClosed'
+p240
+S'uniE0BA'
+p241
+sS'clarinetLH3rdFingerTrill'
+p242
+S'uniE0E0'
+p243
+sS'saxophoneLHLowBClosed'
+p244
+S'uniE28D'
+p245
+sS'recorderRH1stDoubleHoleRightClosed'
+p246
+S'uniE328'
+p247
+sS'fluteKingmaBbUpLeverTrill'
+p248
+S'uniE050'
+p249
+sS'oboeLHDTrillTrill'
+p250
+S'uniE17A'
+p251
+sS'fluteRH2ndFingerHalfClosedRight'
+p252
+S'uniE02E'
+p253
+sS'clarinetLH3rdFingerQuarterClosedRight'
+p254
+S'uniE0D5'
+p255
+sS'recorderRH1stFingerHalfClosedLeft'
+p256
+S'uniE330'
+p257
+sS'fluteRH1stFingerQuarterClosedRight'
+p258
+S'uniE039'
+p259
+sS'clarinetRH4thSideTrill'
+p260
+S'uniE0E8'
+p261
+sS'fluteLH3rdFingerQuarterClosedRight'
+p262
+S'uniE038'
+p263
+sS'bassoonLH1stFingerHalfClosed'
+p264
+S'uniE200'
+p265
+sS'saxophoneLH2ndFingerHalfClosed'
+p266
+S'uniE29B'
+p267
+sS'recorderRH1stFingerTrill'
+p268
+S'uniE358'
+p269
+sS'bassoonLH2ndFingerHalfClosed'
+p270
+S'uniE201'
+p271
+sS'bassoonLH1stFingerQuarterClosed'
+p272
+S'uniE205'
+p273
+sS'recorderRH1stFingerQuarterClosedLeft'
+p274
+S'uniE344'
+p275
+sS'fluteRHDSharpTrillTrill'
+p276
+S'uniE047'
+p277
+sS'fluteRHDTrillClosed'
+p278
+S'uniE00F'
+p279
+sS'recorderRH2ndDoubleHoleLeftHalfClosedLeft'
+p280
+S'uniE334'
+p281
+sS'fluteRH3rdFingerTrill'
+p282
+S'uniE048'
+p283
+sS'saxophoneLHFrontFTrill'
+p284
+S'uniE2A1'
+p285
+sS'oboeRH2ndFingerTrill'
+p286
+S'uniE187'
+p287
+sS'oboeRHATrill'
+p288
+S'uniE183'
+p289
+sS'oboeLH1stOctaveTrill'
+p290
+S'uniE176'
+p291
+sS'clarinetLHEFlatClosed'
+p292
+S'uniE0A8'
+p293
+sS'recorderRH2ndDoubleHoleLeftTrill'
+p294
+S'uniE35C'
+p295
+sS'bassoonRHAFlatClosed'
+p296
+S'uniE1F2'
+p297
+sS'fluteRH2ndFingerQuarterClosedRight'
+p298
+S'uniE03A'
+p299
+sS'fluteKingmaGUpLeverTrill'
+p300
+S'uniE052'
+p301
+sS'fluteRHLowBTrill'
+p302
+S'uniE04C'
+p303
+sS'recorderRH1stDoubleHoleRightTrill'
+p304
+S'uniE35B'
+p305
+sS'clarinetRHEClosed'
+p306
+S'uniE0B8'
+p307
+sS'fluteLH1stFingerHalfClosedRight'
+p308
+S'uniE02A'
+p309
+sS'bassoonRTLowEClosed'
+p310
+S'uniE1FD'
+p311
+sS'oboeLH1stOctaveClosed'
+p312
+S'uniE142'
+p313
+sS'oboeLHEFlatClosed'
+p314
+S'uniE14C'
+p315
+sS'saxophoneLH1stFingerTrill'
+p316
+S'uniE2A2'
+p317
+sS'fluteLH1stFingerClosed'
+p318
+S'uniE008'
+p319
+sS'oboeRH3rdFingerClosed'
+p320
+S'uniE155'
+p321
+sS'bassoonRH1stFingerThreeQuartersClosed'
+p322
+S'uniE20D'
+p323
+sS'clarinetRH1stFingerHalfClosedLeft'
+p324
+S'uniE0C4'
+p325
+sS'oboeRH1stFingerQuarterClosedRight'
+p326
+S'uniE172'
+p327
+sS'recorderLH1stFingerQuarterClosedLeft'
+p328
+S'uniE341'
+p329
+sS'bassoonLH3rdFingerQuarterClosed'
+p330
+S'uniE207'
+p331
+sS'fluteLH3rdFingerRingOnly'
+p332
+S'uniE020'
+p333
+sS'fluteLH3rdFingerHalfClosedRight'
+p334
+S'uniE02C'
+p335
 sS'bassoonLHLowEFlatClosed'
-p554
+p336
 S'uniE1E8'
+p337
+sS'clarinetRH2ndSideTrill'
+p338
+S'uniE0E6'
+p339
+sS'bassoonRH2ndFingerQuarterClosed'
+p340
+S'uniE209'
+p341
+sS'clarinetRH2ndSideClosed'
+p342
+S'uniE0AF'
+p343
+sS'bassoonLTWhisperKeyClosed'
+p344
+S'uniE1F7'
+p345
+sS'fluteKingmaBUpLeverClosed'
+p346
+S'uniE01B'
+p347
+sS'saxophoneLH3rdFingerTrill'
+p348
+S'uniE2A5'
+p349
+sS'saxophoneLHLowCSharpTrill'
+p350
+S'uniE2AA'
+p351
+sS'recorderRH2ndFingerHalfClosedLeft'
+p352
+S'uniE331'
+p353
+sS'bassoonLTLowBFlatClosed'
+p354
+S'uniE1F8'
+p355
+sS'bassoonLH1stFingerTrill'
+p356
+S'uniE210'
+p357
+sS'clarinetRH1stFingerHalfClosedRight'
+p358
+S'uniE0CA'
+p359
+sS'fluteKingmaGUpLeverClosed'
+p360
+S'uniE01C'
+p361
+sS'fluteRHBFlatTrillClosed'
+p362
+S'uniE00D'
+p363
+sS'clarinetRH2ndFingerTrill'
+p364
+S'uniE0EA'
+p365
+sS'fluteRHBFlatTrillTrill'
+p366
+S'uniE043'
+p367
+sS'saxophoneRHCSideClosed'
+p368
+S'uniE290'
+p369
+sS'oboeRH3rdFingerQuarterClosedRight'
+p370
+S'uniE174'
+p371
+sS'recorderRH2ndDoubleHoleRightClosed'
+p372
+S'uniE32A'
+p373
+sS'oboeRH1stFingerTrill'
+p374
+S'uniE185'
+p375
+sS'saxophoneBaritoneLHLowAClosed'
+p376
+S'uniE299'
+p377
+sS'clarinetRH2ndFingerQuarterClosedLeft'
+p378
+S'uniE0D1'
+p379
+sS'fluteRHLowCSharpTrill'
+p380
+S'uniE04A'
+p381
+sS'fluteRHCSharpTrill'
+p382
+S'uniE003'
+p383
+sS'recorderRH2ndFingerTrill'
+p384
+S'uniE359'
+p385
+sS'fluteKingmaAuxCSharpTrillClosed'
+p386
+S'uniE019'
+p387
+sS'fluteLH1stFingerQuarterClosedRight'
+p388
+S'uniE036'
+p389
+sS'fluteLHThumbBClosed'
+p390
+S'uniE007'
+p391
+sS'oboeRHCBananaTrill'
+p392
+S'uniE18A'
+p393
+sS'clarinetLHGSharpAltTrill'
+p394
+S'uniE0E3'
+p395
+sS'recorderChart'
+p396
+S'uniE320'
+p397
+sS'bassoonLH3rdFingerRingTrill'
+p398
+S'uniE213'
+p399
+sS'oboeLH3rdFingerTrill'
+p400
+S'uniE17D'
+p401
+sS'fluteKingmaCUpLeverClosed'
+p402
+S'uniE018'
+p403
+sS'bassoonRHFSharpClosed'
+p404
+S'uniE1F1'
+p405
+sS'saxophoneChart'
+p406
+S'uniE280'
+p407
+sS'fluteLH1stFingerQuarterClosedLeft'
+p408
+S'uniE030'
+p409
+sS'fluteKingmaFSharpBarTrill'
+p410
+S'uniE053'
+p411
+sS'saxophoneLHBFlatClosed'
+p412
+S'uniE285'
+p413
+sS'clarinetRHBClosed'
+p414
+S'uniE0B4'
+p415
+sS'recorderRH1stFingerQuarterClosedRight'
+p416
+S'uniE34E'
+p417
+sS'fluteRH1stFingerHalfClosedLeft'
+p418
+S'uniE027'
+p419
+sS'recorderRH2ndDoubleHoleLeftClosed'
+p420
+S'uniE329'
+p421
+sS'recorderLH3rdFingerQuarterClosedLeft'
+p422
+S'uniE343'
+p423
+sS'bassoonLHHighETrill'
+p424
+S'uniE20F'
+p425
+sS'bassoonLTLowCClosed'
+p426
+S'uniE1FA'
+p427
+sS'bassoonRH2ndFingerTrill'
+p428
+S'uniE218'
+p429
+sS'recorderLHThumbTrill'
+p430
+S'uniE354'
+p431
+sS'fluteRH2ndFingerQuarterClosedLeft'
+p432
+S'uniE034'
+p433
+sS'bassoonRH2ndFingerRingClosed'
+p434
+S'uniE1EC'
+p435
+sS'recorderRH2ndDoubleHoleLeftQuarterClosedLeft'
+p436
+S'uniE348'
+p437
+sS'fluteRHEFlatPaddleClosed'
+p438
+S'uniE013'
+p439
+sS'clarinetLHGSharpAltClosed'
+p440
+S'uniE0AC'
+p441
+sS'saxophoneRH3rdFingerTrill'
+p442
+S'uniE2B4'
+p443
+sS'bassoonRH2ndFingerClosed'
+p444
+S'uniE1ED'
+p445
+sS'clarinetLHFTrill'
+p446
+S'uniE0E2'
+p447
+sS'clarinetRHETrill'
+p448
+S'uniE0EF'
+p449
+sS'saxophoneLH1stFingerHalfClosed'
+p450
+S'uniE29A'
+p451
+sS'fluteChart'
+p452
+S'uniE000'
+p453
+sS'recorderLH2ndFingerHalfClosedLeft'
+p454
+S'uniE32E'
+p455
+sS'fluteLH2ndFingerTrill'
+p456
+S'uniE03F'
+p457
+sS'fluteRHLowBClosed'
+p458
+S'uniE016'
+p459
+sS'fluteRH3rdFingerQuarterClosedLeft'
+p460
+S'uniE035'
+p461
+sS'clarinetRH3rdSideTrill'
+p462
+S'uniE0E7'
+p463
+sS'recorderLH2ndFingerQuarterClosedLeft'
+p464
+S'uniE342'
+p465
+sS'bassoonLTLowDTrill'
+p466
+S'uniE226'
+p467
+sS'bassoonRHLowGClosed'
+p468
+S'uniE1EF'
+p469
+sS'saxophoneRH3rdFingerClosed'
+p470
+S'uniE296'
+p471
+sS'clarinetLHGSharpTrill'
+p472
+S'uniE0DC'
+p473
+sS'recorderLH2ndFingerTrill'
+p474
+S'uniE356'
+p475
+sS'clarinetLHAClosed'
+p476
+S'uniE0A4'
+p477
+sS'clarinetRH2ndFingerRingOnly'
+p478
+S'uniE0BF'
+p479
+sS'recorderRH2ndFingerQuarterClosedLeft'
+p480
+S'uniE345'
+p481
+sS'oboeLH1stFingerRingOnly'
+p482
+S'uniE15A'
+p483
+sS'clarinetLH2ndFingerTrill'
+p484
+S'uniE0DE'
+p485
+sS'bassoonLH1stFingerClosed'
+p486
+S'uniE1E3'
+p487
+sS'saxophoneLH2ndFingerTrill'
+p488
+S'uniE2A4'
+p489
+sS'oboeRH1stFingerQuarterClosedLeft'
+p490
+S'uniE16D'
+p491
+sS'oboeRH3rdFingerQuarterClosedLeft'
+p492
+S'uniE16F'
+p493
+sS'saxophoneLHEFlatPalmClosed'
+p494
+S'uniE288'
+p495
+sS'clarinetLH3rdFingerQuarterClosedLeft'
+p496
+S'uniE0CF'
+p497
+sS'recorderRH1stDoubleHoleRightHalfClosedLeft'
+p498
+S'uniE333'
+p499
+sS'bassoonRH1stFingerQuarterClosed'
+p500
+S'uniE208'
+p501
+sS'oboeLH3rdFingerHalfClosedLeft'
+p502
+S'uniE162'
+p503
+sS'fluteRHGizmoTrill'
+p504
+S'uniE04D'
+p505
+sS'fluteLH2ndFingerQuarterClosedRight'
+p506
+S'uniE037'
+p507
+sS'fluteRHDSharpTrillClosed'
+p508
+S'uniE011'
+p509
+sS'fluteKingmaAuxCSharpTrillTrill'
+p510
+S'uniE04F'
+p511
+sS'clarinetRH4thSideClosed'
+p512
+S'uniE0B1'
+p513
+sS'bassoonLH1stFingerThreeQuartersClosed'
+p514
+S'uniE20A'
+p515
+sS'bassoonRTLowFSharpTrill'
+p516
+S'uniE229'
+p517
+sS'oboeRH1stFingerHalfClosedLeft'
+p518
+S'uniE163'
+p519
+sS'bassoonRH2ndFingerHalfClosed'
+p520
+S'uniE204'
+p521
+sS'recorderRH2ndFingerQuarterClosedRight'
+p522
+S'uniE34F'
+p523
+sS'oboeLHLowBTrill'
+p524
+S'uniE17F'
+p525
+sS'oboeLHBTrillClosed'
+p526
+S'uniE145'
+p527
+sS'fluteRHEFlatPaddleTrill'
+p528
+S'uniE049'
+p529
+sS'oboeLH1stFingerTrill'
+p530
+S'uniE177'
+p531
+sS'clarinetLH1stFingerTrill'
+p532
+S'uniE0DD'
+p533
+sS'saxophoneRHBFlatSideClosed'
+p534
+S'uniE291'
+p535
+sS'recorderRH1stDoubleHoleLeftHalfClosedRight'
+p536
+S'uniE33C'
+p537
+sS'oboeLH2ndOctaveClosed'
+p538
+S'uniE144'
+p539
+sS'recorderLHThumbHalfClosedRight'
+p540
+S'uniE336'
+p541
+sS'oboeRHDTrillClosed'
+p542
+S'uniE152'
+p543
+sS'fluteRH3rdFingerHalfClosedRight'
+p544
+S'uniE02F'
+p545
+sS'fluteKingmaSystem'
+p546
+S'uniE005'
+p547
+sS'fluteLH3rdFingerHalfClosedLeft'
+p548
+S'uniE026'
+p549
+sS'oboeRHLowCTrill'
+p550
+S'uniE18B'
+p551
+sS'oboeLH2ndOctaveTrill'
+p552
+S'uniE178'
+p553
+sS'bassoonChart'
+p554
+S'uniE1E0'
 p555
 sS'oboeRH2ndFingerHalfClosedLeft'
 p556
 S'uniE164'
 p557
-sS'oboeRH3rdFingerHalfClosedLeft'
-p558
-S'uniE165'
-p559
-sS'fluteLH1stFingerTrill'
-p560
-S'uniE03E'
-p561
-sS'clarinetRH2ndFingerClosed'
-p562
-S'uniE0B3'
-p563
-sS'oboeLHDTrillClosed'
-p564
-S'uniE146'
-p565
-sS'fluteRH1stFingerQuarterClosedLeft'
-p566
-S'uniE033'
-p567
-sS'clarinetLHCSharpTrill'
-p568
-S'uniE0E1'
-p569
-sS'clarinetRH1stFingerQuarterClosedLeft'
-p570
-S'uniE0D0'
-p571
-sS'fluteKingmaFSharpBarClosed'
-p572
-S'uniE01D'
-p573
-sS'oboeRHGSharpTrill'
-p574
-S'uniE184'
-p575
-sS'bassoonRTBFlatTrill'
-p576
-S'uniE227'
-p577
-sS'recorderRH1stDoubleHoleRightQuarterClosedLeft'
-p578
-S'uniE347'
-p579
-sS'recorderRH1stDoubleHoleLeftQuarterClosedRight'
-p580
-S'uniE350'
-p581
-sS'fluteLHGSharpTrill'
-p582
-S'uniE041'
-p583
-sS'saxophoneRHESideTrill'
-p584
-S'uniE2AD'
-p585
-sS'saxophoneLHLowBFlatTrill'
-p586
-S'uniE2AC'
-p587
-sS'saxophoneBaritoneLHLowATrill'
-p588
-S'uniE2B7'
-p589
-sS'clarinetRH2ndFingerHalfClosedLeft'
-p590
-S'uniE0C5'
-p591
-sS'oboeLHBTrillTrill'
-p592
-S'uniE179'
-p593
-sS'clarinetLH2ndFingerQuarterClosedLeft'
-p594
-S'uniE0CE'
-p595
-sS'oboeLHCSharpTrillTrill'
-p596
-S'uniE17C'
-p597
-sS'fluteLHThumbBClosed'
-p598
-S'uniE007'
-p599
-sS'clarinetLH2ndFingerQuarterClosedRight'
-p600
-S'uniE0D4'
-p601
-sS'fluteLHThumbBFlatClosed'
-p602
-S'uniE006'
-p603
-sS'bassoonRH2ndFingerThreeQuartersClosed'
-p604
-S'uniE20E'
-p605
-sS'bassoonRH1stFingerTrill'
-p606
-S'uniE217'
-p607
-sS'recorderLHThumbQuarterClosedRight'
-p608
-S'uniE34A'
-p609
-sS'fluteLH2ndFingerHalfClosedLeft'
-p610
-S'uniE025'
-p611
-sS'clarinetLHATrill'
-p612
-S'uniE0DB'
-p613
-sS'bassoonRTAFlatClosed'
-p614
-S'uniE1FF'
-p615
-sS'fluteLH3rdFingerTrill'
-p616
-S'uniE040'
-p617
-sS'recorderBellKeyClosed'
-p618
-S'uniE32B'
-p619
-sS'oboeRHLowCSharpClosed'
-p620
-S'uniE158'
-p621
-sS'fluteRH3rdFingerRingOnly'
-p622
-S'uniE023'
-p623
-sS'bassoonLHLowDFlatClosed'
-p624
-S'uniE1E9'
-p625
-sS'fluteKingmaBbUpLeverClosed'
-p626
-S'uniE01A'
-p627
-sS'fluteRH1stFingerHalfClosedRight'
-p628
-S'uniE02D'
-p629
-sS'recorderRH2ndFingerClosed'
-p630
-S'uniE326'
-p631
-sS'bassoonLTLowCTrill'
-p632
-S'uniE225'
-p633
-sS'recorderRH1stDoubleHoleRightQuarterClosedRight'
-p634
-S'uniE351'
-p635
-sS'clarinetRH3rdFingerClosed'
-p636
-S'uniE0B5'
-p637
-sS'fluteLH2ndFingerClosed'
-p638
-S'uniE009'
-p639
-sS'bassoonLH3rdFingerRingClosed'
-p640
-S'uniE1E6'
-p641
-sS'saxophoneRH1stFingerHalfClosed'
-p642
-S'uniE29D'
-p643
-sS'oboeLH2ndFingerRingOnly'
-p644
-S'uniE15B'
-p645
-sS'oboeLH3rdOctaveClosed'
-p646
-S'uniE141'
-p647
-sS'oboeRHGSharpClosed'
-p648
-S'uniE150'
-p649
-sS'oboeLH2ndFingerClosed'
-p650
-S'uniE147'
-p651
-sS'oboeLHLowBFlatClosed'
-p652
-S'uniE14E'
-p653
-sS'oboeLH2ndFingerTrill'
-p654
-S'uniE17B'
-p655
-sS'oboeRHCBananaClosed'
-p656
-S'uniE156'
-p657
-sS'fluteRH2ndFingerClosed'
-p658
-S'uniE010'
-p659
-sS'saxophoneRHCSideTrill'
-p660
-S'uniE2AE'
-p661
-sS'recorderLH1stFingerClosed'
-p662
-S'uniE322'
-p663
-sS'clarinetLH3rdFingerHalfClosedLeft'
-p664
-S'uniE0C3'
-p665
-sS'bassoonRHBFlatTrillClosed'
-p666
-S'uniE1EE'
-p667
-sS'saxophoneLHLowBFlatClosed'
-p668
-S'uniE28E'
-p669
-sS'bassoonLH3rdFingerClosed'
-p670
-S'uniE1E7'
-p671
-sS'oboeRHDTrillTrill'
-p672
-S'uniE186'
-p673
-sS'clarinetLH3rdFingerHalfClosedRight'
-p674
-S'uniE0C9'
-p675
-sS'bassoonRHLowGTrill'
-p676
-S'uniE21A'
-p677
-sS'bassoonLTCSharpClosed'
-p678
-S'uniE1F6'
-p679
-sS'bassoonLTLowBClosed'
-p680
-S'uniE1F9'
-p681
-sS'clarinetLH2ndFingerHalfClosedLeft'
-p682
-S'uniE0C2'
-p683
-sS'oboeLH1stFingerClosed'
-p684
-S'uniE143'
-p685
-sS'bassoonLTHighAClosed'
-p686
-S'uniE1F5'
-p687
-sS'recorderLH1stFingerHalfClosedLeft'
-p688
-S'uniE32D'
-p689
-sS'saxophoneLHEFlatPalmTrill'
-p690
-S'uniE2A6'
-p691
-sS'bassoonRHFSharpClosed'
-p692
-S'uniE1F1'
-p693
-sS'recorderLHThumbQuarterClosedLeft'
-p694
-S'uniE340'
-p695
-sS'oboeChart'
-p696
-S'uniE140'
-p697
-sS'oboeLH3rdFingerClosed'
-p698
-S'uniE149'
-p699
-sS'bassoonLHLowEFlatTrill'
-p700
-S'uniE214'
-p701
-sS'bassoonRHLowFTrill'
-p702
-S'uniE21B'
-p703
-sS'clarinetLH1stFingerClosed'
-p704
-S'uniE0A6'
-p705
-sS'clarinetRHFClosed'
-p706
-S'uniE0B9'
-p707
-sS'fluteLHThumbBTrill'
-p708
-S'uniE03D'
-p709
-sS'clarinetLHEFlatTrill'
-p710
-S'uniE0DF'
-p711
-sS'saxophoneLHOctaveTrill'
-p712
-S'uniE2A0'
-p713
-sS'fluteKingmaCUpLeverTrill'
-p714
-S'uniE04E'
-p715
-sS'clarinetLH1stFingerHalfClosedLeft'
-p716
-S'uniE0C1'
-p717
-sS'saxophoneRHLowEFlatClosed'
-p718
-S'uniE297'
-p719
-sS'clarinetBassEFlatTrill'
-p720
-S'uniE0F1'
-p721
-sS'fluteLH2ndFingerHalfClosedRight'
-p722
-S'uniE02B'
-p723
-sS'recorderRH2ndDoubleHoleRightQuarterClosedRight'
-p724
-S'uniE353'
-p725
-sS'oboeLHGSharpClosed'
-p726
-S'uniE14A'
-p727
-sS'clarinetLHThumbClosed'
-p728
-S'uniE0A3'
-p729
-sS'recorderRH2ndDoubleHoleRightTrill'
-p730
-S'uniE35D'
-p731
-sS'clarinetLH1stFingerRingOnly'
-p732
-S'uniE0BB'
-p733
-sS'oboeLHGSharpTrill'
-p734
-S'uniE17E'
-p735
-sS'oboeRH2ndFingerClosed'
-p736
-S'uniE153'
-p737
-sS'oboeRH2ndFingerQuarterClosedRight'
-p738
-S'uniE173'
-p739
-sS'bassoonLH3rdFingerHalfClosed'
-p740
-S'uniE202'
-p741
-sS'fluteRHLowCSharpClosed'
-p742
-S'uniE014'
-p743
-sS'recorderLH2ndFingerQuarterClosedRight'
-p744
-S'uniE34C'
-p745
-sS'fluteLHGSharpClosed'
-p746
-S'uniE00B'
-p747
-sS'saxophoneRH2ndFingerTrill'
-p748
-S'uniE2B2'
-p749
-sS'clarinetRH2ndFingerQuarterClosedRight'
-p750
-S'uniE0D7'
-p751
-sS'oboeRHLowEFlatKeyTrill'
-p752
-S'uniE18D'
-p753
-sS'oboeRH2ndFingerRingOnly'
-p754
-S'uniE15E'
-p755
-sS'bassoonLTCSharpTrill'
-p756
-S'uniE221'
-p757
-sS'bassoonRTBFlatClosed'
-p758
-S'uniE1FC'
-p759
-sS'saxophoneRHLowCTrill'
-p760
-S'uniE2B6'
-p761
-sS'bassoonLH2ndFingerQuarterClosed'
-p762
-S'uniE206'
-p763
-sS'bassoonRHBFlatTrillTrill'
-p764
-S'uniE219'
-p765
-sS'saxophoneRHESideClosed'
-p766
-S'uniE28F'
-p767
-sS'saxophoneLHLowCSharpClosed'
-p768
-S'uniE28C'
-p769
-sS'recorderRH1stDoubleHoleLeftClosed'
-p770
-S'uniE327'
-p771
-sS'clarinetBassEFlatOpen'
-p772
-S'uniE0A1'
-p773
 sS'oboeLHCSharpTrillClosed'
-p774
+p558
 S'uniE148'
+p559
+sS'oboeRH3rdFingerHalfClosedLeft'
+p560
+S'uniE165'
+p561
+sS'fluteLH1stFingerTrill'
+p562
+S'uniE03E'
+p563
+sS'clarinetRH2ndFingerClosed'
+p564
+S'uniE0B3'
+p565
+sS'oboeLHDTrillClosed'
+p566
+S'uniE146'
+p567
+sS'fluteRH1stFingerQuarterClosedLeft'
+p568
+S'uniE033'
+p569
+sS'clarinetLHCSharpTrill'
+p570
+S'uniE0E1'
+p571
+sS'clarinetRH1stFingerQuarterClosedLeft'
+p572
+S'uniE0D0'
+p573
+sS'fluteKingmaFSharpBarClosed'
+p574
+S'uniE01D'
+p575
+sS'oboeRHGSharpTrill'
+p576
+S'uniE184'
+p577
+sS'bassoonRTBFlatTrill'
+p578
+S'uniE227'
+p579
+sS'recorderRH1stDoubleHoleRightQuarterClosedLeft'
+p580
+S'uniE347'
+p581
+sS'recorderRH1stDoubleHoleLeftQuarterClosedRight'
+p582
+S'uniE350'
+p583
+sS'fluteLHGSharpTrill'
+p584
+S'uniE041'
+p585
+sS'saxophoneRHESideTrill'
+p586
+S'uniE2AD'
+p587
+sS'saxophoneLHLowBFlatTrill'
+p588
+S'uniE2AC'
+p589
+sS'saxophoneBaritoneLHLowATrill'
+p590
+S'uniE2B7'
+p591
+sS'clarinetRH2ndFingerHalfClosedLeft'
+p592
+S'uniE0C5'
+p593
+sS'oboeLHBTrillTrill'
+p594
+S'uniE179'
+p595
+sS'clarinetLH2ndFingerQuarterClosedLeft'
+p596
+S'uniE0CE'
+p597
+sS'oboeLHCSharpTrillTrill'
+p598
+S'uniE17C'
+p599
+sS'bassoonRHCSharpTrillTrill'
+p600
+S'uniE216'
+p601
+sS'clarinetLH2ndFingerQuarterClosedRight'
+p602
+S'uniE0D4'
+p603
+sS'fluteLHThumbBFlatClosed'
+p604
+S'uniE006'
+p605
+sS'bassoonRH2ndFingerThreeQuartersClosed'
+p606
+S'uniE20E'
+p607
+sS'bassoonRH1stFingerTrill'
+p608
+S'uniE217'
+p609
+sS'recorderLHThumbQuarterClosedRight'
+p610
+S'uniE34A'
+p611
+sS'fluteLH2ndFingerHalfClosedLeft'
+p612
+S'uniE025'
+p613
+sS'clarinetLHATrill'
+p614
+S'uniE0DB'
+p615
+sS'bassoonRTAFlatClosed'
+p616
+S'uniE1FF'
+p617
+sS'fluteLH3rdFingerTrill'
+p618
+S'uniE040'
+p619
+sS'recorderBellKeyClosed'
+p620
+S'uniE32B'
+p621
+sS'oboeRHLowCSharpClosed'
+p622
+S'uniE158'
+p623
+sS'fluteRH3rdFingerRingOnly'
+p624
+S'uniE023'
+p625
+sS'bassoonLHLowDFlatClosed'
+p626
+S'uniE1E9'
+p627
+sS'fluteKingmaBbUpLeverClosed'
+p628
+S'uniE01A'
+p629
+sS'fluteRH1stFingerHalfClosedRight'
+p630
+S'uniE02D'
+p631
+sS'recorderRH2ndFingerClosed'
+p632
+S'uniE326'
+p633
+sS'bassoonLTLowCTrill'
+p634
+S'uniE225'
+p635
+sS'recorderRH1stDoubleHoleRightQuarterClosedRight'
+p636
+S'uniE351'
+p637
+sS'clarinetRH3rdFingerClosed'
+p638
+S'uniE0B5'
+p639
+sS'fluteLH2ndFingerClosed'
+p640
+S'uniE009'
+p641
+sS'bassoonLH3rdFingerRingClosed'
+p642
+S'uniE1E6'
+p643
+sS'saxophoneRH1stFingerHalfClosed'
+p644
+S'uniE29D'
+p645
+sS'oboeLH2ndFingerRingOnly'
+p646
+S'uniE15B'
+p647
+sS'oboeLH3rdOctaveClosed'
+p648
+S'uniE141'
+p649
+sS'oboeRHGSharpClosed'
+p650
+S'uniE150'
+p651
+sS'oboeLH2ndFingerClosed'
+p652
+S'uniE147'
+p653
+sS'oboeLHLowBFlatClosed'
+p654
+S'uniE14E'
+p655
+sS'oboeLH2ndFingerTrill'
+p656
+S'uniE17B'
+p657
+sS'oboeRHCBananaClosed'
+p658
+S'uniE156'
+p659
+sS'fluteRH2ndFingerClosed'
+p660
+S'uniE010'
+p661
+sS'saxophoneRHCSideTrill'
+p662
+S'uniE2AE'
+p663
+sS'recorderLH1stFingerClosed'
+p664
+S'uniE322'
+p665
+sS'clarinetLH3rdFingerHalfClosedLeft'
+p666
+S'uniE0C3'
+p667
+sS'bassoonRHBFlatTrillClosed'
+p668
+S'uniE1EE'
+p669
+sS'saxophoneLHLowBFlatClosed'
+p670
+S'uniE28E'
+p671
+sS'bassoonLH3rdFingerClosed'
+p672
+S'uniE1E7'
+p673
+sS'oboeRHDTrillTrill'
+p674
+S'uniE186'
+p675
+sS'clarinetLH3rdFingerHalfClosedRight'
+p676
+S'uniE0C9'
+p677
+sS'bassoonRHLowGTrill'
+p678
+S'uniE21A'
+p679
+sS'bassoonLTCSharpClosed'
+p680
+S'uniE1F6'
+p681
+sS'bassoonLTLowBClosed'
+p682
+S'uniE1F9'
+p683
+sS'clarinetLH2ndFingerHalfClosedLeft'
+p684
+S'uniE0C2'
+p685
+sS'oboeLH1stFingerClosed'
+p686
+S'uniE143'
+p687
+sS'bassoonLTHighAClosed'
+p688
+S'uniE1F5'
+p689
+sS'clarinetLH1stFingerClosed'
+p690
+S'uniE0A6'
+p691
+sS'saxophoneLHEFlatPalmTrill'
+p692
+S'uniE2A6'
+p693
+sS'oboeLHLowBFlatTrill'
+p694
+S'uniE182'
+p695
+sS'recorderLHThumbQuarterClosedLeft'
+p696
+S'uniE340'
+p697
+sS'oboeChart'
+p698
+S'uniE140'
+p699
+sS'oboeLH3rdFingerClosed'
+p700
+S'uniE149'
+p701
+sS'bassoonLHLowEFlatTrill'
+p702
+S'uniE214'
+p703
+sS'bassoonRHLowFTrill'
+p704
+S'uniE21B'
+p705
+sS'recorderLH1stFingerHalfClosedLeft'
+p706
+S'uniE32D'
+p707
+sS'clarinetRHFClosed'
+p708
+S'uniE0B9'
+p709
+sS'fluteLHThumbBTrill'
+p710
+S'uniE03D'
+p711
+sS'clarinetLHEFlatTrill'
+p712
+S'uniE0DF'
+p713
+sS'saxophoneLHOctaveTrill'
+p714
+S'uniE2A0'
+p715
+sS'fluteKingmaCUpLeverTrill'
+p716
+S'uniE04E'
+p717
+sS'clarinetLH1stFingerHalfClosedLeft'
+p718
+S'uniE0C1'
+p719
+sS'saxophoneRHLowEFlatClosed'
+p720
+S'uniE297'
+p721
+sS'clarinetBassEFlatTrill'
+p722
+S'uniE0F1'
+p723
+sS'bassoonChartThumbsHands'
+p724
+S'uniE1E1'
+p725
+sS'recorderRH2ndDoubleHoleRightQuarterClosedRight'
+p726
+S'uniE353'
+p727
+sS'oboeLHGSharpClosed'
+p728
+S'uniE14A'
+p729
+sS'clarinetLHThumbClosed'
+p730
+S'uniE0A3'
+p731
+sS'recorderRH2ndDoubleHoleRightTrill'
+p732
+S'uniE35D'
+p733
+sS'clarinetLH1stFingerRingOnly'
+p734
+S'uniE0BB'
+p735
+sS'oboeLHGSharpTrill'
+p736
+S'uniE17E'
+p737
+sS'oboeRH2ndFingerClosed'
+p738
+S'uniE153'
+p739
+sS'oboeRH2ndFingerQuarterClosedRight'
+p740
+S'uniE173'
+p741
+sS'bassoonLH3rdFingerHalfClosed'
+p742
+S'uniE202'
+p743
+sS'fluteRHLowCSharpClosed'
+p744
+S'uniE014'
+p745
+sS'recorderLH2ndFingerQuarterClosedRight'
+p746
+S'uniE34C'
+p747
+sS'fluteLHGSharpClosed'
+p748
+S'uniE00B'
+p749
+sS'fluteLH2ndFingerHalfClosedRight'
+p750
+S'uniE02B'
+p751
+sS'clarinetRH2ndFingerQuarterClosedRight'
+p752
+S'uniE0D7'
+p753
+sS'oboeRHLowEFlatKeyTrill'
+p754
+S'uniE18D'
+p755
+sS'oboeRH2ndFingerRingOnly'
+p756
+S'uniE15E'
+p757
+sS'bassoonLTCSharpTrill'
+p758
+S'uniE221'
+p759
+sS'bassoonRTBFlatClosed'
+p760
+S'uniE1FC'
+p761
+sS'saxophoneRHLowCTrill'
+p762
+S'uniE2B6'
+p763
+sS'bassoonLH2ndFingerQuarterClosed'
+p764
+S'uniE206'
+p765
+sS'bassoonRHBFlatTrillTrill'
+p766
+S'uniE219'
+p767
+sS'saxophoneRHESideClosed'
+p768
+S'uniE28F'
+p769
+sS'saxophoneLHLowCSharpClosed'
+p770
+S'uniE28C'
+p771
+sS'recorderRH1stDoubleHoleLeftClosed'
+p772
+S'uniE327'
+p773
+sS'clarinetBassEFlatOpen'
+p774
+S'uniE0A1'
 p775
-sS'bassoonLTLowBFlatTrill'
+sS'bassoonRHFSharpTrill'
 p776
-S'uniE223'
+S'uniE21C'
 p777
-sS'fluteRHLowCTrill'
+sS'bassoonLTLowBFlatTrill'
 p778
-S'uniE04B'
+S'uniE223'
 p779
-sS'saxophoneRHHighFSharpTrill'
+sS'fluteRHLowCTrill'
 p780
-S'uniE2B0'
+S'uniE04B'
 p781
-sS'saxophoneRH2ndFingerHalfClosed'
+sS'saxophoneRHHighFSharpTrill'
 p782
-S'uniE29E'
+S'uniE2B0'
 p783
-sS'fluteRHLowCClosed'
+sS'saxophoneRH2ndFingerHalfClosed'
 p784
-S'uniE015'
+S'uniE29E'
 p785
-sS'clarinetLHCSharpClosed'
+sS'fluteRHLowCClosed'
 p786
-S'uniE0AA'
+S'uniE015'
 p787
-sS'recorderRH2ndDoubleHoleLeftQuarterClosedRight'
+sS'clarinetLHCSharpClosed'
 p788
-S'uniE352'
+S'uniE0AA'
 p789
-sS'bassoonRTLowETrill'
+sS'recorderRH2ndDoubleHoleLeftQuarterClosedRight'
 p790
-S'uniE228'
+S'uniE352'
 p791
-sS'recorderRH1stFingerHalfClosedRight'
+sS'bassoonRTLowETrill'
 p792
-S'uniE33A'
+S'uniE228'
 p793
-sS'bassoonLTLowBTrill'
+sS'oboeLH3rdFingerHalfClosedRight'
 p794
-S'uniE224'
+S'uniE167'
 p795
-sS'clarinetLHFClosed'
+sS'bassoonLTLowBTrill'
 p796
-S'uniE0AB'
+S'uniE224'
 p797
-sS'oboeRHAClosed'
+sS'clarinetLHFClosed'
 p798
-S'uniE14F'
+S'uniE0AB'
 p799
-sS'fluteLH3rdFingerQuarterClosedLeft'
+sS'oboeRHAClosed'
 p800
-S'uniE032'
+S'uniE14F'
 p801
-sS'saxophoneLHDPalmTrill'
+sS'fluteLH3rdFingerQuarterClosedLeft'
 p802
-S'uniE2A7'
+S'uniE032'
 p803
-sS'fluteRHLowCSharpTrill'
+sS'saxophoneLHDPalmTrill'
 p804
-S'uniE04A'
+S'uniE2A7'
 p805
-sS'oboeRHCBananaTrill'
+sS'oboeLHLowBClosed'
 p806
-S'uniE18A'
+S'uniE14B'
 p807
-sS'clarinetRH3rdFingerTrill'
+sS'oboeLH3rdFingerQuarterClosedRight'
 p808
-S'uniE0EC'
+S'uniE171'
 p809
-sS'clarinetLHThumbTrill'
+sS'clarinetRH3rdFingerTrill'
 p810
-S'uniE0DA'
+S'uniE0EC'
 p811
-sS'saxophoneLHFPalmTrill'
+sS'clarinetLHThumbTrill'
 p812
-S'uniE2A8'
+S'uniE0DA'
 p813
-sS'fluteLH1stFingerHalfClosedLeft'
+sS'saxophoneLHFPalmTrill'
 p814
-S'uniE024'
+S'uniE2A8'
 p815
-sS'clarinetLHAClosed'
+sS'fluteLH1stFingerHalfClosedLeft'
 p816
-S'uniE0A4'
+S'uniE024'
 p817
-sS'oboeLH3rdFingerQuarterClosedLeft'
+sS'clarinetRH1stSideTrill'
 p818
-S'uniE16C'
+S'uniE0E5'
 p819
-sS'recorderLH3rdFingerHalfClosedLeft'
+sS'oboeLH3rdFingerQuarterClosedLeft'
 p820
-S'uniE32F'
+S'uniE16C'
 p821
-sS'clarinetRH1stFingerClosed'
+sS'recorderLH3rdFingerHalfClosedLeft'
 p822
-S'uniE0B2'
+S'uniE32F'
 p823
-sS'fluteRHCSharpTrillClosed'
+sS'clarinetRH1stFingerClosed'
 p824
-S'uniE00C'
+S'uniE0B2'
 p825
-sS'recorderLH3rdFingerHalfClosedRight'
+sS'fluteRHCSharpTrillClosed'
 p826
-S'uniE339'
+S'uniE00C'
 p827
-sS'recorderLH1stFingerHalfClosedRight'
+sS'recorderLH3rdFingerHalfClosedRight'
 p828
-S'uniE337'
+S'uniE339'
 p829
-sS'oboeLHEFlatTrill'
+sS'recorderLH1stFingerHalfClosedRight'
 p830
-S'uniE180'
+S'uniE337'
 p831
-sS'saxophoneRHLowEFlatTrill'
+sS'oboeLHEFlatTrill'
 p832
-S'uniE2B5'
+S'uniE180'
 p833
-sS'recorderLH3rdFingerClosed'
+sS'saxophoneRHLowEFlatTrill'
 p834
-S'uniE324'
+S'uniE2B5'
 p835
-sS'saxophoneRHLowCClosed'
+sS'clarinetRH3rdFingerRingOnly'
 p836
-S'uniE298'
+S'uniE0C0'
 p837
-sS'clarinetLHEClosed'
+sS'saxophoneRHLowCClosed'
 p838
-S'uniE0AD'
+S'uniE298'
 p839
-sS'bassoonRHAFlatTrill'
+sS'clarinetLHEClosed'
 p840
-S'uniE21D'
+S'uniE0AD'
 p841
-sS'recorderLH3rdFingerQuarterClosedRight'
+sS'bassoonRHAFlatTrill'
 p842
-S'uniE34D'
+S'uniE21D'
 p843
-sS'recorderRH1stDoubleHoleRightHalfClosedRight'
+sS'recorderLH3rdFingerQuarterClosedRight'
 p844
-S'uniE33D'
+S'uniE34D'
 p845
-sS'saxophoneLH3rdFingerHalfClosed'
+sS'recorderRH1stDoubleHoleRightHalfClosedRight'
 p846
-S'uniE29C'
+S'uniE33D'
 p847
-sS'clarinetLH3rdFingerRingOnly'
+sS'saxophoneLH3rdFingerHalfClosed'
 p848
-S'uniE0BD'
+S'uniE29C'
 p849
-sS'bassoonLHLowDFlatTrill'
+sS'clarinetLH3rdFingerRingOnly'
 p850
-S'uniE215'
+S'uniE0BD'
 p851
-sS'oboeRHLowCSharpTrill'
+sS'bassoonLHLowDFlatTrill'
 p852
-S'uniE18C'
+S'uniE215'
 p853
-sS'recorderRH2ndFingerHalfClosedRight'
+sS'oboeRHLowCSharpTrill'
 p854
-S'uniE33B'
+S'uniE18C'
 p855
-sS'recorderRH1stDoubleHoleLeftHalfClosedLeft'
+sS'recorderRH2ndFingerHalfClosedRight'
 p856
-S'uniE332'
+S'uniE33B'
 p857
-sS'saxophoneRHFSharpAlternateTrill'
+sS'recorderRH1stDoubleHoleLeftHalfClosedLeft'
 p858
-S'uniE2B3'
+S'uniE332'
 p859
-sS'bassoonLTLowDClosed'
+sS'saxophoneRHFSharpAlternateTrill'
 p860
-S'uniE1FB'
+S'uniE2B3'
 p861
-sS'saxophoneLHDPalmClosed'
+sS'bassoonLTLowDClosed'
 p862
-S'uniE289'
+S'uniE1FB'
 p863
-sS'bassoonLH2ndFingerThreeQuartersClosed'
+sS'saxophoneLHDPalmClosed'
 p864
-S'uniE20B'
+S'uniE289'
 p865
-sS'saxophoneLH1stFingerClosed'
+sS'bassoonLH2ndFingerThreeQuartersClosed'
 p866
-S'uniE284'
+S'uniE20B'
 p867
-sS'bassoonLTWhisperKeyTrill'
+sS'saxophoneLH1stFingerClosed'
 p868
-S'uniE222'
+S'uniE284'
 p869
 sS'clarinetLH3rdFingerClosed'
 p870
@@ -1835,9 +1834,9 @@ sS'clarinetLHETrill'
 p884
 S'uniE0E4'
 p885
-sS'clarinetRH3rdFingerRingOnly'
+sS'recorderLH3rdFingerClosed'
 p886
-S'uniE0C0'
+S'uniE324'
 p887
 sS'oboeLHFTrill'
 p888
@@ -1847,9 +1846,9 @@ sS'oboeLH3rdOctaveTrill'
 p890
 S'uniE175'
 p891
-sS'saxophoneBaritoneLHLowAOpen'
+sS'bassoonLTWhisperKeyTrill'
 p892
-S'uniE281'
+S'uniE222'
 p893
 ssS'versionMajor'
 p894
@@ -1867,9 +1866,9 @@ I0
 sS'openTypeOS2SuperscriptXOffset'
 p899
 I0
-sS'openTypeOS2WinAscent'
+sS'postscriptBlueScale'
 p900
-I2012
+F0.039625
 sS'openTypeNameManufacturerURL'
 p901
 S'http://www.steinberg.net/'
@@ -1886,73 +1885,78 @@ sS'copyright'
 p907
 S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
 p908
-sS'openTypeOS2UnicodeRanges'
+sS'openTypeOS2WidthClass'
 p909
-(lp910
+I5
+sS'openTypeOS2UnicodeRanges'
+p910
+(lp911
 I46
 aI57
 aI60
 aI88
 asS'openTypeNameVersion'
-p911
-S'Version 0.200'
 p912
-sS'openTypeNamePreferredSubfamilyName'
+S'Version 0.200'
 p913
-S'Regular'
+sS'openTypeNamePreferredSubfamilyName'
 p914
-sS'postscriptIsFixedPitch'
+S'Regular'
 p915
+sS'postscriptIsFixedPitch'
+p916
 I01
 sS'openTypeOS2TypoAscender'
-p916
+p917
 I2012
 sS'postscriptBlueFuzz'
-p917
+p918
 I1
 sS'styleMapFamilyName'
-p918
-S'Fiati Regular'
 p919
-sS'openTypeOS2TypoLineGap'
+S'Fiati Regular'
 p920
+sS'openTypeOS2TypoLineGap'
+p921
 I0
 sS'postscriptFontName'
-p921
-S'Fiati-Regular'
 p922
-sS'openTypeOS2WidthClass'
+S'Fiati-Regular'
 p923
-I5
-sS'postscriptForceBold'
+sS'openTypeOS2CodePageRanges'
 p924
+(lp925
+I0
+aI1
+asS'postscriptForceBold'
+p926
 I00
 sS'postscriptStemSnapH'
-p925
-(lp926
-I78
-asS'postscriptBlueScale'
 p927
-F0.039625
+(lp928
+I78
+asS'openTypeOS2WinAscent'
+p929
+I2012
 sS'openTypeOS2StrikeoutSize'
-p928
+p930
 I50
 sS'openTypeNamePreferredFamilyName'
-p929
-S'Fiati'
-p930
-sS'openTypeOS2SubscriptXSize'
 p931
+S'Fiati'
+p932
+sS'openTypeOS2SubscriptXSize'
+p933
 I700
 sS'ascender'
-p932
+p934
 I2012
 sS'openTypeHheaAscender'
-p933
+p935
 I2012
 sS'openTypeOS2Panose'
-p934
-(lp935
+p936
+(lp937
 I5
 aI6
 aI0
@@ -1964,75 +1968,71 @@ aI0
 aI0
 aI0
 asS'openTypeOS2SuperscriptYSize'
-p936
+p938
 I650
 sS'styleMapStyleName'
-p937
-S'regular'
-p938
-sS'postscriptUnderlinePosition'
 p939
-I-75
-sS'openTypeOS2WeightClass'
+S'regular'
 p940
-I400
-sS'openTypeOS2WinDescent'
+sS'postscriptUnderlinePosition'
 p941
+I-75
+sS'openTypeNameManufacturer'
+p942
+S'Steinberg Media Technologies GmbH'
+p943
+sS'openTypeOS2WinDescent'
+p944
 I2012
 sS'openTypeOS2SubscriptYSize'
-p942
+p945
 I650
 sS'postscriptUnderlineThickness'
-p943
+p946
 I50
 sS'openTypeOS2Type'
-p944
-(lp945
+p947
+(lp948
 sS'descender'
-p946
+p949
 I-2012
 sS'openTypeOS2SubscriptXOffset'
-p947
-I0
-sS'public.glyphOrder'
-p948
-(lp949
-S'.notdef'
 p950
-asS'postscriptBlueValues'
-p951
-(lp952
 I0
-aI0
-asS'openTypeNameDesignerURL'
-p953
+sS'openTypeOS2SuperscriptXSize'
+p951
+I700
+sS'openTypeNameDesignerURL'
+p952
 S'http://www.steinberg.net/'
-p954
+p953
 sS'openTypeOS2StrikeoutPosition'
-p955
+p954
 I250
 sS'openTypeNameUniqueID'
-p956
+p955
 S'Steinberg Media Technologies GmbH: Fiati Regular: 2019'
-p957
+p956
 sS'postscriptStemSnapV'
-p958
-(lp959
+p957
+(lp958
 I90
 asS'openTypeOS2VendorID'
-p960
+p959
 S'SMTG'
-p961
+p960
 sS'unitsPerEm'
-p962
+p961
 I1000
 sS'versionMinor'
-p963
+p962
 I200
-sS'xHeight'
-p964
-I275
-sS'openTypeNameSampleText'
+sS'postscriptBlueValues'
+p963
+(lp964
+I0
+aI0
+asS'openTypeNameSampleText'
 p965
 S'\\xee\\x80\\x80\\xee\\x80\\x81\\xee\\x80\\x82\\xee\\x80\\x83'
 p966
@@ -2065,7 +2065,7 @@ NameList: AGL For New Fonts
 DisplaySize: -128
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 296 8 5
+WinInfo: 296 8 4
 BeginPrivate: 7
 BlueFuzz 1 1
 BlueScale 8 0.039625
@@ -2079,25 +2079,15 @@ Grid
 -500 857.5 m 0
  1500 857.5 l 1024
 EndSplineSet
-BeginChars: 441 425
-
-StartChar: .notdef
-Encoding: 0 -1 0
-GlifName: _notdef
-Width: 0
-VWidth: 0
-Flags: W
-LayerCount: 2
-Fore
-Validated: 1
-EndChar
+BeginChars: 441 424
 
 StartChar: uniE000
-Encoding: 1 57344 1
+Encoding: 1 57344 0
 GlifName: uniE_000
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
@@ -2208,26 +2198,26 @@ SplineSet
  247 658 l 258
  238 649 229 641 195 641 c 257
  195 633 l 257
-117 483 m 257
- 91 483 80 507 80 516 c 256
- 80 523 81 561 81 563 c 256
- 81 565 83 566 84 566 c 257
- 95 565 l 257
- 96 565 98 564 98 562 c 256
- 98 539 103 534 110 527 c 257
- 112 527 121 520 123 519 c 257
- 131 519 141 508 141 501 c 256
- 141 496 140 492 138 490 c 256
- 134 485 127 483 117 483 c 257
-87 560 m 257
- 87 550 86 522 86 516 c 256
- 86 511 94 489 117 489 c 256
- 125 489 130 491 133 494 c 256
- 135 496 135 498 135 499 c 256
- 135 508 125 512 120 514 c 256
- 116 516 111 518 108 521 c 256
- 96 533 92 543 92 559 c 257
- 87 560 l 257
+117 483 m 261
+ 91 483 80 507 80 516 c 260
+ 80 523 81 561 81 563 c 260
+ 81 565 83 566 84 566 c 261
+ 95 565 l 261
+ 96 565 98 564 98 562 c 260
+ 98 539 103 534 110 527 c 261
+ 114 524 118 522 123 519 c 261
+ 131 515 141 508 141 501 c 260
+ 141 496 140 492 138 490 c 260
+ 134 485 127 483 117 483 c 261
+87 560 m 261
+ 87 550 86 522 86 516 c 260
+ 86 511 94 489 117 489 c 260
+ 125 489 130 491 133 494 c 260
+ 135 496 135 498 135 499 c 260
+ 135 508 124.816637832 511.591681084 120 514 c 260
+ 114 517 112.218307439 518.315622539 108 521 c 260
+ 97 528 92 543 92 559 c 261
+ 87 560 l 261
 79 740 m 257
  74 741 69 745 65 747 c 256
  64 748 63 749 63 750 c 257
@@ -2302,12 +2292,11 @@ Validated: 1
 EndChar
 
 StartChar: uniE001
-Encoding: 2 57345 2
+Encoding: 2 57345 1
 GlifName: uniE_001
 Width: 0
 VWidth: 0
 GlyphClass: 2
-Flags: W
 LayerCount: 2
 Fore
 SplineSet
@@ -2369,7 +2358,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE002
-Encoding: 3 57346 3
+Encoding: 3 57346 2
 GlifName: uniE_002
 Width: 0
 VWidth: 0
@@ -2396,11 +2385,12 @@ Validated: 1
 EndChar
 
 StartChar: uniE003
-Encoding: 4 57347 4
+Encoding: 4 57347 3
 GlifName: uniE_003
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
@@ -2411,8 +2401,8 @@ SplineSet
  148 597 l 258
  149 597 151 596 151 594 c 256
  151 571 156 566 163 559 c 256
- 165 559 174 552 176 551 c 256
- 184 551 194 540 194 533 c 256
+ 166 556 169 555 176 551 c 256
+ 182.945945137 547.030888493 194 540 194 533 c 256
  194 528 193 524 191 522 c 256
  187 517 180 515 170 515 c 256
 145 591 m 257
@@ -2421,15 +2411,15 @@ SplineSet
  139 543 147 521 170 521 c 256
  178 521 183 523 186 526 c 256
  188 528 188 530 188 531 c 256
- 188 540 178 544 173 546 c 256
- 169 548 164 550 161 553 c 256
- 149 565 145 575 145 591 c 257
+ 188 540 176.721042038 543.519305308 173 546 c 256
+ 170 548 166.160251472 550.226499019 162 553 c 256
+ 153 559 145 575 145 591 c 257
 EndSplineSet
 Validated: 1
 EndChar
 
 StartChar: uniE004
-Encoding: 5 57348 5
+Encoding: 5 57348 4
 GlifName: uniE_004
 Width: 0
 VWidth: 0
@@ -2492,7 +2482,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE005
-Encoding: 6 57349 6
+Encoding: 6 57349 5
 GlifName: uniE_005
 Width: 0
 VWidth: 0
@@ -2525,32 +2515,34 @@ Validated: 1
 EndChar
 
 StartChar: uniE006
-Encoding: 7 57350 7
+Encoding: 7 57350 6
 GlifName: uniE_006
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 66 13<750 857 750 750>
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-79 743 m 257
- 79 743 79 926 79 954 c 256
- 79 979 61 986 50 990 c 256
- 49 990 48 991 47 991 c 256
- 43 993 36 995 30 995 c 256
- 22 995 16 991 16 974 c 257
- 16 911 l 257
- 16 893 23 889 37 883 c 256
- 51 877 66 870 66 857 c 258
- 66 750 l 257
- 79 743 l 257
+79 740 m 257
+ 74 741 69 745 65 747 c 256
+ 64 748 63 749 63 750 c 257
+ 63 857 l 258
+ 63 868 50 874 36 880 c 256
+ 21 887 13 891 13 908 c 258
+ 13 974 l 258
+ 13 994 22 998 30 998 c 256
+ 36 998 43 996 47 994 c 256
+ 49 993 50 993 51 993 c 256
+ 62 989 82 981 82 954 c 258
+ 82 743 l 257
+ 82 742 81 741 79 740 c 257
 EndSplineSet
-Validated: 9
+Validated: 1
 EndChar
 
 StartChar: uniE007
-Encoding: 8 57351 8
+Encoding: 8 57351 7
 GlifName: uniE_007
 Width: 0
 VWidth: 0
@@ -2571,7 +2563,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE008
-Encoding: 9 57352 9
+Encoding: 9 57352 8
 GlifName: uniE_008
 Width: 0
 VWidth: 0
@@ -2589,7 +2581,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE009
-Encoding: 10 57353 10
+Encoding: 10 57353 9
 GlifName: uniE_009
 Width: 0
 VWidth: 0
@@ -2607,7 +2599,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE00A
-Encoding: 11 57354 11
+Encoding: 11 57354 10
 GlifName: uniE_00A_
 Width: 0
 VWidth: 0
@@ -2625,72 +2617,82 @@ Validated: 1
 EndChar
 
 StartChar: uniE00B
-Encoding: 12 57355 12
+Encoding: 12 57355 11
 GlifName: uniE_00B_
 Width: 0
 VWidth: 0
 GlyphClass: 2
-Flags: H
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-191 629 m 257
- 191 629 248 628 257 628 c 256
- 267 628 301 641 301 672 c 256
- 301 696 287 699 281 699 c 256
- 261 699 257 673 247 663 c 257
- 244 660 l 257
- 234 651 227 644 191 644 c 257
- 191 629 l 257
+257 626 m 257
+ 248 626 192 627 192 627 c 257
+ 190 627 189 629 189 630 c 257
+ 189 644 l 257
+ 190 646 191 647 192 647 c 256
+ 227 647 234 654 243 663 c 257
+ 244 663 245 664 246 665 c 256
+ 249 668 252 674 255 679 c 256
+ 260 689 266 701 279 701 c 256
+ 297 701 303 686 303 672 c 256
+ 303 640 270 626 257 626 c 257
 EndSplineSet
-Validated: 9
+Validated: 1
 EndChar
 
 StartChar: uniE00C
-Encoding: 13 57356 13
+Encoding: 13 57356 12
 GlifName: uniE_00C_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-137 595 m 257
- 148 594 l 257
- 148 570 153 565 160 558 c 258
- 163 555 l 258
- 171 548 191 547 191 531 c 256
- 191 527 189 518 170 518 c 256
- 145 518 136 541 136 548 c 256
- 136 555 137 595 137 595 c 257
+170 515 m 256
+ 144 515 133 539 133 548 c 256
+ 133 555 134 593 134 595 c 256
+ 134 597 136 598 137 598 c 258
+ 148 597 l 258
+ 149 597 151 596 151 594 c 256
+ 151 571 155.080404051 564.939696962 163 559 c 256
+ 167 556 171 554 176 551 c 256
+ 182.859943406 546.884033957 194 540 194 533 c 256
+ 194 528 193 524 191 522 c 256
+ 187 517 180 515 170 515 c 256
 EndSplineSet
 Validated: 1
 EndChar
 
 StartChar: uniE00D
-Encoding: 14 57357 14
+Encoding: 14 57357 13
 GlifName: uniE_00D_
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 83 12
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-84 563 m 257
- 84 563 83 523 83 516 c 256
- 83 509 92 486 117 486 c 256
- 136 486 138 495 138 499 c 256
- 138 515 118 516 110 523 c 257
- 108 525 107 526 107 526 c 258
- 100 533 95 538 95 562 c 257
- 84 563 l 257
+117 483 m 257
+ 91 483 80 507 80 516 c 256
+ 80 523 81 561 81 563 c 256
+ 81 565 83 566 84 566 c 257
+ 95 565 l 257
+ 96 565 98 564 98 562 c 256
+ 98 539 103 534 110 527 c 257
+ 114 524 118 522 123 519 c 257
+ 131 515 141 508 141 501 c 256
+ 141 496 140 492 138 490 c 256
+ 134 485 127 483 117 483 c 257
 EndSplineSet
-Validated: 9
+Validated: 1
 EndChar
 
 StartChar: uniE00E
-Encoding: 15 57358 15
+Encoding: 15 57358 14
 GlifName: uniE_00E_
 Width: 0
 VWidth: 0
@@ -2708,7 +2710,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE00F
-Encoding: 16 57359 16
+Encoding: 16 57359 15
 GlifName: uniE_00F_
 Width: 0
 VWidth: 0
@@ -2726,7 +2728,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE010
-Encoding: 17 57360 17
+Encoding: 17 57360 16
 GlifName: uniE_010
 Width: 0
 VWidth: 0
@@ -2744,7 +2746,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE011
-Encoding: 18 57361 18
+Encoding: 18 57361 17
 GlifName: uniE_011
 Width: 0
 VWidth: 0
@@ -2762,7 +2764,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE012
-Encoding: 19 57362 19
+Encoding: 19 57362 18
 GlifName: uniE_012
 Width: 0
 VWidth: 0
@@ -2780,7 +2782,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE013
-Encoding: 20 57363 20
+Encoding: 20 57363 19
 GlifName: uniE_013
 Width: 0
 VWidth: 0
@@ -2804,12 +2806,11 @@ Validated: 1
 EndChar
 
 StartChar: uniE014
-Encoding: 21 57364 21
+Encoding: 21 57364 20
 GlifName: uniE_014
 Width: 0
 VWidth: 0
 GlyphClass: 2
-Flags: H
 LayerCount: 2
 Fore
 SplineSet
@@ -2826,7 +2827,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE015
-Encoding: 22 57365 22
+Encoding: 22 57365 21
 GlifName: uniE_015
 Width: 0
 VWidth: 0
@@ -2846,7 +2847,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE016
-Encoding: 23 57366 23
+Encoding: 23 57366 22
 GlifName: uniE_016
 Width: 0
 VWidth: 0
@@ -2866,7 +2867,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE017
-Encoding: 24 57367 24
+Encoding: 24 57367 23
 GlifName: uniE_017
 Width: 0
 VWidth: 0
@@ -2888,7 +2889,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE01F
-Encoding: 25 57375 25
+Encoding: 25 57375 24
 GlifName: uniE_01F_
 Width: 0
 VWidth: 0
@@ -2911,7 +2912,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE020
-Encoding: 26 57376 26
+Encoding: 26 57376 25
 GlifName: uniE_020
 Width: 0
 VWidth: 0
@@ -2934,7 +2935,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE021
-Encoding: 27 57377 27
+Encoding: 27 57377 26
 GlifName: uniE_021
 Width: 0
 VWidth: 0
@@ -2957,7 +2958,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE022
-Encoding: 28 57378 28
+Encoding: 28 57378 27
 GlifName: uniE_022
 Width: 0
 VWidth: 0
@@ -2980,7 +2981,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE023
-Encoding: 29 57379 29
+Encoding: 29 57379 28
 GlifName: uniE_023
 Width: 0
 VWidth: 0
@@ -3003,7 +3004,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE024
-Encoding: 30 57380 30
+Encoding: 30 57380 29
 GlifName: uniE_024
 Width: 0
 VWidth: 0
@@ -3020,7 +3021,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE025
-Encoding: 31 57381 31
+Encoding: 31 57381 30
 GlifName: uniE_025
 Width: 0
 VWidth: 0
@@ -3037,7 +3038,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE026
-Encoding: 32 57382 32
+Encoding: 32 57382 31
 GlifName: uniE_026
 Width: 0
 VWidth: 0
@@ -3054,7 +3055,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE027
-Encoding: 33 57383 33
+Encoding: 33 57383 32
 GlifName: uniE_027
 Width: 0
 VWidth: 0
@@ -3071,7 +3072,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE028
-Encoding: 34 57384 34
+Encoding: 34 57384 33
 GlifName: uniE_028
 Width: 0
 VWidth: 0
@@ -3088,7 +3089,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE029
-Encoding: 35 57385 35
+Encoding: 35 57385 34
 GlifName: uniE_029
 Width: 0
 VWidth: 0
@@ -3105,7 +3106,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE02A
-Encoding: 36 57386 36
+Encoding: 36 57386 35
 GlifName: uniE_02A_
 Width: 0
 VWidth: 0
@@ -3122,7 +3123,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE02B
-Encoding: 37 57387 37
+Encoding: 37 57387 36
 GlifName: uniE_02B_
 Width: 0
 VWidth: 0
@@ -3139,7 +3140,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE02C
-Encoding: 38 57388 38
+Encoding: 38 57388 37
 GlifName: uniE_02C_
 Width: 0
 VWidth: 0
@@ -3156,7 +3157,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE02D
-Encoding: 39 57389 39
+Encoding: 39 57389 38
 GlifName: uniE_02D_
 Width: 0
 VWidth: 0
@@ -3173,7 +3174,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE02E
-Encoding: 40 57390 40
+Encoding: 40 57390 39
 GlifName: uniE_02E_
 Width: 0
 VWidth: 0
@@ -3190,7 +3191,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE02F
-Encoding: 41 57391 41
+Encoding: 41 57391 40
 GlifName: uniE_02F_
 Width: 0
 VWidth: 0
@@ -3207,12 +3208,11 @@ Validated: 1
 EndChar
 
 StartChar: uniE030
-Encoding: 42 57392 42
+Encoding: 42 57392 41
 GlifName: uniE_030
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 144 24<938.5 955.5>
 LayerCount: 2
 Fore
 SplineSet
@@ -3225,12 +3225,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE031
-Encoding: 43 57393 43
+Encoding: 43 57393 42
 GlifName: uniE_031
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 144 24<818.5 835.5>
 LayerCount: 2
 Fore
 SplineSet
@@ -3243,12 +3242,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE032
-Encoding: 44 57394 44
+Encoding: 44 57394 43
 GlifName: uniE_032
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 144 24<694.5 712>
 LayerCount: 2
 Fore
 SplineSet
@@ -3261,12 +3259,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE033
-Encoding: 45 57395 45
+Encoding: 45 57395 44
 GlifName: uniE_033
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 144 24<438.5 455.5>
 LayerCount: 2
 Fore
 SplineSet
@@ -3279,12 +3276,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE034
-Encoding: 46 57396 46
+Encoding: 46 57396 45
 GlifName: uniE_034
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 144 24<316.5 334>
 LayerCount: 2
 Fore
 SplineSet
@@ -3297,12 +3293,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE035
-Encoding: 47 57397 47
+Encoding: 47 57397 46
 GlifName: uniE_035
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 144 24<195.5 212.5>
 LayerCount: 2
 Fore
 SplineSet
@@ -3315,7 +3310,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE036
-Encoding: 48 57398 48
+Encoding: 48 57398 47
 GlifName: uniE_036
 Width: 0
 VWidth: 0
@@ -3332,7 +3327,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE037
-Encoding: 49 57399 49
+Encoding: 49 57399 48
 GlifName: uniE_037
 Width: 0
 VWidth: 0
@@ -3349,7 +3344,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE038
-Encoding: 50 57400 50
+Encoding: 50 57400 49
 GlifName: uniE_038
 Width: 0
 VWidth: 0
@@ -3366,7 +3361,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE039
-Encoding: 51 57401 51
+Encoding: 51 57401 50
 GlifName: uniE_039
 Width: 0
 VWidth: 0
@@ -3383,7 +3378,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE03A
-Encoding: 52 57402 52
+Encoding: 52 57402 51
 GlifName: uniE_03A_
 Width: 0
 VWidth: 0
@@ -3400,7 +3395,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE03B
-Encoding: 53 57403 53
+Encoding: 53 57403 52
 GlifName: uniE_03B_
 Width: 0
 VWidth: 0
@@ -3417,7 +3412,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE03C
-Encoding: 54 57404 54
+Encoding: 54 57404 53
 GlifName: uniE_03C_
 Width: 0
 VWidth: 0
@@ -3437,7 +3432,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE03D
-Encoding: 55 57405 55
+Encoding: 55 57405 54
 GlifName: uniE_03D_
 Width: 0
 VWidth: 0
@@ -3458,7 +3453,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE03E
-Encoding: 56 57406 56
+Encoding: 56 57406 55
 GlifName: uniE_03E_
 Width: 0
 VWidth: 0
@@ -3479,7 +3474,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE03F
-Encoding: 57 57407 57
+Encoding: 57 57407 56
 GlifName: uniE_03F_
 Width: 0
 VWidth: 0
@@ -3500,7 +3495,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE040
-Encoding: 58 57408 58
+Encoding: 58 57408 57
 GlifName: uniE_040
 Width: 0
 VWidth: 0
@@ -3521,7 +3516,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE041
-Encoding: 59 57409 59
+Encoding: 59 57409 58
 GlifName: uniE_041
 Width: 0
 VWidth: 0
@@ -3542,7 +3537,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE042
-Encoding: 60 57410 60
+Encoding: 60 57410 59
 GlifName: uniE_042
 Width: 0
 VWidth: 0
@@ -3563,7 +3558,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE043
-Encoding: 61 57411 61
+Encoding: 61 57411 60
 GlifName: uniE_043
 Width: 0
 VWidth: 0
@@ -3584,7 +3579,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE044
-Encoding: 62 57412 62
+Encoding: 62 57412 61
 GlifName: uniE_044
 Width: 0
 VWidth: 0
@@ -3605,7 +3600,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE045
-Encoding: 63 57413 63
+Encoding: 63 57413 62
 GlifName: uniE_045
 Width: 0
 VWidth: 0
@@ -3626,7 +3621,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE046
-Encoding: 64 57414 64
+Encoding: 64 57414 63
 GlifName: uniE_046
 Width: 0
 VWidth: 0
@@ -3647,7 +3642,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE047
-Encoding: 65 57415 65
+Encoding: 65 57415 64
 GlifName: uniE_047
 Width: 0
 VWidth: 0
@@ -3668,7 +3663,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE048
-Encoding: 66 57416 66
+Encoding: 66 57416 65
 GlifName: uniE_048
 Width: 0
 VWidth: 0
@@ -3689,7 +3684,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE049
-Encoding: 67 57417 67
+Encoding: 67 57417 66
 GlifName: uniE_049
 Width: 0
 VWidth: 0
@@ -3710,7 +3705,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE04A
-Encoding: 68 57418 68
+Encoding: 68 57418 67
 GlifName: uniE_04A_
 Width: 0
 VWidth: 0
@@ -3731,7 +3726,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE04B
-Encoding: 69 57419 69
+Encoding: 69 57419 68
 GlifName: uniE_04B_
 Width: 0
 VWidth: 0
@@ -3752,7 +3747,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE04C
-Encoding: 70 57420 70
+Encoding: 70 57420 69
 GlifName: uniE_04C_
 Width: 0
 VWidth: 0
@@ -3773,7 +3768,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE04D
-Encoding: 71 57421 71
+Encoding: 71 57421 70
 GlifName: uniE_04D_
 Width: 0
 VWidth: 0
@@ -3794,7 +3789,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0A0
-Encoding: 72 57504 72
+Encoding: 72 57504 71
 GlifName: uniE_0A_0
 Width: 0
 VWidth: 0
@@ -3802,27 +3797,27 @@ GlyphClass: 2
 LayerCount: 2
 Fore
 SplineSet
-46 924 m 257
- 39 924 35 926 31 930 c 256
- 28 934 27 939 27 944 c 256
- 27 953 30 963 31 967 c 257
- 31 968 34 999 45 999 c 256
- 47 999 53 999 59 970 c 257
- 60 969 60 968 60 967 c 256
- 60 960 64 952 64 945 c 256
- 64 939 63 934 60 930 c 256
- 57 926 52 924 46 924 c 257
- 46 924 l 257
-46 992 m 257
- 44 990 41 983 37 967 c 257
- 37 959 33 951 33 943 c 256
- 33 940 34 936 36 933 c 256
- 38 931 41 930 46 930 c 256
- 50 930 53 931 55 933 c 256
- 57 936 58 940 58 944 c 256
- 58 952 55 961 54 966 c 257
- 54 975 49 985 46 992 c 257
- 46 992 l 257
+46 924 m 261
+ 39 924 35 926 31 930 c 260
+ 28 934 27 939 27 944 c 260
+ 27 953 30 963 31 967 c 261
+ 31 968 34 999 45 999 c 260
+ 47 999 53 999 59 970 c 261
+ 60 969 60 968 60 967 c 260
+ 60 960 64 952 64 945 c 260
+ 64 939 63 934 60 930 c 260
+ 57 926 52 924 46 924 c 261
+ 46 924 l 261
+46 992 m 261
+ 44 990 41 983 37 967 c 261
+ 37 959 33 951 33 943 c 260
+ 33 940 34 936 36 933 c 260
+ 38 931 41 930 46 930 c 260
+ 50 930 53 931 55 933 c 260
+ 57 936 58 940 58 944 c 260
+ 58 952 55 961 54 966 c 261
+ 54 975 49 985 46 992 c 261
+ 46 992 l 261
 87 831 m 257
  80 831 75 833 72 837 c 256
  69 841 68 847 68 853 c 256
@@ -4190,7 +4185,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0A1
-Encoding: 73 57505 73
+Encoding: 73 57505 72
 GlifName: uniE_0A_1
 Width: 0
 VWidth: 0
@@ -4198,48 +4193,51 @@ GlyphClass: 2
 LayerCount: 2
 Fore
 SplineSet
-32 0 m 257
- 26 0 16 2 16 9 c 258
- 16 23 l 258
- 16 29 26 31 31 31 c 256
- 37 31 47 29 47 23 c 258
- 47 9 l 258
- 47 2 37 0 32 0 c 257
- 32 0 l 257
-22 9 m 257
- 23 8 27 6 31 6 c 256
- 36 6 40 8 41 9 c 257
- 41 23 l 257
- 40 24 35 25 32 25 c 256
- 27 25 23 24 22 23 c 257
- 22 9 l 257
+32 0 m 261
+ 26 0 16 2 16 9 c 262
+ 16 23 l 262
+ 16 29 26 31 31 31 c 260
+ 37 31 47 29 47 23 c 262
+ 47 9 l 262
+ 47 2 37 0 32 0 c 261
+ 32 0 l 261
+22 9 m 261
+ 23 8 27 6 31 6 c 260
+ 36 6 40 8 41 9 c 261
+ 41 23 l 261
+ 40 24 35 25 32 25 c 260
+ 27 25 23 24 22 23 c 261
+ 22 9 l 261
 EndSplineSet
 Validated: 5
 EndChar
 
 StartChar: uniE0A2
-Encoding: 74 57506 74
+Encoding: 74 57506 73
 GlifName: uniE_0A_2
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-45 996 m 257
- 41 996 35 972 34 967 c 256
- 33 965 30 955 30 946 c 256
- 30 936 33 927 46 927 c 256
- 57 927 61 934 61 943 c 256
- 61 952 57 962 56 967 c 256
- 56 974 52 996 45 996 c 257
- 45 996 l 257
+46 924 m 257
+ 39 924 35 926 31 930 c 256
+ 28 934 27 939 27 944 c 256
+ 27 953 30 963 31 967 c 257
+ 31 968 34 999 45 999 c 256
+ 47 999 53 999 59 970 c 257
+ 60 969 60 968 60 967 c 256
+ 60 960 64 952 64 945 c 256
+ 64 939 63 934 60 930 c 256
+ 57 926 52 924 46 924 c 257
+ 46 924 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0A3
-Encoding: 75 57507 75
+Encoding: 75 57507 74
 GlifName: uniE_0A_3
 Width: 0
 VWidth: 0
@@ -4258,49 +4256,56 @@ Validated: 5
 EndChar
 
 StartChar: uniE0A4
-Encoding: 76 57508 76
+Encoding: 76 57508 75
 GlifName: uniE_0A_4
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-86 903 m 257
- 82 903 76 880 75 875 c 256
- 74 873 71 862 71 853 c 256
- 71 843 74 834 87 834 c 256
- 99 834 102 843 102 852 c 256
- 102 861 98 871 97 875 c 256
- 97 882 91 903 86 903 c 257
- 86 903 l 257
+87 831 m 257
+ 80 831 75 833 72 837 c 256
+ 69 841 68 847 68 853 c 256
+ 68 862 70 870 71 874 c 257
+ 71 879 78 906 86 906 c 256
+ 88 906 94 906 100 877 c 257
+ 100 876 101 876 101 874 c 256
+ 101 868 104 860 104 853 c 256
+ 104 847 103 841 100 837 c 256
+ 97 833 93 831 87 831 c 257
+ 87 831 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0A5
-Encoding: 77 57509 77
+Encoding: 77 57509 76
 GlifName: uniE_0A_5
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-119 871 m 257
- 119 871 119 833 119 826 c 256
- 119 819 127 797 147 797 c 256
- 163 797 165 805 165 809 c 256
- 165 823 148 825 141 833 c 257
- 139 835 138 836 138 836 c 258
- 133 842 129 847 129 870 c 257
- 119 871 l 257
+147 794 m 257
+ 125 794 116 817 116 826 c 258
+ 116 871 l 258
+ 116 873 118 873 119 874 c 257
+ 129 873 l 257
+ 130 873 132 872 132 870 c 256
+ 132 848 136 843 142 836 c 257
+ 142 836 149 831 153 829 c 256
+ 154 828 168 819 168 812 c 256
+ 168 807 168 803 165 800 c 256
+ 161 796 155 794 147 794 c 257
+ 147 794 l 257
 EndSplineSet
-Validated: 9
 EndChar
 
 StartChar: uniE0A6
-Encoding: 78 57510 78
+Encoding: 78 57510 77
 GlifName: uniE_0A_6
 Width: 0
 VWidth: 0
@@ -4319,7 +4324,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0A7
-Encoding: 79 57511 79
+Encoding: 79 57511 78
 GlifName: uniE_0A_7
 Width: 0
 VWidth: 0
@@ -4338,28 +4343,30 @@ Validated: 5
 EndChar
 
 StartChar: uniE0A8
-Encoding: 80 57512 80
+Encoding: 80 57512 79
 GlifName: uniE_0A_8
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-92 637 m 257
- 101 637 139 639 139 651 c 256
- 139 657 137 659 134 659 c 256
- 132 659 129 657 127 657 c 256
- 121 655 105 651 93 650 c 256
- 88 650 85 646 85 643 c 256
- 85 640 88 637 92 637 c 257
- 92 637 l 257
+92 634 m 257
+ 86 634 83 638 82 643 c 256
+ 82 648 85 653 93 653 c 256
+ 103 654 117 657 123 659 c 257
+ 124 659 125 659 126 660 c 257
+ 130 660 132 661 134 661 c 256
+ 137 661 142 660 142 651 c 256
+ 142 644 134 639 119 637 c 257
+ 109 634 97 634 92 634 c 257
+ 92 634 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0A9
-Encoding: 81 57513 81
+Encoding: 81 57513 80
 GlifName: uniE_0A_9
 Width: 0
 VWidth: 0
@@ -4378,49 +4385,52 @@ Validated: 5
 EndChar
 
 StartChar: uniE0AA
-Encoding: 82 57514 82
+Encoding: 82 57514 81
 GlifName: uniE_0A_A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-63 525 m 257
- 106 525 l 258
- 112 525 116 530 116 535 c 256
- 116 539 113 544 105 544 c 256
- 95 544 92 535 92 535 c 257
- 63 535 l 258
- 59 535 57 532 57 530 c 256
- 57 527 59 525 63 525 c 257
- 63 525 l 257
+106 522 m 257
+ 63 522 l 258
+ 58 522 54 525 54 530 c 256
+ 54 534 57 538 63 538 c 258
+ 90 538 l 257
+ 92 542 96 547 105 547 c 256
+ 111 547 118 543 118 535 c 256
+ 118 532 117 529 115 526 c 256
+ 113 523 109 522 106 522 c 257
+ 106 522 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0AB
-Encoding: 83 57515 83
+Encoding: 83 57515 82
 GlifName: uniE_0A_B_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-127 504 m 257
- 141 504 l 258
- 149 504 153 509 153 514 c 256
- 153 519 150 523 145 523 c 258
- 145 523 143 523 141 523 c 256
- 136 523 127 521 127 504 c 257
- 127 504 l 257
+141 501 m 257
+ 127 501 l 258
+ 125 501 124 502 124 504 c 256
+ 124 525 136 527 141 527 c 256
+ 143 527 144 527 145 526 c 257
+ 152 526 156 520 156 514 c 256
+ 156 510 154 507 152 505 c 256
+ 150 503 147 501 141 501 c 257
+ 141 501 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0AC
-Encoding: 84 57516 84
+Encoding: 84 57516 83
 GlifName: uniE_0A_C_
 Width: 0
 VWidth: 0
@@ -4439,7 +4449,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0AD
-Encoding: 85 57517 85
+Encoding: 85 57517 84
 GlifName: uniE_0A_D_
 Width: 0
 VWidth: 0
@@ -4460,7 +4470,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0AE
-Encoding: 86 57518 86
+Encoding: 86 57518 85
 GlifName: uniE_0A_E_
 Width: 0
 VWidth: 0
@@ -4481,7 +4491,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0AF
-Encoding: 87 57519 87
+Encoding: 87 57519 86
 GlifName: uniE_0A_F_
 Width: 0
 VWidth: 0
@@ -4502,7 +4512,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0B0
-Encoding: 88 57520 88
+Encoding: 88 57520 87
 GlifName: uniE_0B_0
 Width: 0
 VWidth: 0
@@ -4523,7 +4533,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0B1
-Encoding: 89 57521 89
+Encoding: 89 57521 88
 GlifName: uniE_0B_1
 Width: 0
 VWidth: 0
@@ -4544,7 +4554,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0B2
-Encoding: 90 57522 90
+Encoding: 90 57522 89
 GlifName: uniE_0B_2
 Width: 0
 VWidth: 0
@@ -4563,7 +4573,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0B3
-Encoding: 91 57523 91
+Encoding: 91 57523 90
 GlifName: uniE_0B_3
 Width: 0
 VWidth: 0
@@ -4582,7 +4592,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0B4
-Encoding: 92 57524 92
+Encoding: 92 57524 91
 GlifName: uniE_0B_4
 Width: 0
 VWidth: 0
@@ -4603,7 +4613,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0B5
-Encoding: 93 57525 93
+Encoding: 93 57525 92
 GlifName: uniE_0B_5
 Width: 0
 VWidth: 0
@@ -4622,112 +4632,112 @@ Validated: 5
 EndChar
 
 StartChar: uniE0B6
-Encoding: 94 57526 94
+Encoding: 94 57526 93
 GlifName: uniE_0B_6
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-32 72 m 257
- 36 72 44 74 44 78 c 258
- 44 92 l 258
- 44 95 37 97 32 97 c 257
- 26 97 19 95 19 92 c 258
- 19 78 l 258
- 19 74 26 72 32 72 c 257
- 32 72 l 257
+32 69 m 257
+ 26 69 16 71 16 78 c 258
+ 16 92 l 258
+ 16 98 26 100 31 100 c 256
+ 37 100 47 98 47 92 c 258
+ 47 78 l 258
+ 47 71 37 69 32 69 c 257
+ 32 69 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0B7
-Encoding: 95 57527 95
+Encoding: 95 57527 94
 GlifName: uniE_0B_7
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-66 56 m 257
- 70 56 77 58 77 62 c 258
- 77 76 l 258
- 77 79 70 81 66 81 c 257
- 60 81 53 79 53 76 c 258
- 53 62 l 258
- 53 58 60 56 66 56 c 257
- 66 56 l 257
+66 53 m 257
+ 60 53 50 55 50 62 c 258
+ 50 76 l 258
+ 50 82 60 84 64 84 c 256
+ 70 84 80 82 80 76 c 258
+ 80 62 l 258
+ 80 55 70 53 66 53 c 257
+ 66 53 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0B8
-Encoding: 96 57528 96
+Encoding: 96 57528 95
 GlifName: uniE_0B_8
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-32 37 m 257
- 36 37 44 39 44 43 c 258
- 44 57 l 258
- 44 60 37 62 32 62 c 257
- 26 62 19 60 19 57 c 258
- 19 43 l 258
- 19 39 26 37 32 37 c 257
- 32 37 l 257
+32 34 m 257
+ 26 34 16 36 16 43 c 258
+ 16 57 l 258
+ 16 63 26 65 31 65 c 256
+ 37 65 47 63 47 57 c 258
+ 47 43 l 258
+ 47 36 37 34 32 34 c 257
+ 32 34 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0B9
-Encoding: 97 57529 97
+Encoding: 97 57529 96
 GlifName: uniE_0B_9
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-66 22 m 257
- 70 22 77 24 77 27 c 258
- 77 42 l 258
- 77 45 70 47 66 47 c 257
- 60 47 53 45 53 42 c 258
- 53 27 l 258
- 53 24 60 22 66 22 c 257
- 66 22 l 257
+66 19 m 257
+ 60 19 50 21 50 27 c 258
+ 50 42 l 258
+ 50 48 60 50 64 50 c 256
+ 70 50 80 48 80 42 c 258
+ 80 27 l 258
+ 80 21 70 19 66 19 c 257
+ 66 19 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0BA
-Encoding: 98 57530 98
+Encoding: 98 57530 97
 GlifName: uniE_0B_A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-32 3 m 257
- 36 3 44 5 44 9 c 258
- 44 23 l 258
- 44 26 37 28 32 28 c 257
- 26 28 19 26 19 23 c 258
- 19 9 l 258
- 19 5 26 3 32 3 c 257
- 32 3 l 257
+32 0 m 257
+ 26 0 16 2 16 9 c 258
+ 16 23 l 258
+ 16 29 26 31 31 31 c 256
+ 37 31 47 29 47 23 c 258
+ 47 9 l 258
+ 47 2 37 0 32 0 c 257
+ 32 0 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE0BB
-Encoding: 99 57531 99
+Encoding: 99 57531 98
 GlifName: uniE_0B_B_
 Width: 0
 VWidth: 0
@@ -4752,7 +4762,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0BC
-Encoding: 100 57532 100
+Encoding: 100 57532 99
 GlifName: uniE_0B_C_
 Width: 0
 VWidth: 0
@@ -4777,7 +4787,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0BD
-Encoding: 101 57533 101
+Encoding: 101 57533 100
 GlifName: uniE_0B_D_
 Width: 0
 VWidth: 0
@@ -4802,7 +4812,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0BE
-Encoding: 102 57534 102
+Encoding: 102 57534 101
 GlifName: uniE_0B_E_
 Width: 0
 VWidth: 0
@@ -4827,7 +4837,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0BF
-Encoding: 103 57535 103
+Encoding: 103 57535 102
 GlifName: uniE_0B_F_
 Width: 0
 VWidth: 0
@@ -4852,7 +4862,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0C0
-Encoding: 104 57536 104
+Encoding: 104 57536 103
 GlifName: uniE_0C_0
 Width: 0
 VWidth: 0
@@ -4877,7 +4887,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0C1
-Encoding: 105 57537 105
+Encoding: 105 57537 104
 GlifName: uniE_0C_1
 Width: 0
 VWidth: 0
@@ -4894,7 +4904,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0C2
-Encoding: 106 57538 106
+Encoding: 106 57538 105
 GlifName: uniE_0C_2
 Width: 0
 VWidth: 0
@@ -4911,7 +4921,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0C3
-Encoding: 107 57539 107
+Encoding: 107 57539 106
 GlifName: uniE_0C_3
 Width: 0
 VWidth: 0
@@ -4928,7 +4938,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0C4
-Encoding: 108 57540 108
+Encoding: 108 57540 107
 GlifName: uniE_0C_4
 Width: 0
 VWidth: 0
@@ -4945,7 +4955,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0C5
-Encoding: 109 57541 109
+Encoding: 109 57541 108
 GlifName: uniE_0C_5
 Width: 0
 VWidth: 0
@@ -4962,7 +4972,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0C6
-Encoding: 110 57542 110
+Encoding: 110 57542 109
 GlifName: uniE_0C_6
 Width: 0
 VWidth: 0
@@ -4979,7 +4989,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0C7
-Encoding: 111 57543 111
+Encoding: 111 57543 110
 GlifName: uniE_0C_7
 Width: 0
 VWidth: 0
@@ -4997,7 +5007,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0C8
-Encoding: 112 57544 112
+Encoding: 112 57544 111
 GlifName: uniE_0C_8
 Width: 0
 VWidth: 0
@@ -5015,7 +5025,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0C9
-Encoding: 113 57545 113
+Encoding: 113 57545 112
 GlifName: uniE_0C_9
 Width: 0
 VWidth: 0
@@ -5033,7 +5043,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0CA
-Encoding: 114 57546 114
+Encoding: 114 57546 113
 GlifName: uniE_0C_A_
 Width: 0
 VWidth: 0
@@ -5051,7 +5061,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0CB
-Encoding: 115 57547 115
+Encoding: 115 57547 114
 GlifName: uniE_0C_B_
 Width: 0
 VWidth: 0
@@ -5069,7 +5079,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0CC
-Encoding: 116 57548 116
+Encoding: 116 57548 115
 GlifName: uniE_0C_C_
 Width: 0
 VWidth: 0
@@ -5087,7 +5097,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0CD
-Encoding: 117 57549 117
+Encoding: 117 57549 116
 GlifName: uniE_0C_D_
 Width: 0
 VWidth: 0
@@ -5104,7 +5114,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0CE
-Encoding: 118 57550 118
+Encoding: 118 57550 117
 GlifName: uniE_0C_E_
 Width: 0
 VWidth: 0
@@ -5121,7 +5131,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0CF
-Encoding: 119 57551 119
+Encoding: 119 57551 118
 GlifName: uniE_0C_F_
 Width: 0
 VWidth: 0
@@ -5138,7 +5148,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0D0
-Encoding: 120 57552 120
+Encoding: 120 57552 119
 GlifName: uniE_0D_0
 Width: 0
 VWidth: 0
@@ -5155,7 +5165,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0D1
-Encoding: 121 57553 121
+Encoding: 121 57553 120
 GlifName: uniE_0D_1
 Width: 0
 VWidth: 0
@@ -5172,7 +5182,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0D2
-Encoding: 122 57554 122
+Encoding: 122 57554 121
 GlifName: uniE_0D_2
 Width: 0
 VWidth: 0
@@ -5189,7 +5199,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0D3
-Encoding: 123 57555 123
+Encoding: 123 57555 122
 GlifName: uniE_0D_3
 Width: 0
 VWidth: 0
@@ -5206,7 +5216,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0D4
-Encoding: 124 57556 124
+Encoding: 124 57556 123
 GlifName: uniE_0D_4
 Width: 0
 VWidth: 0
@@ -5223,7 +5233,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0D5
-Encoding: 125 57557 125
+Encoding: 125 57557 124
 GlifName: uniE_0D_5
 Width: 0
 VWidth: 0
@@ -5240,7 +5250,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0D6
-Encoding: 126 57558 126
+Encoding: 126 57558 125
 GlifName: uniE_0D_6
 Width: 0
 VWidth: 0
@@ -5257,7 +5267,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0D7
-Encoding: 127 57559 127
+Encoding: 127 57559 126
 GlifName: uniE_0D_7
 Width: 0
 VWidth: 0
@@ -5274,7 +5284,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0D8
-Encoding: 128 57560 128
+Encoding: 128 57560 127
 GlifName: uniE_0D_8
 Width: 0
 VWidth: 0
@@ -5291,7 +5301,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE0D9
-Encoding: 129 57561 129
+Encoding: 129 57561 128
 GlifName: uniE_0D_9
 Width: 0
 VWidth: 0
@@ -5312,7 +5322,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0DA
-Encoding: 130 57562 130
+Encoding: 130 57562 129
 GlifName: uniE_0D_A_
 Width: 0
 VWidth: 0
@@ -5332,7 +5342,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0DB
-Encoding: 131 57563 131
+Encoding: 131 57563 130
 GlifName: uniE_0D_B_
 Width: 0
 VWidth: 0
@@ -5352,7 +5362,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0DC
-Encoding: 132 57564 132
+Encoding: 132 57564 131
 GlifName: uniE_0D_C_
 Width: 0
 VWidth: 0
@@ -5372,7 +5382,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE0DD
-Encoding: 133 57565 133
+Encoding: 133 57565 132
 GlifName: uniE_0D_D_
 Width: 0
 VWidth: 0
@@ -5394,7 +5404,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0DE
-Encoding: 134 57566 134
+Encoding: 134 57566 133
 GlifName: uniE_0D_E_
 Width: 0
 VWidth: 0
@@ -5416,7 +5426,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0DF
-Encoding: 135 57567 135
+Encoding: 135 57567 134
 GlifName: uniE_0D_F_
 Width: 0
 VWidth: 0
@@ -5438,7 +5448,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E0
-Encoding: 136 57568 136
+Encoding: 136 57568 135
 GlifName: uniE_0E_0
 Width: 0
 VWidth: 0
@@ -5460,7 +5470,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E1
-Encoding: 137 57569 137
+Encoding: 137 57569 136
 GlifName: uniE_0E_1
 Width: 0
 VWidth: 0
@@ -5482,7 +5492,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E2
-Encoding: 138 57570 138
+Encoding: 138 57570 137
 GlifName: uniE_0E_2
 Width: 0
 VWidth: 0
@@ -5504,7 +5514,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E3
-Encoding: 139 57571 139
+Encoding: 139 57571 138
 GlifName: uniE_0E_3
 Width: 0
 VWidth: 0
@@ -5526,7 +5536,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E4
-Encoding: 140 57572 140
+Encoding: 140 57572 139
 GlifName: uniE_0E_4
 Width: 0
 VWidth: 0
@@ -5548,7 +5558,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E5
-Encoding: 141 57573 141
+Encoding: 141 57573 140
 GlifName: uniE_0E_5
 Width: 0
 VWidth: 0
@@ -5570,7 +5580,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E6
-Encoding: 142 57574 142
+Encoding: 142 57574 141
 GlifName: uniE_0E_6
 Width: 0
 VWidth: 0
@@ -5592,7 +5602,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E7
-Encoding: 143 57575 143
+Encoding: 143 57575 142
 GlifName: uniE_0E_7
 Width: 0
 VWidth: 0
@@ -5614,7 +5624,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E8
-Encoding: 144 57576 144
+Encoding: 144 57576 143
 GlifName: uniE_0E_8
 Width: 0
 VWidth: 0
@@ -5636,7 +5646,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0E9
-Encoding: 145 57577 145
+Encoding: 145 57577 144
 GlifName: uniE_0E_9
 Width: 0
 VWidth: 0
@@ -5658,7 +5668,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0EA
-Encoding: 146 57578 146
+Encoding: 146 57578 145
 GlifName: uniE_0E_A_
 Width: 0
 VWidth: 0
@@ -5680,7 +5690,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0EB
-Encoding: 147 57579 147
+Encoding: 147 57579 146
 GlifName: uniE_0E_B_
 Width: 0
 VWidth: 0
@@ -5702,7 +5712,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0EC
-Encoding: 148 57580 148
+Encoding: 148 57580 147
 GlifName: uniE_0E_C_
 Width: 0
 VWidth: 0
@@ -5724,7 +5734,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0ED
-Encoding: 149 57581 149
+Encoding: 149 57581 148
 GlifName: uniE_0E_D_
 Width: 0
 VWidth: 0
@@ -5746,7 +5756,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0EE
-Encoding: 150 57582 150
+Encoding: 150 57582 149
 GlifName: uniE_0E_E_
 Width: 0
 VWidth: 0
@@ -5768,7 +5778,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0EF
-Encoding: 151 57583 151
+Encoding: 151 57583 150
 GlifName: uniE_0E_F_
 Width: 0
 VWidth: 0
@@ -5790,7 +5800,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0F0
-Encoding: 152 57584 152
+Encoding: 152 57584 151
 GlifName: uniE_0F_0
 Width: 0
 VWidth: 0
@@ -5812,7 +5822,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE0F1
-Encoding: 153 57585 153
+Encoding: 153 57585 152
 GlifName: uniE_0F_1
 Width: 0
 VWidth: 0
@@ -5836,7 +5846,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE140
-Encoding: 154 57664 154
+Encoding: 154 57664 153
 GlifName: uniE_140
 Width: 0
 VWidth: 0
@@ -6286,7 +6296,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE141
-Encoding: 155 57665 155
+Encoding: 155 57665 154
 GlifName: uniE_141
 Width: 0
 VWidth: 0
@@ -6307,7 +6317,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE142
-Encoding: 156 57666 156
+Encoding: 156 57666 155
 GlifName: uniE_142
 Width: 0
 VWidth: 0
@@ -6334,7 +6344,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE143
-Encoding: 157 57667 157
+Encoding: 157 57667 156
 GlifName: uniE_143
 Width: 0
 VWidth: 0
@@ -6359,7 +6369,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE144
-Encoding: 158 57668 158
+Encoding: 158 57668 157
 GlifName: uniE_144
 Width: 0
 VWidth: 0
@@ -6378,7 +6388,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE145
-Encoding: 159 57669 159
+Encoding: 159 57669 158
 GlifName: uniE_145
 Width: 0
 VWidth: 0
@@ -6400,7 +6410,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE146
-Encoding: 160 57670 160
+Encoding: 160 57670 159
 GlifName: uniE_146
 Width: 0
 VWidth: 0
@@ -6419,7 +6429,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE147
-Encoding: 161 57671 161
+Encoding: 161 57671 160
 GlifName: uniE_147
 Width: 0
 VWidth: 0
@@ -6438,7 +6448,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE148
-Encoding: 162 57672 162
+Encoding: 162 57672 161
 GlifName: uniE_148
 Width: 0
 VWidth: 0
@@ -6457,7 +6467,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE149
-Encoding: 163 57673 163
+Encoding: 163 57673 162
 GlifName: uniE_149
 Width: 0
 VWidth: 0
@@ -6476,7 +6486,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE14A
-Encoding: 164 57674 164
+Encoding: 164 57674 163
 GlifName: uniE_14A_
 Width: 0
 VWidth: 0
@@ -6498,7 +6508,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE14B
-Encoding: 165 57675 165
+Encoding: 165 57675 164
 GlifName: uniE_14B_
 Width: 0
 VWidth: 0
@@ -6518,7 +6528,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE14C
-Encoding: 166 57676 166
+Encoding: 166 57676 165
 GlifName: uniE_14C_
 Width: 0
 VWidth: 0
@@ -6539,7 +6549,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE14D
-Encoding: 167 57677 167
+Encoding: 167 57677 166
 GlifName: uniE_14D_
 Width: 0
 VWidth: 0
@@ -6558,7 +6568,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE14E
-Encoding: 168 57678 168
+Encoding: 168 57678 167
 GlifName: uniE_14E_
 Width: 0
 VWidth: 0
@@ -6577,7 +6587,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE14F
-Encoding: 169 57679 169
+Encoding: 169 57679 168
 GlifName: uniE_14F_
 Width: 0
 VWidth: 0
@@ -6597,7 +6607,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE150
-Encoding: 170 57680 170
+Encoding: 170 57680 169
 GlifName: uniE_150
 Width: 0
 VWidth: 0
@@ -6618,7 +6628,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE151
-Encoding: 171 57681 171
+Encoding: 171 57681 170
 GlifName: uniE_151
 Width: 0
 VWidth: 0
@@ -6637,7 +6647,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE152
-Encoding: 172 57682 172
+Encoding: 172 57682 171
 GlifName: uniE_152
 Width: 0
 VWidth: 0
@@ -6656,7 +6666,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE153
-Encoding: 173 57683 173
+Encoding: 173 57683 172
 GlifName: uniE_153
 Width: 0
 VWidth: 0
@@ -6675,7 +6685,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE154
-Encoding: 174 57684 174
+Encoding: 174 57684 173
 GlifName: uniE_154
 Width: 0
 VWidth: 0
@@ -6697,7 +6707,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE155
-Encoding: 175 57685 175
+Encoding: 175 57685 174
 GlifName: uniE_155
 Width: 0
 VWidth: 0
@@ -6716,7 +6726,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE156
-Encoding: 176 57686 176
+Encoding: 176 57686 175
 GlifName: uniE_156
 Width: 0
 VWidth: 0
@@ -6736,7 +6746,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE157
-Encoding: 177 57687 177
+Encoding: 177 57687 176
 GlifName: uniE_157
 Width: 0
 VWidth: 0
@@ -6762,7 +6772,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE158
-Encoding: 178 57688 178
+Encoding: 178 57688 177
 GlifName: uniE_158
 Width: 0
 VWidth: 0
@@ -6783,7 +6793,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE159
-Encoding: 179 57689 179
+Encoding: 179 57689 178
 GlifName: uniE_159
 Width: 0
 VWidth: 0
@@ -6809,7 +6819,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE15A
-Encoding: 180 57690 180
+Encoding: 180 57690 179
 GlifName: uniE_15A_
 Width: 0
 VWidth: 0
@@ -6834,7 +6844,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE15B
-Encoding: 181 57691 181
+Encoding: 181 57691 180
 GlifName: uniE_15B_
 Width: 0
 VWidth: 0
@@ -6859,7 +6869,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE15C
-Encoding: 182 57692 182
+Encoding: 182 57692 181
 GlifName: uniE_15C_
 Width: 0
 VWidth: 0
@@ -6884,7 +6894,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE15D
-Encoding: 183 57693 183
+Encoding: 183 57693 182
 GlifName: uniE_15D_
 Width: 0
 VWidth: 0
@@ -6909,7 +6919,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE15E
-Encoding: 184 57694 184
+Encoding: 184 57694 183
 GlifName: uniE_15E_
 Width: 0
 VWidth: 0
@@ -6934,7 +6944,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE15F
-Encoding: 185 57695 185
+Encoding: 185 57695 184
 GlifName: uniE_15F_
 Width: 0
 VWidth: 0
@@ -6959,7 +6969,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE160
-Encoding: 186 57696 186
+Encoding: 186 57696 185
 GlifName: uniE_160
 Width: 0
 VWidth: 0
@@ -6978,7 +6988,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE161
-Encoding: 187 57697 187
+Encoding: 187 57697 186
 GlifName: uniE_161
 Width: 0
 VWidth: 0
@@ -6995,7 +7005,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE162
-Encoding: 188 57698 188
+Encoding: 188 57698 187
 GlifName: uniE_162
 Width: 0
 VWidth: 0
@@ -7012,7 +7022,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE163
-Encoding: 189 57699 189
+Encoding: 189 57699 188
 GlifName: uniE_163
 Width: 0
 VWidth: 0
@@ -7029,7 +7039,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE164
-Encoding: 190 57700 190
+Encoding: 190 57700 189
 GlifName: uniE_164
 Width: 0
 VWidth: 0
@@ -7046,7 +7056,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE165
-Encoding: 191 57701 191
+Encoding: 191 57701 190
 GlifName: uniE_165
 Width: 0
 VWidth: 0
@@ -7063,7 +7073,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE166
-Encoding: 192 57702 192
+Encoding: 192 57702 191
 GlifName: uniE_166
 Width: 0
 VWidth: 0
@@ -7081,7 +7091,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE167
-Encoding: 193 57703 193
+Encoding: 193 57703 192
 GlifName: uniE_167
 Width: 0
 VWidth: 0
@@ -7099,7 +7109,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE168
-Encoding: 194 57704 194
+Encoding: 194 57704 193
 GlifName: uniE_168
 Width: 0
 VWidth: 0
@@ -7117,7 +7127,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE169
-Encoding: 195 57705 195
+Encoding: 195 57705 194
 GlifName: uniE_169
 Width: 0
 VWidth: 0
@@ -7135,7 +7145,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE16A
-Encoding: 196 57706 196
+Encoding: 196 57706 195
 GlifName: uniE_16A_
 Width: 0
 VWidth: 0
@@ -7153,7 +7163,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE16B
-Encoding: 197 57707 197
+Encoding: 197 57707 196
 GlifName: uniE_16B_
 Width: 0
 VWidth: 0
@@ -7170,7 +7180,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE16C
-Encoding: 198 57708 198
+Encoding: 198 57708 197
 GlifName: uniE_16C_
 Width: 0
 VWidth: 0
@@ -7187,7 +7197,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE16D
-Encoding: 199 57709 199
+Encoding: 199 57709 198
 GlifName: uniE_16D_
 Width: 0
 VWidth: 0
@@ -7204,7 +7214,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE16E
-Encoding: 200 57710 200
+Encoding: 200 57710 199
 GlifName: uniE_16E_
 Width: 0
 VWidth: 0
@@ -7221,7 +7231,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE16F
-Encoding: 201 57711 201
+Encoding: 201 57711 200
 GlifName: uniE_16F_
 Width: 0
 VWidth: 0
@@ -7238,7 +7248,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE170
-Encoding: 202 57712 202
+Encoding: 202 57712 201
 GlifName: uniE_170
 Width: 0
 VWidth: 0
@@ -7255,7 +7265,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE171
-Encoding: 203 57713 203
+Encoding: 203 57713 202
 GlifName: uniE_171
 Width: 0
 VWidth: 0
@@ -7272,7 +7282,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE172
-Encoding: 204 57714 204
+Encoding: 204 57714 203
 GlifName: uniE_172
 Width: 0
 VWidth: 0
@@ -7289,7 +7299,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE173
-Encoding: 205 57715 205
+Encoding: 205 57715 204
 GlifName: uniE_173
 Width: 0
 VWidth: 0
@@ -7306,7 +7316,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE174
-Encoding: 206 57716 206
+Encoding: 206 57716 205
 GlifName: uniE_174
 Width: 0
 VWidth: 0
@@ -7323,7 +7333,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE175
-Encoding: 207 57717 207
+Encoding: 207 57717 206
 GlifName: uniE_175
 Width: 0
 VWidth: 0
@@ -7345,7 +7355,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE176
-Encoding: 208 57718 208
+Encoding: 208 57718 207
 GlifName: uniE_176
 Width: 0
 VWidth: 0
@@ -7367,7 +7377,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE177
-Encoding: 209 57719 209
+Encoding: 209 57719 208
 GlifName: uniE_177
 Width: 0
 VWidth: 0
@@ -7398,7 +7408,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE178
-Encoding: 210 57720 210
+Encoding: 210 57720 209
 GlifName: uniE_178
 Width: 0
 VWidth: 0
@@ -7420,7 +7430,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE179
-Encoding: 211 57721 211
+Encoding: 211 57721 210
 GlifName: uniE_179
 Width: 0
 VWidth: 0
@@ -7442,7 +7452,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE17A
-Encoding: 212 57722 212
+Encoding: 212 57722 211
 GlifName: uniE_17A_
 Width: 0
 VWidth: 0
@@ -7464,7 +7474,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE17B
-Encoding: 213 57723 213
+Encoding: 213 57723 212
 GlifName: uniE_17B_
 Width: 0
 VWidth: 0
@@ -7486,7 +7496,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE17C
-Encoding: 214 57724 214
+Encoding: 214 57724 213
 GlifName: uniE_17C_
 Width: 0
 VWidth: 0
@@ -7508,7 +7518,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE17D
-Encoding: 215 57725 215
+Encoding: 215 57725 214
 GlifName: uniE_17D_
 Width: 0
 VWidth: 0
@@ -7530,7 +7540,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE17E
-Encoding: 216 57726 216
+Encoding: 216 57726 215
 GlifName: uniE_17E_
 Width: 0
 VWidth: 0
@@ -7552,7 +7562,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE17F
-Encoding: 217 57727 217
+Encoding: 217 57727 216
 GlifName: uniE_17F_
 Width: 0
 VWidth: 0
@@ -7574,7 +7584,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE180
-Encoding: 218 57728 218
+Encoding: 218 57728 217
 GlifName: uniE_180
 Width: 0
 VWidth: 0
@@ -7596,7 +7606,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE181
-Encoding: 219 57729 219
+Encoding: 219 57729 218
 GlifName: uniE_181
 Width: 0
 VWidth: 0
@@ -7618,7 +7628,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE182
-Encoding: 220 57730 220
+Encoding: 220 57730 219
 GlifName: uniE_182
 Width: 0
 VWidth: 0
@@ -7640,7 +7650,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE183
-Encoding: 221 57731 221
+Encoding: 221 57731 220
 GlifName: uniE_183
 Width: 0
 VWidth: 0
@@ -7662,7 +7672,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE184
-Encoding: 222 57732 222
+Encoding: 222 57732 221
 GlifName: uniE_184
 Width: 0
 VWidth: 0
@@ -7684,7 +7694,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE185
-Encoding: 223 57733 223
+Encoding: 223 57733 222
 GlifName: uniE_185
 Width: 0
 VWidth: 0
@@ -7706,7 +7716,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE186
-Encoding: 224 57734 224
+Encoding: 224 57734 223
 GlifName: uniE_186
 Width: 0
 VWidth: 0
@@ -7728,7 +7738,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE187
-Encoding: 225 57735 225
+Encoding: 225 57735 224
 GlifName: uniE_187
 Width: 0
 VWidth: 0
@@ -7750,7 +7760,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE188
-Encoding: 226 57736 226
+Encoding: 226 57736 225
 GlifName: uniE_188
 Width: 0
 VWidth: 0
@@ -7772,7 +7782,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE189
-Encoding: 227 57737 227
+Encoding: 227 57737 226
 GlifName: uniE_189
 Width: 0
 VWidth: 0
@@ -7794,7 +7804,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE18A
-Encoding: 228 57738 228
+Encoding: 228 57738 227
 GlifName: uniE_18A_
 Width: 0
 VWidth: 0
@@ -7816,7 +7826,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE18B
-Encoding: 229 57739 229
+Encoding: 229 57739 228
 GlifName: uniE_18B_
 Width: 0
 VWidth: 0
@@ -7838,7 +7848,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE18C
-Encoding: 230 57740 230
+Encoding: 230 57740 229
 GlifName: uniE_18C_
 Width: 0
 VWidth: 0
@@ -7860,7 +7870,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE18D
-Encoding: 231 57741 231
+Encoding: 231 57741 230
 GlifName: uniE_18D_
 Width: 0
 VWidth: 0
@@ -7882,7 +7892,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE1E0
-Encoding: 232 57824 232
+Encoding: 232 57824 231
 GlifName: uniE_1E_0
 Width: 0
 VWidth: 0
@@ -8469,11 +8479,11 @@ SplineSet
  546 404 560 418 560 435 c 256
  560 453 546 467 528 467 c 256
 EndSplineSet
-Validated: 265
+Validated: 9
 EndChar
 
 StartChar: uniE1E1
-Encoding: 233 57825 233
+Encoding: 233 57825 232
 GlifName: uniE_1E_1
 Width: 0
 VWidth: 0
@@ -8503,7 +8513,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1E2
-Encoding: 234 57826 234
+Encoding: 234 57826 233
 GlifName: uniE_1E_2
 Width: 0
 VWidth: 0
@@ -8524,7 +8534,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1E3
-Encoding: 235 57827 235
+Encoding: 235 57827 234
 GlifName: uniE_1E_3
 Width: 0
 VWidth: 0
@@ -8542,7 +8552,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1E4
-Encoding: 236 57828 236
+Encoding: 236 57828 235
 GlifName: uniE_1E_4
 Width: 0
 VWidth: 0
@@ -8564,7 +8574,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1E5
-Encoding: 237 57829 237
+Encoding: 237 57829 236
 GlifName: uniE_1E_5
 Width: 0
 VWidth: 0
@@ -8582,7 +8592,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1E6
-Encoding: 238 57830 238
+Encoding: 238 57830 237
 GlifName: uniE_1E_6
 Width: 0
 VWidth: 0
@@ -8608,7 +8618,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1E7
-Encoding: 239 57831 239
+Encoding: 239 57831 238
 GlifName: uniE_1E_7
 Width: 0
 VWidth: 0
@@ -8626,7 +8636,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1E8
-Encoding: 240 57832 240
+Encoding: 240 57832 239
 GlifName: uniE_1E_8
 Width: 0
 VWidth: 0
@@ -8652,7 +8662,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1E9
-Encoding: 241 57833 241
+Encoding: 241 57833 240
 GlifName: uniE_1E_9
 Width: 0
 VWidth: 0
@@ -8677,7 +8687,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE1EA
-Encoding: 242 57834 242
+Encoding: 242 57834 241
 GlifName: uniE_1E_A_
 Width: 0
 VWidth: 0
@@ -8708,7 +8718,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1EB
-Encoding: 243 57835 243
+Encoding: 243 57835 242
 GlifName: uniE_1E_B_
 Width: 0
 VWidth: 0
@@ -8727,7 +8737,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE1EC
-Encoding: 244 57836 244
+Encoding: 244 57836 243
 GlifName: uniE_1E_C_
 Width: 0
 VWidth: 0
@@ -8754,7 +8764,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE1ED
-Encoding: 245 57837 245
+Encoding: 245 57837 244
 GlifName: uniE_1E_D_
 Width: 0
 VWidth: 0
@@ -8773,7 +8783,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE1EE
-Encoding: 246 57838 246
+Encoding: 246 57838 245
 GlifName: uniE_1E_E_
 Width: 0
 VWidth: 0
@@ -8796,7 +8806,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1EF
-Encoding: 247 57839 247
+Encoding: 247 57839 246
 GlifName: uniE_1E_F_
 Width: 0
 VWidth: 0
@@ -8820,7 +8830,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1F0
-Encoding: 248 57840 248
+Encoding: 248 57840 247
 GlifName: uniE_1F_0
 Width: 0
 VWidth: 0
@@ -8838,12 +8848,11 @@ Validated: 1
 EndChar
 
 StartChar: uniE1F1
-Encoding: 249 57841 249
+Encoding: 249 57841 248
 GlifName: uniE_1F_1
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 476 17<8 17>
 LayerCount: 2
 Fore
 SplineSet
@@ -8861,7 +8870,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1F2
-Encoding: 250 57842 250
+Encoding: 250 57842 249
 GlifName: uniE_1F_2
 Width: 0
 VWidth: 0
@@ -8885,7 +8894,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1F3
-Encoding: 251 57843 251
+Encoding: 251 57843 250
 GlifName: uniE_1F_3
 Width: 0
 VWidth: 0
@@ -8909,7 +8918,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1F4
-Encoding: 252 57844 252
+Encoding: 252 57844 251
 GlifName: uniE_1F_4
 Width: 0
 VWidth: 0
@@ -8932,7 +8941,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1F5
-Encoding: 253 57845 253
+Encoding: 253 57845 252
 GlifName: uniE_1F_5
 Width: 0
 VWidth: 0
@@ -8959,7 +8968,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1F6
-Encoding: 254 57846 254
+Encoding: 254 57846 253
 GlifName: uniE_1F_6
 Width: 0
 VWidth: 0
@@ -8982,7 +8991,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1F7
-Encoding: 255 57847 255
+Encoding: 255 57847 254
 GlifName: uniE_1F_7
 Width: 0
 VWidth: 0
@@ -9000,12 +9009,11 @@ Validated: 1
 EndChar
 
 StartChar: uniE1F8
-Encoding: 256 57848 256
+Encoding: 256 57848 255
 GlifName: uniE_1F_8
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 86 18<881.5 985 898 985 898 985>
 LayerCount: 2
 Fore
 SplineSet
@@ -9027,12 +9035,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE1F9
-Encoding: 257 57849 257
+Encoding: 257 57849 256
 GlifName: uniE_1F_9
 Width: 0
 VWidth: 0
 GlyphClass: 2
-VStem: 49 18<871.5 985 886 985 886 985> 73 32<821.5 826>
 LayerCount: 2
 Fore
 SplineSet
@@ -9054,7 +9061,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE1FA
-Encoding: 258 57850 258
+Encoding: 258 57850 257
 GlifName: uniE_1F_A_
 Width: 0
 VWidth: 0
@@ -9076,7 +9083,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1FB
-Encoding: 259 57851 259
+Encoding: 259 57851 258
 GlifName: uniE_1F_B_
 Width: 0
 VWidth: 0
@@ -9103,7 +9110,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1FC
-Encoding: 260 57852 260
+Encoding: 260 57852 259
 GlifName: uniE_1F_C_
 Width: 0
 VWidth: 0
@@ -9131,7 +9138,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE1FD
-Encoding: 261 57853 261
+Encoding: 261 57853 260
 GlifName: uniE_1F_D_
 Width: 0
 VWidth: 0
@@ -9152,12 +9159,11 @@ Validated: 1
 EndChar
 
 StartChar: uniE1FE
-Encoding: 262 57854 262
+Encoding: 262 57854 261
 GlifName: uniE_1F_E_
 Width: 0
 VWidth: 0
 GlyphClass: 2
-HStem: 241 45<140 150 150 153 140 158>
 LayerCount: 2
 Fore
 SplineSet
@@ -9176,12 +9182,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE1FF
-Encoding: 263 57855 263
+Encoding: 263 57855 262
 GlifName: uniE_1F_F_
 Width: 0
 VWidth: 0
 GlyphClass: 2
-HStem: 182 44<145 188.5>
 LayerCount: 2
 Fore
 SplineSet
@@ -9200,7 +9205,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE200
-Encoding: 264 57856 264
+Encoding: 264 57856 263
 GlifName: uniE_200
 Width: 0
 VWidth: 0
@@ -9217,7 +9222,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE201
-Encoding: 265 57857 265
+Encoding: 265 57857 264
 GlifName: uniE_201
 Width: 0
 VWidth: 0
@@ -9234,7 +9239,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE202
-Encoding: 266 57858 266
+Encoding: 266 57858 265
 GlifName: uniE_202
 Width: 0
 VWidth: 0
@@ -9251,7 +9256,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE203
-Encoding: 267 57859 267
+Encoding: 267 57859 266
 GlifName: uniE_203
 Width: 0
 VWidth: 0
@@ -9268,7 +9273,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE204
-Encoding: 268 57860 268
+Encoding: 268 57860 267
 GlifName: uniE_204
 Width: 0
 VWidth: 0
@@ -9285,12 +9290,11 @@ Validated: 1
 EndChar
 
 StartChar: uniE205
-Encoding: 269 57861 269
+Encoding: 269 57861 268
 GlifName: uniE_205
 Width: 0
 VWidth: 0
 GlyphClass: 2
-HStem: 917 14<428 438.5 428 458>
 LayerCount: 2
 Fore
 SplineSet
@@ -9303,12 +9307,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE206
-Encoding: 270 57862 270
+Encoding: 270 57862 269
 GlifName: uniE_206
 Width: 0
 VWidth: 0
 GlyphClass: 2
-HStem: 794 15<428 438.5 428 458>
 LayerCount: 2
 Fore
 SplineSet
@@ -9321,12 +9324,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE207
-Encoding: 271 57863 271
+Encoding: 271 57863 270
 GlifName: uniE_207
 Width: 0
 VWidth: 0
 GlyphClass: 2
-HStem: 700 14<421.5 432 421.5 451>
 LayerCount: 2
 Fore
 SplineSet
@@ -9339,12 +9341,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE208
-Encoding: 272 57864 272
+Encoding: 272 57864 271
 GlifName: uniE_208
 Width: 0
 VWidth: 0
 GlyphClass: 2
-HStem: 450 14<523 533.5 523 553>
 LayerCount: 2
 Fore
 SplineSet
@@ -9357,12 +9358,11 @@ Validated: 9
 EndChar
 
 StartChar: uniE209
-Encoding: 273 57865 273
+Encoding: 273 57865 272
 GlifName: uniE_209
 Width: 0
 VWidth: 0
 GlyphClass: 2
-HStem: 356 15<518.5 529 518.5 548>
 LayerCount: 2
 Fore
 SplineSet
@@ -9375,7 +9375,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE20A
-Encoding: 274 57866 274
+Encoding: 274 57866 273
 GlifName: uniE_20A_
 Width: 0
 VWidth: 0
@@ -9394,7 +9394,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE20B
-Encoding: 275 57867 275
+Encoding: 275 57867 274
 GlifName: uniE_20B_
 Width: 0
 VWidth: 0
@@ -9413,7 +9413,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE20C
-Encoding: 276 57868 276
+Encoding: 276 57868 275
 GlifName: uniE_20C_
 Width: 0
 VWidth: 0
@@ -9432,7 +9432,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE20D
-Encoding: 277 57869 277
+Encoding: 277 57869 276
 GlifName: uniE_20D_
 Width: 0
 VWidth: 0
@@ -9451,7 +9451,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE20E
-Encoding: 278 57870 278
+Encoding: 278 57870 277
 GlifName: uniE_20E_
 Width: 0
 VWidth: 0
@@ -9470,7 +9470,7 @@ Validated: 9
 EndChar
 
 StartChar: uniE20F
-Encoding: 279 57871 279
+Encoding: 279 57871 278
 GlifName: uniE_20F_
 Width: 0
 VWidth: 0
@@ -9495,7 +9495,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE210
-Encoding: 280 57872 280
+Encoding: 280 57872 279
 GlifName: uniE_210
 Width: 0
 VWidth: 0
@@ -9519,7 +9519,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE211
-Encoding: 281 57873 281
+Encoding: 281 57873 280
 GlifName: uniE_211
 Width: 0
 VWidth: 0
@@ -9544,7 +9544,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE212
-Encoding: 282 57874 282
+Encoding: 282 57874 281
 GlifName: uniE_212
 Width: 0
 VWidth: 0
@@ -9568,7 +9568,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE213
-Encoding: 283 57875 283
+Encoding: 283 57875 282
 GlifName: uniE_213
 Width: 0
 VWidth: 0
@@ -9593,7 +9593,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE214
-Encoding: 284 57876 284
+Encoding: 284 57876 283
 GlifName: uniE_214
 Width: 0
 VWidth: 0
@@ -9618,7 +9618,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE215
-Encoding: 285 57877 285
+Encoding: 285 57877 284
 GlifName: uniE_215
 Width: 0
 VWidth: 0
@@ -9643,7 +9643,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE216
-Encoding: 286 57878 286
+Encoding: 286 57878 285
 GlifName: uniE_216
 Width: 0
 VWidth: 0
@@ -9667,7 +9667,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE217
-Encoding: 287 57879 287
+Encoding: 287 57879 286
 GlifName: uniE_217
 Width: 0
 VWidth: 0
@@ -9691,7 +9691,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE218
-Encoding: 288 57880 288
+Encoding: 288 57880 287
 GlifName: uniE_218
 Width: 0
 VWidth: 0
@@ -9716,7 +9716,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE219
-Encoding: 289 57881 289
+Encoding: 289 57881 288
 GlifName: uniE_219
 Width: 0
 VWidth: 0
@@ -9741,7 +9741,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE21A
-Encoding: 290 57882 290
+Encoding: 290 57882 289
 GlifName: uniE_21A_
 Width: 0
 VWidth: 0
@@ -9766,7 +9766,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE21B
-Encoding: 291 57883 291
+Encoding: 291 57883 290
 GlifName: uniE_21B_
 Width: 0
 VWidth: 0
@@ -9791,7 +9791,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE21C
-Encoding: 292 57884 292
+Encoding: 292 57884 291
 GlifName: uniE_21C_
 Width: 0
 VWidth: 0
@@ -9816,7 +9816,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE21D
-Encoding: 293 57885 293
+Encoding: 293 57885 292
 GlifName: uniE_21D_
 Width: 0
 VWidth: 0
@@ -9841,7 +9841,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE21E
-Encoding: 294 57886 294
+Encoding: 294 57886 293
 GlifName: uniE_21E_
 Width: 0
 VWidth: 0
@@ -9865,7 +9865,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE21F
-Encoding: 295 57887 295
+Encoding: 295 57887 294
 GlifName: uniE_21F_
 Width: 0
 VWidth: 0
@@ -9889,7 +9889,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE220
-Encoding: 296 57888 296
+Encoding: 296 57888 295
 GlifName: uniE_220
 Width: 0
 VWidth: 0
@@ -9914,7 +9914,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE221
-Encoding: 297 57889 297
+Encoding: 297 57889 296
 GlifName: uniE_221
 Width: 0
 VWidth: 0
@@ -9938,7 +9938,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE222
-Encoding: 298 57890 298
+Encoding: 298 57890 297
 GlifName: uniE_222
 Width: 0
 VWidth: 0
@@ -9963,7 +9963,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE223
-Encoding: 299 57891 299
+Encoding: 299 57891 298
 GlifName: uniE_223
 Width: 0
 VWidth: 0
@@ -9988,7 +9988,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE224
-Encoding: 300 57892 300
+Encoding: 300 57892 299
 GlifName: uniE_224
 Width: 0
 VWidth: 0
@@ -10012,7 +10012,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE225
-Encoding: 301 57893 301
+Encoding: 301 57893 300
 GlifName: uniE_225
 Width: 0
 VWidth: 0
@@ -10036,7 +10036,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE226
-Encoding: 302 57894 302
+Encoding: 302 57894 301
 GlifName: uniE_226
 Width: 0
 VWidth: 0
@@ -10061,7 +10061,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE227
-Encoding: 303 57895 303
+Encoding: 303 57895 302
 GlifName: uniE_227
 Width: 0
 VWidth: 0
@@ -10086,7 +10086,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE228
-Encoding: 304 57896 304
+Encoding: 304 57896 303
 GlifName: uniE_228
 Width: 0
 VWidth: 0
@@ -10111,7 +10111,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE229
-Encoding: 305 57897 305
+Encoding: 305 57897 304
 GlifName: uniE_229
 Width: 0
 VWidth: 0
@@ -10136,7 +10136,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE22A
-Encoding: 306 57898 306
+Encoding: 306 57898 305
 GlifName: uniE_22A_
 Width: 0
 VWidth: 0
@@ -10161,7 +10161,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE280
-Encoding: 307 57984 307
+Encoding: 307 57984 306
 GlifName: uniE_280
 Width: 0
 VWidth: 0
@@ -10183,20 +10183,20 @@ SplineSet
  160 922 167 915 176 915 c 256
  184 915 191 922 191 931 c 258
  191 956 l 258
-156 873 m 258
- 156 877 159 880 163 880 c 256
- 168 880 171 877 171 873 c 258
- 171 848 l 258
- 171 843 168 840 163 840 c 256
- 159 840 156 843 156 848 c 258
- 156 873 l 258
-179 873 m 258
- 179 881 172 888 163 888 c 256
- 155 888 148 881 148 873 c 258
- 148 848 l 258
- 148 839 155 832 163 832 c 256
- 172 832 179 839 179 848 c 258
- 179 873 l 258
+156 873 m 262
+ 156 877 159 880 163 880 c 260
+ 168 880 171 877 171 873 c 262
+ 171 848 l 262
+ 171 843 168 840 163 840 c 260
+ 159 840 156 843 156 848 c 262
+ 156 873 l 262
+179 873 m 262
+ 179 881 172 888 163 888 c 260
+ 155 888 148 881 148 873 c 262
+ 148 848 l 262
+ 148 839 155 832 163 832 c 260
+ 172 832 179 839 179 848 c 262
+ 179 873 l 262
 128 471 m 257
  129 483 140 493 154 493 c 256
  167 493 178 483 180 471 c 257
@@ -10367,34 +10367,34 @@ SplineSet
  0 203 7 196 15 196 c 256
  24 196 31 203 31 211 c 258
  31 236 l 258
-45 12 m 261
- 42 10 38 9 34 9 c 260
- 28 9 23 11 19 16 c 260
- 15 20 13 25 13 31 c 261
- 14 35 15 39 18 43 c 261
- 45 12 l 261
-15 51 m 262
+45 12 m 257
+ 42 10 38 9 34 9 c 256
+ 28 9 23 11 19 16 c 256
+ 15 20 13 25 13 31 c 257
+ 14 35 15 39 18 43 c 257
+ 45 12 l 257
+15 51 m 258
  9 46 6 39 5 31 c 256
- 5 24 8 16 13 10 c 260
+ 5 24 8 16 13 10 c 256
  18 4 26 1 34 1 c 256
- 42 1 48 3 54 8 c 262
- 57 11 l 261
- 18 54 l 261
- 15 51 l 262
-32 56 m 261
- 36 57 39 58 43 58 c 260
- 49 58 55 56 59 51 c 260
- 62 48 64 44 64 36 c 260
- 64 32 62 28 60 24 c 261
- 32 56 l 261
-21 57 m 261
- 59 13 l 261
- 62 16 l 262
- 68 21 72 28 72 39 c 260
- 72 45 69 52 65 57 c 260
- 59 63 51 66 43 66 c 260
- 36 66 29 64 24 59 c 262
- 21 57 l 261
+ 42 1 48 3 54 8 c 258
+ 57 11 l 257
+ 18 54 l 257
+ 15 51 l 258
+32 56 m 257
+ 36 57 39 58 43 58 c 256
+ 49 58 55 56 59 51 c 256
+ 62 48 64 44 64 36 c 256
+ 64 32 62 28 60 24 c 257
+ 32 56 l 257
+21 57 m 257
+ 59 13 l 257
+ 62 16 l 258
+ 68 21 72 28 72 39 c 256
+ 72 45 69 52 65 57 c 256
+ 59 63 51 66 43 66 c 256
+ 36 66 29 64 24 59 c 258
+ 21 57 l 257
 104 53 m 257
  86 53 71 68 71 86 c 256
  71 104 86 119 104 119 c 256
@@ -10477,7 +10477,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE281
-Encoding: 308 57985 308
+Encoding: 308 57985 307
 GlifName: uniE_281
 Width: 0
 VWidth: 0
@@ -10510,7 +10510,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE282
-Encoding: 309 57986 309
+Encoding: 309 57986 308
 GlifName: uniE_282
 Width: 0
 VWidth: 0
@@ -10529,162 +10529,162 @@ Validated: 5
 EndChar
 
 StartChar: uniE283
-Encoding: 310 57987 310
+Encoding: 310 57987 309
 GlifName: uniE_283
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-130 894 m 257
- 130 881 119 870 106 870 c 256
- 92 870 81 881 81 894 c 256
- 81 908 92 919 106 919 c 256
- 119 919 130 908 130 894 c 257
- 130 894 l 257
+106 866 m 257
+ 122 866 134 878 134 894 c 256
+ 134 910 122 923 106 923 c 256
+ 90 923 77 910 77 894 c 256
+ 77 878 90 866 106 866 c 257
+ 106 866 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE284
-Encoding: 311 57988 311
+Encoding: 311 57988 310
 GlifName: uniE_284
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-141 804 m 257
- 141 783 125 767 104 767 c 256
- 84 767 67 783 67 804 c 256
- 67 824 84 841 104 841 c 256
- 125 841 141 824 141 804 c 257
- 141 804 l 257
+104 763 m 257
+ 127 763 145 781 145 804 c 256
+ 145 826 127 845 104 845 c 256
+ 82 845 63 826 63 804 c 256
+ 63 781 82 763 104 763 c 257
+ 104 763 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE285
-Encoding: 312 57989 312
+Encoding: 312 57989 311
 GlifName: uniE_285
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-164 730 m 257
- 164 718 155 709 143 709 c 256
- 131 709 121 718 121 730 c 256
- 121 742 131 752 143 752 c 256
- 155 752 164 742 164 730 c 257
- 164 730 l 257
+143 756 m 257
+ 129 756 117 744 117 730 c 256
+ 117 716 129 705 143 705 c 256
+ 157 705 168 716 168 730 c 256
+ 168 744 157 756 143 756 c 257
+ 143 756 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE286
-Encoding: 313 57990 313
+Encoding: 313 57990 312
 GlifName: uniE_286
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-141 655 m 257
- 141 634 125 618 104 618 c 256
- 84 618 67 634 67 655 c 256
- 67 675 84 692 104 692 c 256
- 125 692 141 675 141 655 c 257
- 141 655 l 257
+104 614 m 257
+ 127 614 145 632 145 655 c 256
+ 145 677 127 696 104 696 c 256
+ 82 696 63 677 63 655 c 256
+ 63 632 82 614 104 614 c 257
+ 104 614 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE287
-Encoding: 314 57991 314
+Encoding: 314 57991 313
 GlifName: uniE_287
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-141 553 m 257
- 141 532 125 516 104 516 c 256
- 84 516 67 532 67 553 c 256
- 67 573 84 590 104 590 c 256
- 125 590 141 573 141 553 c 257
- 141 553 l 257
+104 512 m 257
+ 127 512 145 530 145 553 c 256
+ 145 575 127 594 104 594 c 256
+ 82 594 63 575 63 553 c 256
+ 63 530 82 512 104 512 c 257
+ 104 512 l 257
 EndSplineSet
-Validated: 5
 EndChar
 
 StartChar: uniE288
-Encoding: 315 57992 315
+Encoding: 315 57992 314
 GlifName: uniE_288
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-187 931 m 257
- 187 924 182 919 176 919 c 257
- 169 919 164 924 164 931 c 257
- 164 956 l 257
- 164 962 169 967 176 967 c 257
- 182 967 187 962 187 956 c 257
- 187 931 l 257
+191 956 m 258
+ 191 964 184 971 176 971 c 256
+ 167 971 160 964 160 956 c 258
+ 160 931 l 258
+ 160 922 167 915 176 915 c 256
+ 184 915 191 922 191 931 c 258
+ 191 956 l 258
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE289
-Encoding: 316 57993 316
+Encoding: 316 57993 315
 GlifName: uniE_289
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-209 874 m 257
- 209 868 204 863 197 863 c 257
- 191 863 186 868 186 874 c 257
- 186 899 l 257
- 186 906 191 911 197 911 c 257
- 204 911 209 906 209 899 c 257
- 209 874 l 257
+182 874 m 258
+ 182 866 189 859 197 859 c 256
+ 206 859 213 866 213 874 c 258
+ 213 899 l 258
+ 213 908 206 915 197 915 c 256
+ 189 915 182 908 182 899 c 258
+ 182 874 l 258
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE28A
-Encoding: 317 57994 317
+Encoding: 317 57994 316
 GlifName: uniE_28A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: HWO
 LayerCount: 2
 Fore
 SplineSet
-175 848 m 257
- 175 841 170 836 163 836 c 257
- 157 836 152 841 152 848 c 257
- 152 873 l 257
- 152 879 157 884 163 884 c 257
- 170 884 175 879 175 873 c 257
- 175 848 l 257
+179 873 m 258
+ 179 881 172 888 163 888 c 256
+ 155 888 148 881 148 873 c 258
+ 148 848 l 258
+ 148 839 155 832 163 832 c 256
+ 172 832 179 839 179 848 c 258
+ 179 873 l 258
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE28B
-Encoding: 318 57995 318
+Encoding: 318 57995 317
 GlifName: uniE_28B_
 Width: 0
 VWidth: 0
@@ -10702,7 +10702,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE28C
-Encoding: 319 57996 319
+Encoding: 319 57996 318
 GlifName: uniE_28C_
 Width: 0
 VWidth: 0
@@ -10720,7 +10720,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE28D
-Encoding: 320 57997 320
+Encoding: 320 57997 319
 GlifName: uniE_28D_
 Width: 0
 VWidth: 0
@@ -10738,7 +10738,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE28E
-Encoding: 321 57998 321
+Encoding: 321 57998 320
 GlifName: uniE_28E_
 Width: 0
 VWidth: 0
@@ -10756,7 +10756,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE28F
-Encoding: 322 57999 322
+Encoding: 322 57999 321
 GlifName: uniE_28F_
 Width: 0
 VWidth: 0
@@ -10776,7 +10776,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE290
-Encoding: 323 58000 323
+Encoding: 323 58000 322
 GlifName: uniE_290
 Width: 0
 VWidth: 0
@@ -10796,7 +10796,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE291
-Encoding: 324 58001 324
+Encoding: 324 58001 323
 GlifName: uniE_291
 Width: 0
 VWidth: 0
@@ -10816,7 +10816,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE292
-Encoding: 325 58002 325
+Encoding: 325 58002 324
 GlifName: uniE_292
 Width: 0
 VWidth: 0
@@ -10836,7 +10836,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE293
-Encoding: 326 58003 326
+Encoding: 326 58003 325
 GlifName: uniE_293
 Width: 0
 VWidth: 0
@@ -10855,7 +10855,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE294
-Encoding: 327 58004 327
+Encoding: 327 58004 326
 GlifName: uniE_294
 Width: 0
 VWidth: 0
@@ -10874,7 +10874,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE295
-Encoding: 328 58005 328
+Encoding: 328 58005 327
 GlifName: uniE_295
 Width: 0
 VWidth: 0
@@ -10898,7 +10898,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE296
-Encoding: 329 58006 329
+Encoding: 329 58006 328
 GlifName: uniE_296
 Width: 0
 VWidth: 0
@@ -10917,7 +10917,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE297
-Encoding: 330 58007 330
+Encoding: 330 58007 329
 GlifName: uniE_297
 Width: 0
 VWidth: 0
@@ -10926,37 +10926,40 @@ Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-22 57 m 1
- 27.3583984375 61.2861328125 36.5556640625 65 43 65 c 0
- 50.564453125 65 59.044921875 61.783203125 64.4140625 56.4140625 c 2
- 64.5615234375 56.2490234375 l 2
- 68.7705078125 50.98828125 71 44.4794921875 71 38 c 0
- 71 30.435546875 64.369140625 19.369140625 59 14 c 1
- 55.5859375 17.4140625 27.2490234375 51.4384765625 22 57 c 1
+21 57 m 257
+ 59 13 l 257
+ 62 16 l 258
+ 68 21 72 28 72 39 c 256
+ 72 45 69 52 65 57 c 256
+ 59 63 51 66 43 66 c 256
+ 36 66 29 64 24 59 c 258
+ 21 57 l 257
 EndSplineSet
 EndChar
 
 StartChar: uniE298
-Encoding: 331 58008 331
+Encoding: 331 58008 330
 GlifName: uniE_298
 Width: 0
 VWidth: 0
 GlyphClass: 2
-Flags: HO
+Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-35 2 m 0
- 27.435546875 2 19.955078125 4.216796875 14.5859375 9.5859375 c 0
- 9.189453125 14.982421875 6 23.548828125 6 30 c 0
- 6 36.18359375 12 48 18 53 c 1
- 56 11 l 1
- 49 5 40.3408203125 2 35 2 c 0
+15 51 m 258
+ 9 46 6 39 5 31 c 256
+ 5 24 8 16 13 10 c 256
+ 18 4 26 1 34 1 c 256
+ 42 1 48 3 54 8 c 258
+ 57 11 l 257
+ 18 54 l 257
+ 15 51 l 258
 EndSplineSet
 EndChar
 
 StartChar: uniE299
-Encoding: 332 58009 332
+Encoding: 332 58009 331
 GlifName: uniE_299
 Width: 0
 VWidth: 0
@@ -10977,7 +10980,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE29A
-Encoding: 333 58010 333
+Encoding: 333 58010 332
 GlifName: uniE_29A_
 Width: 0
 VWidth: 0
@@ -10995,7 +10998,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE29B
-Encoding: 334 58011 334
+Encoding: 334 58011 333
 GlifName: uniE_29B_
 Width: 0
 VWidth: 0
@@ -11013,7 +11016,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE29C
-Encoding: 335 58012 335
+Encoding: 335 58012 334
 GlifName: uniE_29C_
 Width: 0
 VWidth: 0
@@ -11031,7 +11034,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE29D
-Encoding: 336 58013 336
+Encoding: 336 58013 335
 GlifName: uniE_29D_
 Width: 0
 VWidth: 0
@@ -11049,7 +11052,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE29E
-Encoding: 337 58014 337
+Encoding: 337 58014 336
 GlifName: uniE_29E_
 Width: 0
 VWidth: 0
@@ -11067,7 +11070,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE29F
-Encoding: 338 58015 338
+Encoding: 338 58015 337
 GlifName: uniE_29F_
 Width: 0
 VWidth: 0
@@ -11085,7 +11088,7 @@ Validated: 5
 EndChar
 
 StartChar: uniE2A0
-Encoding: 339 58016 339
+Encoding: 339 58016 338
 GlifName: uniE_2A_0
 Width: 0
 VWidth: 0
@@ -11108,7 +11111,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A1
-Encoding: 340 58017 340
+Encoding: 340 58017 339
 GlifName: uniE_2A_1
 Width: 0
 VWidth: 0
@@ -11136,7 +11139,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A2
-Encoding: 341 58018 341
+Encoding: 341 58018 340
 GlifName: uniE_2A_2
 Width: 0
 VWidth: 0
@@ -11169,7 +11172,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A3
-Encoding: 342 58019 342
+Encoding: 342 58019 341
 GlifName: uniE_2A_3
 Width: 0
 VWidth: 0
@@ -11192,7 +11195,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A4
-Encoding: 343 58020 343
+Encoding: 343 58020 342
 GlifName: uniE_2A_4
 Width: 0
 VWidth: 0
@@ -11225,7 +11228,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A5
-Encoding: 344 58021 344
+Encoding: 344 58021 343
 GlifName: uniE_2A_5
 Width: 0
 VWidth: 0
@@ -11258,7 +11261,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A6
-Encoding: 345 58022 345
+Encoding: 345 58022 344
 GlifName: uniE_2A_6
 Width: 0
 VWidth: 0
@@ -11276,7 +11279,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A7
-Encoding: 346 58023 346
+Encoding: 346 58023 345
 GlifName: uniE_2A_7
 Width: 0
 VWidth: 0
@@ -11294,7 +11297,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A8
-Encoding: 347 58024 347
+Encoding: 347 58024 346
 GlifName: uniE_2A_8
 Width: 0
 VWidth: 0
@@ -11312,7 +11315,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2A9
-Encoding: 348 58025 348
+Encoding: 348 58025 347
 GlifName: uniE_2A_9
 Width: 0
 VWidth: 0
@@ -11340,7 +11343,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2AA
-Encoding: 349 58026 349
+Encoding: 349 58026 348
 GlifName: uniE_2A_A_
 Width: 0
 VWidth: 0
@@ -11358,7 +11361,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2AB
-Encoding: 350 58027 350
+Encoding: 350 58027 349
 GlifName: uniE_2A_B_
 Width: 0
 VWidth: 0
@@ -11376,7 +11379,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2AC
-Encoding: 351 58028 351
+Encoding: 351 58028 350
 GlifName: uniE_2A_C_
 Width: 0
 VWidth: 0
@@ -11404,7 +11407,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2AD
-Encoding: 352 58029 352
+Encoding: 352 58029 351
 GlifName: uniE_2A_D_
 Width: 0
 VWidth: 0
@@ -11422,7 +11425,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2AE
-Encoding: 353 58030 353
+Encoding: 353 58030 352
 GlifName: uniE_2A_E_
 Width: 0
 VWidth: 0
@@ -11440,7 +11443,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2AF
-Encoding: 354 58031 354
+Encoding: 354 58031 353
 GlifName: uniE_2A_F_
 Width: 0
 VWidth: 0
@@ -11458,7 +11461,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2B0
-Encoding: 355 58032 355
+Encoding: 355 58032 354
 GlifName: uniE_2B_0
 Width: 0
 VWidth: 0
@@ -11476,7 +11479,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2B1
-Encoding: 356 58033 356
+Encoding: 356 58033 355
 GlifName: uniE_2B_1
 Width: 0
 VWidth: 0
@@ -11509,7 +11512,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2B2
-Encoding: 357 58034 357
+Encoding: 357 58034 356
 GlifName: uniE_2B_2
 Width: 0
 VWidth: 0
@@ -11542,7 +11545,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2B3
-Encoding: 358 58035 358
+Encoding: 358 58035 357
 GlifName: uniE_2B_3
 Width: 0
 VWidth: 0
@@ -11560,7 +11563,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2B4
-Encoding: 359 58036 359
+Encoding: 359 58036 358
 GlifName: uniE_2B_4
 Width: 0
 VWidth: 0
@@ -11593,7 +11596,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2B5
-Encoding: 360 58037 360
+Encoding: 360 58037 359
 GlifName: uniE_2B_5
 Width: 0
 VWidth: 0
@@ -11616,7 +11619,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2B6
-Encoding: 361 58038 361
+Encoding: 361 58038 360
 GlifName: uniE_2B_6
 Width: 0
 VWidth: 0
@@ -11639,7 +11642,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE2B7
-Encoding: 362 58039 362
+Encoding: 362 58039 361
 GlifName: uniE_2B_7
 Width: 0
 VWidth: 0
@@ -11667,7 +11670,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE320
-Encoding: 363 58144 363
+Encoding: 363 58144 362
 GlifName: uniE_320
 Width: 0
 VWidth: 0
@@ -11787,7 +11790,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE321
-Encoding: 364 58145 364
+Encoding: 364 58145 363
 GlifName: uniE_321
 Width: 0
 VWidth: 0
@@ -11805,7 +11808,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE322
-Encoding: 365 58146 365
+Encoding: 365 58146 364
 GlifName: uniE_322
 Width: 0
 VWidth: 0
@@ -11823,7 +11826,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE323
-Encoding: 366 58147 366
+Encoding: 366 58147 365
 GlifName: uniE_323
 Width: 0
 VWidth: 0
@@ -11841,7 +11844,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE324
-Encoding: 367 58148 367
+Encoding: 367 58148 366
 GlifName: uniE_324
 Width: 0
 VWidth: 0
@@ -11859,7 +11862,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE325
-Encoding: 368 58149 368
+Encoding: 368 58149 367
 GlifName: uniE_325
 Width: 0
 VWidth: 0
@@ -11877,7 +11880,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE326
-Encoding: 369 58150 369
+Encoding: 369 58150 368
 GlifName: uniE_326
 Width: 0
 VWidth: 0
@@ -11895,7 +11898,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE327
-Encoding: 370 58151 370
+Encoding: 370 58151 369
 GlifName: uniE_327
 Width: 0
 VWidth: 0
@@ -11913,7 +11916,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE328
-Encoding: 371 58152 371
+Encoding: 371 58152 370
 GlifName: uniE_328
 Width: 0
 VWidth: 0
@@ -11931,7 +11934,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE329
-Encoding: 372 58153 372
+Encoding: 372 58153 371
 GlifName: uniE_329
 Width: 0
 VWidth: 0
@@ -11949,7 +11952,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE32A
-Encoding: 373 58154 373
+Encoding: 373 58154 372
 GlifName: uniE_32A_
 Width: 0
 VWidth: 0
@@ -11967,7 +11970,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE32B
-Encoding: 374 58155 374
+Encoding: 374 58155 373
 GlifName: uniE_32B_
 Width: 0
 VWidth: 0
@@ -11985,7 +11988,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE32C
-Encoding: 375 58156 375
+Encoding: 375 58156 374
 GlifName: uniE_32C_
 Width: 0
 VWidth: 0
@@ -12002,7 +12005,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE32D
-Encoding: 376 58157 376
+Encoding: 376 58157 375
 GlifName: uniE_32D_
 Width: 0
 VWidth: 0
@@ -12019,7 +12022,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE32E
-Encoding: 377 58158 377
+Encoding: 377 58158 376
 GlifName: uniE_32E_
 Width: 0
 VWidth: 0
@@ -12036,7 +12039,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE32F
-Encoding: 378 58159 378
+Encoding: 378 58159 377
 GlifName: uniE_32F_
 Width: 0
 VWidth: 0
@@ -12053,7 +12056,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE330
-Encoding: 379 58160 379
+Encoding: 379 58160 378
 GlifName: uniE_330
 Width: 0
 VWidth: 0
@@ -12070,7 +12073,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE331
-Encoding: 380 58161 380
+Encoding: 380 58161 379
 GlifName: uniE_331
 Width: 0
 VWidth: 0
@@ -12087,7 +12090,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE332
-Encoding: 381 58162 381
+Encoding: 381 58162 380
 GlifName: uniE_332
 Width: 0
 VWidth: 0
@@ -12104,7 +12107,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE333
-Encoding: 382 58163 382
+Encoding: 382 58163 381
 GlifName: uniE_333
 Width: 0
 VWidth: 0
@@ -12121,7 +12124,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE334
-Encoding: 383 58164 383
+Encoding: 383 58164 382
 GlifName: uniE_334
 Width: 0
 VWidth: 0
@@ -12138,7 +12141,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE335
-Encoding: 384 58165 384
+Encoding: 384 58165 383
 GlifName: uniE_335
 Width: 0
 VWidth: 0
@@ -12155,7 +12158,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE336
-Encoding: 385 58166 385
+Encoding: 385 58166 384
 GlifName: uniE_336
 Width: 0
 VWidth: 0
@@ -12172,7 +12175,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE337
-Encoding: 386 58167 386
+Encoding: 386 58167 385
 GlifName: uniE_337
 Width: 0
 VWidth: 0
@@ -12189,7 +12192,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE338
-Encoding: 387 58168 387
+Encoding: 387 58168 386
 GlifName: uniE_338
 Width: 0
 VWidth: 0
@@ -12206,7 +12209,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE339
-Encoding: 388 58169 388
+Encoding: 388 58169 387
 GlifName: uniE_339
 Width: 0
 VWidth: 0
@@ -12223,7 +12226,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE33A
-Encoding: 389 58170 389
+Encoding: 389 58170 388
 GlifName: uniE_33A_
 Width: 0
 VWidth: 0
@@ -12240,7 +12243,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE33B
-Encoding: 390 58171 390
+Encoding: 390 58171 389
 GlifName: uniE_33B_
 Width: 0
 VWidth: 0
@@ -12257,7 +12260,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE33C
-Encoding: 391 58172 391
+Encoding: 391 58172 390
 GlifName: uniE_33C_
 Width: 0
 VWidth: 0
@@ -12274,7 +12277,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE33D
-Encoding: 392 58173 392
+Encoding: 392 58173 391
 GlifName: uniE_33D_
 Width: 0
 VWidth: 0
@@ -12291,7 +12294,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE33E
-Encoding: 393 58174 393
+Encoding: 393 58174 392
 GlifName: uniE_33E_
 Width: 0
 VWidth: 0
@@ -12308,7 +12311,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE33F
-Encoding: 394 58175 394
+Encoding: 394 58175 393
 GlifName: uniE_33F_
 Width: 0
 VWidth: 0
@@ -12325,7 +12328,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE340
-Encoding: 395 58176 395
+Encoding: 395 58176 394
 GlifName: uniE_340
 Width: 0
 VWidth: 0
@@ -12342,7 +12345,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE341
-Encoding: 396 58177 396
+Encoding: 396 58177 395
 GlifName: uniE_341
 Width: 0
 VWidth: 0
@@ -12359,7 +12362,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE342
-Encoding: 397 58178 397
+Encoding: 397 58178 396
 GlifName: uniE_342
 Width: 0
 VWidth: 0
@@ -12376,7 +12379,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE343
-Encoding: 398 58179 398
+Encoding: 398 58179 397
 GlifName: uniE_343
 Width: 0
 VWidth: 0
@@ -12393,7 +12396,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE344
-Encoding: 399 58180 399
+Encoding: 399 58180 398
 GlifName: uniE_344
 Width: 0
 VWidth: 0
@@ -12410,7 +12413,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE345
-Encoding: 400 58181 400
+Encoding: 400 58181 399
 GlifName: uniE_345
 Width: 0
 VWidth: 0
@@ -12427,7 +12430,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE346
-Encoding: 401 58182 401
+Encoding: 401 58182 400
 GlifName: uniE_346
 Width: 0
 VWidth: 0
@@ -12444,7 +12447,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE347
-Encoding: 402 58183 402
+Encoding: 402 58183 401
 GlifName: uniE_347
 Width: 0
 VWidth: 0
@@ -12461,7 +12464,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE348
-Encoding: 403 58184 403
+Encoding: 403 58184 402
 GlifName: uniE_348
 Width: 0
 VWidth: 0
@@ -12478,7 +12481,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE349
-Encoding: 404 58185 404
+Encoding: 404 58185 403
 GlifName: uniE_349
 Width: 0
 VWidth: 0
@@ -12495,7 +12498,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE34A
-Encoding: 405 58186 405
+Encoding: 405 58186 404
 GlifName: uniE_34A_
 Width: 0
 VWidth: 0
@@ -12512,7 +12515,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE34B
-Encoding: 406 58187 406
+Encoding: 406 58187 405
 GlifName: uniE_34B_
 Width: 0
 VWidth: 0
@@ -12529,7 +12532,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE34C
-Encoding: 407 58188 407
+Encoding: 407 58188 406
 GlifName: uniE_34C_
 Width: 0
 VWidth: 0
@@ -12546,7 +12549,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE34D
-Encoding: 408 58189 408
+Encoding: 408 58189 407
 GlifName: uniE_34D_
 Width: 0
 VWidth: 0
@@ -12563,7 +12566,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE34E
-Encoding: 409 58190 409
+Encoding: 409 58190 408
 GlifName: uniE_34E_
 Width: 0
 VWidth: 0
@@ -12580,7 +12583,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE34F
-Encoding: 410 58191 410
+Encoding: 410 58191 409
 GlifName: uniE_34F_
 Width: 0
 VWidth: 0
@@ -12597,7 +12600,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE350
-Encoding: 411 58192 411
+Encoding: 411 58192 410
 GlifName: uniE_350
 Width: 0
 VWidth: 0
@@ -12614,7 +12617,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE351
-Encoding: 412 58193 412
+Encoding: 412 58193 411
 GlifName: uniE_351
 Width: 0
 VWidth: 0
@@ -12631,7 +12634,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE352
-Encoding: 413 58194 413
+Encoding: 413 58194 412
 GlifName: uniE_352
 Width: 0
 VWidth: 0
@@ -12648,7 +12651,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE353
-Encoding: 414 58195 414
+Encoding: 414 58195 413
 GlifName: uniE_353
 Width: 0
 VWidth: 0
@@ -12665,7 +12668,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE354
-Encoding: 415 58196 415
+Encoding: 415 58196 414
 GlifName: uniE_354
 Width: 0
 VWidth: 0
@@ -12689,7 +12692,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE355
-Encoding: 416 58197 416
+Encoding: 416 58197 415
 GlifName: uniE_355
 Width: 0
 VWidth: 0
@@ -12713,7 +12716,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE356
-Encoding: 417 58198 417
+Encoding: 417 58198 416
 GlifName: uniE_356
 Width: 0
 VWidth: 0
@@ -12737,7 +12740,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE357
-Encoding: 418 58199 418
+Encoding: 418 58199 417
 GlifName: uniE_357
 Width: 0
 VWidth: 0
@@ -12761,7 +12764,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE358
-Encoding: 419 58200 419
+Encoding: 419 58200 418
 GlifName: uniE_358
 Width: 0
 VWidth: 0
@@ -12785,7 +12788,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE359
-Encoding: 420 58201 420
+Encoding: 420 58201 419
 GlifName: uniE_359
 Width: 0
 VWidth: 0
@@ -12809,7 +12812,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE35A
-Encoding: 421 58202 421
+Encoding: 421 58202 420
 GlifName: uniE_35A_
 Width: 0
 VWidth: 0
@@ -12833,7 +12836,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE35B
-Encoding: 422 58203 422
+Encoding: 422 58203 421
 GlifName: uniE_35B_
 Width: 0
 VWidth: 0
@@ -12857,7 +12860,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE35C
-Encoding: 423 58204 423
+Encoding: 423 58204 422
 GlifName: uniE_35C_
 Width: 0
 VWidth: 0
@@ -12881,7 +12884,7 @@ Validated: 1
 EndChar
 
 StartChar: uniE35D
-Encoding: 424 58205 424
+Encoding: 424 58205 423
 GlifName: uniE_35D_
 Width: 0
 VWidth: 0
