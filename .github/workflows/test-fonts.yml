@@ -26,13 +26,12 @@ jobs:
         uses: docker://eduardomourar/smith-font
         with:
           entrypoint: /bin/bash
-          args:
-            - -c
-            - |
-              ./preflight
-              smith version
-              smith configure
-              smith build
-              smith test
-              smith ttfcheck
-              smith fontlint
+          args: |
+            -c
+            ./preflight
+            smith version
+            smith configure
+            smith build
+            smith test
+            smith ttfcheck
+            smith fontlint
