@@ -3,13 +3,13 @@
   <unicode hex="E16D"/>
   <outline>
     <contour>
-      <point x="74" y="423" type="line"/>
-      <point x="63" y="416"/>
-      <point x="55" y="404"/>
-      <point x="55" y="389" type="curve" smooth="yes"/>
-      <point x="55" y="375"/>
-      <point x="63" y="362"/>
-      <point x="74" y="355" type="curve"/>
+      <point x="74" y="351" type="line"/>
+      <point x="60" y="358"/>
+      <point x="51" y="372"/>
+      <point x="51" y="389" type="curve" smooth="yes"/>
+      <point x="51" y="405"/>
+      <point x="60" y="419"/>
+      <point x="74" y="426" type="curve"/>
     </contour>
   </outline>
 </glyph>

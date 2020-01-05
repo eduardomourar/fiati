@@ -3,34 +3,31 @@
   <unicode hex="E143"/>
   <outline>
     <contour>
-      <point x="132" y="880" type="line"/>
-      <point x="132" y="859"/>
-      <point x="115" y="841"/>
-      <point x="93" y="841" type="curve" smooth="yes"/>
-      <point x="72" y="841"/>
-      <point x="54" y="859"/>
-      <point x="54" y="880" type="curve" smooth="yes"/>
-      <point x="54" y="902"/>
-      <point x="72" y="920"/>
-      <point x="93" y="920" type="curve" smooth="yes"/>
-      <point x="115" y="920"/>
-      <point x="132" y="902"/>
-      <point x="132" y="880" type="curve"/>
-    </contour>
-    <contour>
-      <point x="110" y="823" type="line"/>
-      <point x="110" y="814"/>
-      <point x="102" y="806"/>
-      <point x="93" y="806" type="curve" smooth="yes"/>
-      <point x="83" y="806"/>
-      <point x="76" y="814"/>
-      <point x="76" y="823" type="curve" smooth="yes"/>
-      <point x="76" y="832"/>
-      <point x="83" y="840"/>
-      <point x="93" y="840" type="curve" smooth="yes"/>
-      <point x="102" y="840"/>
-      <point x="110" y="832"/>
-      <point x="110" y="823" type="curve"/>
+      <point x="82" y="840" type="line"/>
+      <point x="76" y="836"/>
+      <point x="73" y="830"/>
+      <point x="73" y="823" type="curve" smooth="yes"/>
+      <point x="73" y="812"/>
+      <point x="82" y="803"/>
+      <point x="93" y="803" type="curve" smooth="yes"/>
+      <point x="104" y="803"/>
+      <point x="113" y="812"/>
+      <point x="113" y="823" type="curve" smooth="yes"/>
+      <point x="113" y="830"/>
+      <point x="110" y="836"/>
+      <point x="104" y="839" type="curve"/>
+      <point x="122" y="844"/>
+      <point x="135" y="861"/>
+      <point x="135" y="880" type="curve" smooth="yes"/>
+      <point x="135" y="904"/>
+      <point x="117" y="923"/>
+      <point x="93" y="923" type="curve" smooth="yes"/>
+      <point x="70" y="923"/>
+      <point x="51" y="904"/>
+      <point x="51" y="880" type="curve" smooth="yes"/>
+      <point x="51" y="861"/>
+      <point x="64" y="845"/>
+      <point x="82" y="840" type="curve"/>
     </contour>
   </outline>
 </glyph>

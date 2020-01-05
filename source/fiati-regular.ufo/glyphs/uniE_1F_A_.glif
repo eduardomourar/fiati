@@ -3,30 +3,18 @@
   <unicode hex="E1FA"/>
   <outline>
     <contour>
-      <point x="49" y="825" type="curve"/>
-      <point x="51" y="821"/>
-      <point x="52" y="816"/>
-      <point x="52" y="812" type="curve" smooth="yes"/>
-      <point x="52" y="803"/>
-      <point x="48" y="794"/>
-      <point x="41" y="791" type="curve" smooth="yes"/>
-      <point x="39" y="790"/>
-      <point x="37" y="790"/>
-      <point x="35" y="790" type="curve" smooth="yes"/>
-      <point x="26" y="790"/>
-      <point x="16" y="797"/>
-      <point x="11" y="808" type="curve" smooth="yes"/>
-      <point x="9" y="813"/>
-      <point x="8" y="817"/>
-      <point x="8" y="822" type="curve" smooth="yes"/>
-      <point x="8" y="831"/>
-      <point x="12" y="839"/>
-      <point x="19" y="842" type="curve" smooth="yes"/>
-      <point x="21" y="843"/>
-      <point x="23" y="843"/>
-      <point x="25" y="843" type="curve" smooth="yes"/>
-      <point x="34" y="843"/>
-      <point x="44" y="836"/>
+      <point x="34" y="787" type="curve" smooth="yes"/>
+      <point x="48" y="787"/>
+      <point x="54" y="798"/>
+      <point x="54" y="811" type="curve" smooth="yes"/>
+      <point x="54" y="830"/>
+      <point x="39" y="846"/>
+      <point x="25" y="846" type="curve" smooth="yes"/>
+      <point x="12" y="846"/>
+      <point x="5" y="835"/>
+      <point x="5" y="822" type="curve" smooth="yes"/>
+      <point x="5" y="803"/>
+      <point x="19" y="787"/>
     </contour>
   </outline>
 </glyph>

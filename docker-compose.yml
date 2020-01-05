@@ -7,16 +7,19 @@ services:
     container_name: smith-font
     command:
     - /bin/bash
-    # - preflight
     - -c
     - |
+      ./preflight
       smith configure -vvv
       smith build -vvv
-      smith test
-      smith ttfcheck
-      smith fontlint
-      cp ./*.txt results/
-      cd ./results
-      zip -R fiati.zip "*.txt" "*.otf" "*.ttf" "*.woff"
+    #   smith test
+    #   smith ttfcheck
+    #   smith fontlint
+    #   cp ./*.txt results/
+    #   cd ./results
+    #   zip -R fiati.zip "*.txt" "*.otf" "*.ttf" "*.woff"
     volumes:
+      # - './source:/usr/local/src/source'
+      # - './results/fiati-regular.ufo:/usr/local/src/source/fiati-regular.ufo'
+      # - './wscript:/usr/local/src/wscript'
       - './results:/usr/local/src/results'
