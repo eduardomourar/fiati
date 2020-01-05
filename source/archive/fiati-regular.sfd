@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1572567686
-ModificationTime: 1578245130
+ModificationTime: 1578248851
 PfmFamily: 16
 TTFWeight: 400
 TTFWidth: 5
@@ -63,40 +63,39 @@ PickledDataWithLists: "(dp1
 S'openTypeHheaDescender'
 p2
 I-2012
-sS'openTypeOS2CodePageRanges'
+sS'xHeight'
 p3
-(lp4
-I0
-aI1
-asS'postscriptFullName'
-p5
+I275
+sS'postscriptFullName'
+p4
 S'Fiati Regular'
+p5
+sS'openTypeOS2WeightClass'
 p6
-sS'openTypeNameManufacturer'
-p7
-S'Steinberg Media Technologies GmbH'
-p8
+I400
 sS'openTypeOS2WidthClass'
-p9
+p7
 I5
 sS'capHeight'
-p10
+p8
 I475
 sS'guidelines'
-p11
-(lp12
-(dp13
+p9
+(lp10
+(dp11
 S'y'
 F857.5
 sS'x'
 I500
 sS'angle'
-p14
+p12
 I0
-sasS'openTypeOS2SuperscriptXSize'
+sasS'public.glyphOrder'
+p13
+(lp14
+S'.notdef'
 p15
-I700
-sS'public.postscriptNames'
+asS'public.postscriptNames'
 p16
 (dp17
 S'recorderLH2ndFingerClosed'
@@ -127,9 +126,9 @@ sS'saxophoneRH1stFingerTrill'
 p30
 S'uniE2B1'
 p31
-sS'clarinetLHFTrill'
+sS'oboeLH2ndFingerHalfClosedRight'
 p32
-S'uniE0E2'
+S'uniE166'
 p33
 sS'saxophoneLH3rdFingerClosed'
 p34
@@ -243,9 +242,9 @@ sS'fluteRH3rdFingerHalfClosedLeft'
 p88
 S'uniE029'
 p89
-sS'clarinetRegisterClosed'
+sS'saxophoneLHGSharpClosed'
 p90
-S'uniE0A2'
+S'uniE28B'
 p91
 sS'clarinetLH2ndFingerHalfClosedRight'
 p92
@@ -319,61 +318,61 @@ sS'bassoonLHHighEFlatTrill'
 p126
 S'uniE211'
 p127
-sS'bassoonLH1stFingerThreeQuartersClosed'
-p128
-S'uniE20A'
-p129
 sS'fluteRH1stFingerRingOnly'
-p130
+p128
 S'uniE021'
-p131
+p129
 sS'bassoonRH1stFingerHalfClosed'
-p132
+p130
 S'uniE203'
-p133
+p131
 sS'saxophoneRH2ndFingerClosed'
-p134
+p132
 S'uniE294'
-p135
+p133
 sS'fluteRH2ndFingerTrill'
-p136
+p134
 S'uniE046'
-p137
+p135
 sS'bassoonRHCSharpTrillClosed'
-p138
+p136
 S'uniE1EA'
-p139
+p137
 sS'saxophoneLHGSharpTrill'
-p140
+p138
 S'uniE2A9'
-p141
+p139
 sS'clarinetLH2ndFingerRingOnly'
-p142
+p140
 S'uniE0BC'
-p143
+p141
 sS'oboeLH2ndFingerQuarterClosedRight'
-p144
+p142
 S'uniE170'
-p145
+p143
 sS'saxophoneRHBFlatSideTrill'
-p146
+p144
 S'uniE2AF'
+p145
+sS'saxophoneLHFrontFClosed'
+p146
+S'uniE283'
 p147
-sS'bassoonRHLowGClosed'
-p148
-S'uniE1EF'
-p149
 sS'fluteKingmaDUpLeverTrill'
-p150
+p148
 S'uniE054'
+p149
+sS'clarinetRegisterClosed'
+p150
+S'uniE0A2'
 p151
-sS'saxophoneLHGSharpClosed'
-p152
-S'uniE28B'
-p153
 sS'clarinetRH1stFingerRingOnly'
-p154
+p152
 S'uniE0BE'
+p153
+sS'saxophoneLH2ndFingerClosed'
+p154
+S'uniE286'
 p155
 sS'oboeRHLowEFlatKeyClosed'
 p156
@@ -399,77 +398,77 @@ sS'fluteRH3rdFingerClosed'
 p166
 S'uniE012'
 p167
-sS'fluteRHDTrillTrill'
+sS'recorderRH1stFingerHalfClosedRight'
 p168
-S'uniE045'
+S'uniE33A'
 p169
-sS'oboeRH2ndFingerHalfClosedRight'
+sS'fluteRHDTrillTrill'
 p170
-S'uniE169'
+S'uniE045'
 p171
-sS'saxophoneLHOctaveClosed'
+sS'oboeRH2ndFingerHalfClosedRight'
 p172
-S'uniE282'
+S'uniE169'
 p173
-sS'clarinetLHGSharpClosed'
+sS'saxophoneLHOctaveClosed'
 p174
-S'uniE0A5'
+S'uniE282'
 p175
-sS'clarinetLH1stFingerHalfClosedRight'
+sS'clarinetLHGSharpClosed'
 p176
-S'uniE0C7'
+S'uniE0A5'
 p177
-sS'bassoonRTLowFSharpClosed'
+sS'clarinetLH1stFingerHalfClosedRight'
 p178
-S'uniE1FE'
+S'uniE0C7'
 p179
-sS'recorderLH2ndFingerHalfClosedRight'
+sS'bassoonRTLowFSharpClosed'
 p180
-S'uniE338'
+S'uniE1FE'
 p181
-sS'recorderRH1stDoubleHoleRightClosed'
+sS'recorderLH2ndFingerHalfClosedRight'
 p182
-S'uniE328'
+S'uniE338'
 p183
-sS'oboeRHFClosed'
+sS'oboeRH1stFingerRingOnly'
 p184
-S'uniE154'
+S'uniE15D'
 p185
-sS'fluteRH1stFingerQuarterClosedRight'
+sS'oboeRHFClosed'
 p186
-S'uniE039'
+S'uniE154'
 p187
-sS'oboeLH2ndFingerHalfClosedLeft'
+sS'clarinetRH3rdFingerHalfClosedRight'
 p188
-S'uniE161'
+S'uniE0CC'
 p189
-sS'clarinetRHFSharpTrill'
+sS'oboeLH2ndFingerHalfClosedLeft'
 p190
-S'uniE0ED'
+S'uniE161'
 p191
-sS'fluteRH1stFingerClosed'
+sS'clarinetRHFSharpTrill'
 p192
-S'uniE00E'
+S'uniE0ED'
 p193
-sS'bassoonLH2ndFingerClosed'
+sS'fluteRH1stFingerClosed'
 p194
-S'uniE1E5'
+S'uniE00E'
 p195
-sS'clarinetChart'
+sS'bassoonLH2ndFingerClosed'
 p196
-S'uniE0A0'
+S'uniE1E5'
 p197
-sS'bassoonRTAFlatTrill'
+sS'clarinetChart'
 p198
-S'uniE22A'
+S'uniE0A0'
 p199
-sS'recorderRH1stDoubleHoleLeftTrill'
+sS'bassoonRTAFlatTrill'
 p200
-S'uniE35A'
+S'uniE22A'
 p201
-sS'oboeLH3rdFingerHalfClosedRight'
+sS'recorderRH1stDoubleHoleLeftTrill'
 p202
-S'uniE167'
+S'uniE35A'
 p203
 sS'recorderRH2ndDoubleHoleLeftHalfClosedRight'
 p204
@@ -487,373 +486,373 @@ sS'oboeRH1stFingerClosed'
 p210
 S'uniE151'
 p211
-sS'bassoonLH3rdFingerThreeQuartersClosed'
+sS'recorderRH2ndDoubleHoleLeftTrill'
 p212
-S'uniE20C'
+S'uniE35C'
 p213
-sS'saxophoneLHBFlatTrill'
+sS'bassoonLH3rdFingerThreeQuartersClosed'
 p214
-S'uniE2A3'
+S'uniE20C'
 p215
-sS'saxophoneChart'
+sS'saxophoneLHBFlatTrill'
 p216
-S'uniE280'
+S'uniE2A3'
 p217
-sS'fluteOpenHoleSystem'
-p218
-S'uniE004'
-p219
-sS'bassoonRHLowFClosed'
-p220
-S'uniE1F0'
-p221
-sS'bassoonLTHighBClosed'
-p222
-S'uniE1F4'
-p223
-sS'clarinetLH1stFingerQuarterClosedLeft'
-p224
-S'uniE0CD'
-p225
-sS'oboeLHCSharpTrillClosed'
-p226
-S'uniE148'
-p227
-sS'fluteLH3rdFingerClosed'
-p228
-S'uniE00A'
-p229
-sS'fluteRHCSharpTrillTrill'
-p230
-S'uniE042'
-p231
-sS'recorderRH1stFingerClosed'
-p232
-S'uniE325'
-p233
-sS'recorderRH1stDoubleHoleLeftQuarterClosedLeft'
-p234
-S'uniE346'
-p235
-sS'fluteLH2ndFingerQuarterClosedLeft'
-p236
-S'uniE031'
-p237
-sS'clarinetBassEFlatClosed'
-p238
-S'uniE0BA'
-p239
-sS'clarinetLH3rdFingerTrill'
-p240
-S'uniE0E0'
-p241
-sS'saxophoneLHLowBClosed'
-p242
-S'uniE28D'
-p243
-sS'oboeRH1stFingerRingOnly'
-p244
-S'uniE15D'
-p245
-sS'fluteKingmaBbUpLeverTrill'
-p246
-S'uniE050'
-p247
-sS'oboeLHDTrillTrill'
-p248
-S'uniE17A'
-p249
-sS'fluteRH2ndFingerHalfClosedRight'
-p250
-S'uniE02E'
-p251
-sS'clarinetLH3rdFingerQuarterClosedRight'
-p252
-S'uniE0D5'
-p253
-sS'recorderRH1stFingerHalfClosedLeft'
-p254
-S'uniE330'
-p255
-sS'clarinetRH3rdFingerHalfClosedRight'
-p256
-S'uniE0CC'
-p257
-sS'clarinetRH4thSideTrill'
-p258
-S'uniE0E8'
-p259
-sS'fluteLH3rdFingerQuarterClosedRight'
-p260
-S'uniE038'
-p261
-sS'bassoonLH1stFingerHalfClosed'
-p262
-S'uniE200'
-p263
-sS'saxophoneLH2ndFingerHalfClosed'
-p264
-S'uniE29B'
-p265
-sS'recorderRH1stFingerTrill'
-p266
-S'uniE358'
-p267
-sS'bassoonLH2ndFingerHalfClosed'
-p268
-S'uniE201'
-p269
-sS'bassoonLH1stFingerQuarterClosed'
-p270
-S'uniE205'
-p271
-sS'recorderRH1stFingerQuarterClosedLeft'
-p272
-S'uniE344'
-p273
-sS'fluteRHDSharpTrillTrill'
-p274
-S'uniE047'
-p275
-sS'fluteRHDTrillClosed'
-p276
-S'uniE00F'
-p277
-sS'recorderRH2ndDoubleHoleLeftHalfClosedLeft'
-p278
-S'uniE334'
-p279
-sS'fluteRH3rdFingerTrill'
-p280
-S'uniE048'
-p281
-sS'saxophoneLHFrontFTrill'
-p282
-S'uniE2A1'
-p283
-sS'oboeRH2ndFingerTrill'
-p284
-S'uniE187'
-p285
-sS'oboeRHATrill'
-p286
-S'uniE183'
-p287
-sS'oboeLH1stOctaveTrill'
-p288
-S'uniE176'
-p289
-sS'clarinetLHEFlatClosed'
-p290
-S'uniE0A8'
-p291
-sS'saxophoneBaritoneLHLowAOpen'
-p292
-S'uniE281'
-p293
-sS'bassoonRHAFlatClosed'
-p294
-S'uniE1F2'
-p295
-sS'fluteRH2ndFingerQuarterClosedRight'
-p296
-S'uniE03A'
-p297
-sS'fluteKingmaGUpLeverTrill'
-p298
-S'uniE052'
-p299
-sS'fluteRHLowBTrill'
-p300
-S'uniE04C'
-p301
-sS'recorderRH1stDoubleHoleRightTrill'
-p302
-S'uniE35B'
-p303
-sS'clarinetRHEClosed'
-p304
-S'uniE0B8'
-p305
-sS'fluteLH1stFingerHalfClosedRight'
-p306
-S'uniE02A'
-p307
-sS'bassoonRTLowEClosed'
-p308
-S'uniE1FD'
-p309
-sS'oboeLH1stOctaveClosed'
-p310
-S'uniE142'
-p311
-sS'oboeLHEFlatClosed'
-p312
-S'uniE14C'
-p313
-sS'saxophoneLH1stFingerTrill'
-p314
-S'uniE2A2'
-p315
-sS'fluteLH1stFingerClosed'
-p316
-S'uniE008'
-p317
-sS'oboeRH3rdFingerClosed'
-p318
-S'uniE155'
-p319
-sS'bassoonRH1stFingerThreeQuartersClosed'
-p320
-S'uniE20D'
-p321
-sS'clarinetRH1stFingerHalfClosedLeft'
-p322
-S'uniE0C4'
-p323
-sS'oboeRH1stFingerQuarterClosedRight'
-p324
-S'uniE172'
-p325
-sS'recorderLH1stFingerQuarterClosedLeft'
-p326
-S'uniE341'
-p327
-sS'bassoonLH3rdFingerQuarterClosed'
-p328
-S'uniE207'
-p329
-sS'fluteLH3rdFingerRingOnly'
-p330
-S'uniE020'
-p331
-sS'fluteLH3rdFingerHalfClosedRight'
-p332
-S'uniE02C'
-p333
 sS'bassoonLH2ndFingerTrill'
-p334
+p218
 S'uniE212'
-p335
-sS'clarinetRH2ndSideTrill'
-p336
-S'uniE0E6'
-p337
-sS'bassoonRH2ndFingerQuarterClosed'
-p338
-S'uniE209'
-p339
-sS'clarinetRH2ndSideClosed'
-p340
-S'uniE0AF'
-p341
-sS'bassoonLTWhisperKeyClosed'
-p342
-S'uniE1F7'
-p343
-sS'fluteKingmaBUpLeverClosed'
-p344
-S'uniE01B'
-p345
-sS'saxophoneLH3rdFingerTrill'
-p346
-S'uniE2A5'
-p347
-sS'saxophoneLHLowCSharpTrill'
-p348
-S'uniE2AA'
-p349
-sS'recorderRH2ndFingerHalfClosedLeft'
-p350
-S'uniE331'
-p351
-sS'bassoonLTLowBFlatClosed'
-p352
-S'uniE1F8'
-p353
-sS'bassoonLH1stFingerTrill'
-p354
-S'uniE210'
-p355
-sS'clarinetRH1stFingerHalfClosedRight'
-p356
-S'uniE0CA'
-p357
-sS'fluteKingmaGUpLeverClosed'
-p358
-S'uniE01C'
-p359
-sS'fluteRHBFlatTrillClosed'
-p360
-S'uniE00D'
-p361
-sS'clarinetRH2ndFingerTrill'
-p362
-S'uniE0EA'
-p363
-sS'fluteRHBFlatTrillTrill'
-p364
-S'uniE043'
-p365
-sS'saxophoneRHCSideClosed'
-p366
-S'uniE290'
-p367
-sS'oboeRH3rdFingerQuarterClosedRight'
-p368
-S'uniE174'
-p369
-sS'fluteRHDSharpTrillClosed'
-p370
-S'uniE011'
-p371
-sS'oboeRH1stFingerTrill'
-p372
-S'uniE185'
-p373
-sS'saxophoneBaritoneLHLowAClosed'
-p374
-S'uniE299'
-p375
-sS'clarinetRH2ndFingerQuarterClosedLeft'
-p376
-S'uniE0D1'
-p377
-sS'clarinetRH4thSideClosed'
-p378
-S'uniE0B1'
-p379
-sS'recorderRH2ndFingerTrill'
-p380
-S'uniE359'
-p381
-sS'fluteKingmaAuxCSharpTrillClosed'
-p382
-S'uniE019'
-p383
-sS'fluteLH1stFingerQuarterClosedRight'
-p384
-S'uniE036'
-p385
-sS'bassoonRHCSharpTrillTrill'
-p386
-S'uniE216'
-p387
-sS'oboeLHLowBClosed'
-p388
-S'uniE14B'
-p389
-sS'oboeLH3rdFingerQuarterClosedRight'
-p390
-S'uniE171'
-p391
-sS'clarinetLHGSharpAltTrill'
-p392
-S'uniE0E3'
-p393
+p219
+sS'fluteOpenHoleSystem'
+p220
+S'uniE004'
+p221
+sS'bassoonRHLowFClosed'
+p222
+S'uniE1F0'
+p223
+sS'bassoonLTHighBClosed'
+p224
+S'uniE1F4'
+p225
+sS'clarinetLH1stFingerQuarterClosedLeft'
+p226
+S'uniE0CD'
+p227
 sS'bassoonRHFSharpTrill'
-p394
+p228
 S'uniE21C'
+p229
+sS'fluteLH3rdFingerClosed'
+p230
+S'uniE00A'
+p231
+sS'fluteRHCSharpTrillTrill'
+p232
+S'uniE042'
+p233
+sS'recorderRH1stFingerClosed'
+p234
+S'uniE325'
+p235
+sS'recorderRH1stDoubleHoleLeftQuarterClosedLeft'
+p236
+S'uniE346'
+p237
+sS'fluteLH2ndFingerQuarterClosedLeft'
+p238
+S'uniE031'
+p239
+sS'clarinetBassEFlatClosed'
+p240
+S'uniE0BA'
+p241
+sS'clarinetLH3rdFingerTrill'
+p242
+S'uniE0E0'
+p243
+sS'saxophoneLHLowBClosed'
+p244
+S'uniE28D'
+p245
+sS'recorderRH1stDoubleHoleRightClosed'
+p246
+S'uniE328'
+p247
+sS'fluteKingmaBbUpLeverTrill'
+p248
+S'uniE050'
+p249
+sS'oboeLHDTrillTrill'
+p250
+S'uniE17A'
+p251
+sS'fluteRH2ndFingerHalfClosedRight'
+p252
+S'uniE02E'
+p253
+sS'clarinetLH3rdFingerQuarterClosedRight'
+p254
+S'uniE0D5'
+p255
+sS'recorderRH1stFingerHalfClosedLeft'
+p256
+S'uniE330'
+p257
+sS'fluteRH1stFingerQuarterClosedRight'
+p258
+S'uniE039'
+p259
+sS'clarinetRH4thSideTrill'
+p260
+S'uniE0E8'
+p261
+sS'fluteLH3rdFingerQuarterClosedRight'
+p262
+S'uniE038'
+p263
+sS'bassoonLH1stFingerHalfClosed'
+p264
+S'uniE200'
+p265
+sS'saxophoneLH2ndFingerHalfClosed'
+p266
+S'uniE29B'
+p267
+sS'recorderRH1stFingerTrill'
+p268
+S'uniE358'
+p269
+sS'bassoonLH2ndFingerHalfClosed'
+p270
+S'uniE201'
+p271
+sS'bassoonLH1stFingerQuarterClosed'
+p272
+S'uniE205'
+p273
+sS'recorderRH1stFingerQuarterClosedLeft'
+p274
+S'uniE344'
+p275
+sS'fluteRHDSharpTrillTrill'
+p276
+S'uniE047'
+p277
+sS'fluteRHDTrillClosed'
+p278
+S'uniE00F'
+p279
+sS'recorderRH2ndDoubleHoleLeftHalfClosedLeft'
+p280
+S'uniE334'
+p281
+sS'fluteRH3rdFingerTrill'
+p282
+S'uniE048'
+p283
+sS'saxophoneLHFrontFTrill'
+p284
+S'uniE2A1'
+p285
+sS'oboeRH2ndFingerTrill'
+p286
+S'uniE187'
+p287
+sS'oboeRHATrill'
+p288
+S'uniE183'
+p289
+sS'oboeLH1stOctaveTrill'
+p290
+S'uniE176'
+p291
+sS'clarinetLHEFlatClosed'
+p292
+S'uniE0A8'
+p293
+sS'saxophoneBaritoneLHLowAOpen'
+p294
+S'uniE281'
+p295
+sS'bassoonRHAFlatClosed'
+p296
+S'uniE1F2'
+p297
+sS'fluteRH2ndFingerQuarterClosedRight'
+p298
+S'uniE03A'
+p299
+sS'fluteKingmaGUpLeverTrill'
+p300
+S'uniE052'
+p301
+sS'fluteRHLowBTrill'
+p302
+S'uniE04C'
+p303
+sS'recorderRH1stDoubleHoleRightTrill'
+p304
+S'uniE35B'
+p305
+sS'clarinetRHEClosed'
+p306
+S'uniE0B8'
+p307
+sS'fluteLH1stFingerHalfClosedRight'
+p308
+S'uniE02A'
+p309
+sS'bassoonRTLowEClosed'
+p310
+S'uniE1FD'
+p311
+sS'oboeLH1stOctaveClosed'
+p312
+S'uniE142'
+p313
+sS'oboeLHEFlatClosed'
+p314
+S'uniE14C'
+p315
+sS'saxophoneLH1stFingerTrill'
+p316
+S'uniE2A2'
+p317
+sS'fluteLH1stFingerClosed'
+p318
+S'uniE008'
+p319
+sS'oboeRH3rdFingerClosed'
+p320
+S'uniE155'
+p321
+sS'bassoonRH1stFingerThreeQuartersClosed'
+p322
+S'uniE20D'
+p323
+sS'clarinetRH1stFingerHalfClosedLeft'
+p324
+S'uniE0C4'
+p325
+sS'oboeRH1stFingerQuarterClosedRight'
+p326
+S'uniE172'
+p327
+sS'recorderLH1stFingerQuarterClosedLeft'
+p328
+S'uniE341'
+p329
+sS'bassoonLH3rdFingerQuarterClosed'
+p330
+S'uniE207'
+p331
+sS'fluteLH3rdFingerRingOnly'
+p332
+S'uniE020'
+p333
+sS'fluteLH3rdFingerHalfClosedRight'
+p334
+S'uniE02C'
+p335
+sS'bassoonLHLowEFlatClosed'
+p336
+S'uniE1E8'
+p337
+sS'clarinetRH2ndSideTrill'
+p338
+S'uniE0E6'
+p339
+sS'bassoonRH2ndFingerQuarterClosed'
+p340
+S'uniE209'
+p341
+sS'clarinetRH2ndSideClosed'
+p342
+S'uniE0AF'
+p343
+sS'bassoonLTWhisperKeyClosed'
+p344
+S'uniE1F7'
+p345
+sS'fluteKingmaBUpLeverClosed'
+p346
+S'uniE01B'
+p347
+sS'saxophoneLH3rdFingerTrill'
+p348
+S'uniE2A5'
+p349
+sS'saxophoneLHLowCSharpTrill'
+p350
+S'uniE2AA'
+p351
+sS'recorderRH2ndFingerHalfClosedLeft'
+p352
+S'uniE331'
+p353
+sS'bassoonLTLowBFlatClosed'
+p354
+S'uniE1F8'
+p355
+sS'bassoonLH1stFingerTrill'
+p356
+S'uniE210'
+p357
+sS'clarinetRH1stFingerHalfClosedRight'
+p358
+S'uniE0CA'
+p359
+sS'fluteKingmaGUpLeverClosed'
+p360
+S'uniE01C'
+p361
+sS'fluteRHBFlatTrillClosed'
+p362
+S'uniE00D'
+p363
+sS'clarinetRH2ndFingerTrill'
+p364
+S'uniE0EA'
+p365
+sS'fluteRHBFlatTrillTrill'
+p366
+S'uniE043'
+p367
+sS'saxophoneRHCSideClosed'
+p368
+S'uniE290'
+p369
+sS'oboeRH3rdFingerQuarterClosedRight'
+p370
+S'uniE174'
+p371
+sS'recorderRH2ndDoubleHoleRightClosed'
+p372
+S'uniE32A'
+p373
+sS'oboeRH1stFingerTrill'
+p374
+S'uniE185'
+p375
+sS'saxophoneBaritoneLHLowAClosed'
+p376
+S'uniE299'
+p377
+sS'clarinetRH2ndFingerQuarterClosedLeft'
+p378
+S'uniE0D1'
+p379
+sS'fluteRHLowCSharpTrill'
+p380
+S'uniE04A'
+p381
+sS'fluteRHCSharpTrill'
+p382
+S'uniE003'
+p383
+sS'recorderRH2ndFingerTrill'
+p384
+S'uniE359'
+p385
+sS'fluteKingmaAuxCSharpTrillClosed'
+p386
+S'uniE019'
+p387
+sS'fluteLH1stFingerQuarterClosedRight'
+p388
+S'uniE036'
+p389
+sS'fluteLHThumbBClosed'
+p390
+S'uniE007'
+p391
+sS'oboeRHCBananaTrill'
+p392
+S'uniE18A'
+p393
+sS'clarinetLHGSharpAltTrill'
+p394
+S'uniE0E3'
 p395
 sS'recorderChart'
 p396
@@ -871,317 +870,317 @@ sS'fluteKingmaCUpLeverClosed'
 p402
 S'uniE018'
 p403
-sS'oboeLHLowBFlatTrill'
+sS'bassoonRHFSharpClosed'
 p404
-S'uniE182'
+S'uniE1F1'
 p405
-sS'fluteLH1stFingerQuarterClosedLeft'
+sS'saxophoneChart'
 p406
-S'uniE030'
+S'uniE280'
 p407
-sS'fluteKingmaFSharpBarTrill'
+sS'fluteLH1stFingerQuarterClosedLeft'
 p408
-S'uniE053'
+S'uniE030'
 p409
-sS'saxophoneLHBFlatClosed'
+sS'fluteKingmaFSharpBarTrill'
 p410
-S'uniE285'
+S'uniE053'
 p411
-sS'clarinetRHBClosed'
+sS'saxophoneLHBFlatClosed'
 p412
-S'uniE0B4'
+S'uniE285'
 p413
-sS'recorderRH1stFingerQuarterClosedRight'
+sS'clarinetRHBClosed'
 p414
-S'uniE34E'
+S'uniE0B4'
 p415
-sS'fluteRH1stFingerHalfClosedLeft'
+sS'recorderRH1stFingerQuarterClosedRight'
 p416
-S'uniE027'
+S'uniE34E'
 p417
-sS'recorderRH2ndDoubleHoleLeftClosed'
+sS'fluteRH1stFingerHalfClosedLeft'
 p418
-S'uniE329'
+S'uniE027'
 p419
-sS'recorderLH3rdFingerQuarterClosedLeft'
+sS'recorderRH2ndDoubleHoleLeftClosed'
 p420
-S'uniE343'
+S'uniE329'
 p421
-sS'bassoonLHHighETrill'
+sS'recorderLH3rdFingerQuarterClosedLeft'
 p422
-S'uniE20F'
+S'uniE343'
 p423
-sS'bassoonLTLowCClosed'
+sS'bassoonLHHighETrill'
 p424
-S'uniE1FA'
+S'uniE20F'
 p425
-sS'bassoonRH2ndFingerTrill'
+sS'bassoonLTLowCClosed'
 p426
-S'uniE218'
+S'uniE1FA'
 p427
-sS'recorderLHThumbTrill'
+sS'bassoonRH2ndFingerTrill'
 p428
-S'uniE354'
+S'uniE218'
 p429
-sS'fluteRH2ndFingerQuarterClosedLeft'
+sS'clarinetRH3rdFingerHalfClosedLeft'
 p430
-S'uniE034'
+S'uniE0C6'
 p431
-sS'bassoonRH2ndFingerRingClosed'
+sS'recorderLHThumbTrill'
 p432
-S'uniE1EC'
+S'uniE354'
 p433
-sS'recorderRH2ndDoubleHoleLeftQuarterClosedLeft'
+sS'fluteRH2ndFingerQuarterClosedLeft'
 p434
-S'uniE348'
+S'uniE034'
 p435
-sS'fluteRHEFlatPaddleClosed'
+sS'bassoonRH2ndFingerRingClosed'
 p436
-S'uniE013'
+S'uniE1EC'
 p437
-sS'clarinetLHGSharpAltClosed'
+sS'recorderRH2ndDoubleHoleLeftQuarterClosedLeft'
 p438
-S'uniE0AC'
+S'uniE348'
 p439
-sS'saxophoneRH3rdFingerTrill'
+sS'fluteRHEFlatPaddleClosed'
 p440
-S'uniE2B4'
+S'uniE013'
 p441
-sS'bassoonRH2ndFingerClosed'
+sS'clarinetLHGSharpAltClosed'
 p442
-S'uniE1ED'
+S'uniE0AC'
 p443
-sS'oboeLH2ndFingerHalfClosedRight'
+sS'saxophoneRH3rdFingerTrill'
 p444
-S'uniE166'
+S'uniE2B4'
 p445
-sS'clarinetRHETrill'
+sS'bassoonRH2ndFingerClosed'
 p446
-S'uniE0EF'
+S'uniE1ED'
 p447
-sS'saxophoneLH1stFingerHalfClosed'
+sS'clarinetLHFTrill'
 p448
-S'uniE29A'
+S'uniE0E2'
 p449
-sS'fluteChart'
+sS'clarinetRHETrill'
 p450
-S'uniE000'
+S'uniE0EF'
 p451
-sS'recorderLH2ndFingerHalfClosedLeft'
+sS'saxophoneLH1stFingerHalfClosed'
 p452
-S'uniE32E'
+S'uniE29A'
 p453
-sS'fluteLH2ndFingerTrill'
+sS'fluteChart'
 p454
-S'uniE03F'
+S'uniE000'
 p455
-sS'fluteRHLowBClosed'
+sS'recorderLH2ndFingerHalfClosedLeft'
 p456
-S'uniE016'
+S'uniE32E'
 p457
-sS'fluteRH3rdFingerQuarterClosedLeft'
+sS'fluteLH2ndFingerTrill'
 p458
-S'uniE035'
+S'uniE03F'
 p459
-sS'clarinetRH3rdSideTrill'
+sS'fluteRHLowBClosed'
 p460
-S'uniE0E7'
+S'uniE016'
 p461
-sS'recorderLH2ndFingerQuarterClosedLeft'
+sS'fluteRH3rdFingerQuarterClosedLeft'
 p462
-S'uniE342'
+S'uniE035'
 p463
-sS'bassoonLTLowDTrill'
+sS'clarinetRH3rdSideTrill'
 p464
-S'uniE226'
+S'uniE0E7'
 p465
-sS'saxophoneLHFrontFClosed'
+sS'recorderLH2ndFingerQuarterClosedLeft'
 p466
-S'uniE283'
+S'uniE342'
 p467
-sS'saxophoneRH3rdFingerClosed'
+sS'bassoonLTLowDTrill'
 p468
-S'uniE296'
+S'uniE226'
 p469
-sS'clarinetLHGSharpTrill'
+sS'bassoonRHLowGClosed'
 p470
-S'uniE0DC'
+S'uniE1EF'
 p471
-sS'recorderLH2ndFingerTrill'
+sS'saxophoneRH3rdFingerClosed'
 p472
-S'uniE356'
+S'uniE296'
 p473
-sS'clarinetRH1stSideTrill'
+sS'clarinetLHGSharpTrill'
 p474
-S'uniE0E5'
+S'uniE0DC'
 p475
-sS'clarinetRH2ndFingerRingOnly'
+sS'recorderLH2ndFingerTrill'
 p476
-S'uniE0BF'
+S'uniE356'
 p477
-sS'recorderRH2ndFingerQuarterClosedLeft'
+sS'clarinetLHAClosed'
 p478
-S'uniE345'
+S'uniE0A4'
 p479
-sS'oboeLH1stFingerRingOnly'
+sS'clarinetRH2ndFingerRingOnly'
 p480
-S'uniE15A'
+S'uniE0BF'
 p481
-sS'clarinetLH2ndFingerTrill'
+sS'recorderRH2ndFingerQuarterClosedLeft'
 p482
-S'uniE0DE'
+S'uniE345'
 p483
-sS'bassoonLH1stFingerClosed'
+sS'oboeLH1stFingerRingOnly'
 p484
-S'uniE1E3'
+S'uniE15A'
 p485
-sS'saxophoneLH2ndFingerTrill'
+sS'clarinetLH2ndFingerTrill'
 p486
-S'uniE2A4'
+S'uniE0DE'
 p487
-sS'oboeRH1stFingerQuarterClosedLeft'
+sS'bassoonLH1stFingerClosed'
 p488
-S'uniE16D'
+S'uniE1E3'
 p489
-sS'oboeRH3rdFingerQuarterClosedLeft'
+sS'saxophoneLH2ndFingerTrill'
 p490
-S'uniE16F'
+S'uniE2A4'
 p491
-sS'saxophoneLHEFlatPalmClosed'
+sS'oboeRH1stFingerQuarterClosedLeft'
 p492
-S'uniE288'
+S'uniE16D'
 p493
-sS'clarinetLH3rdFingerQuarterClosedLeft'
+sS'oboeRH3rdFingerQuarterClosedLeft'
 p494
-S'uniE0CF'
+S'uniE16F'
 p495
-sS'recorderRH1stDoubleHoleRightHalfClosedLeft'
+sS'saxophoneLHEFlatPalmClosed'
 p496
-S'uniE333'
+S'uniE288'
 p497
-sS'bassoonRH1stFingerQuarterClosed'
+sS'clarinetLH3rdFingerQuarterClosedLeft'
 p498
-S'uniE208'
+S'uniE0CF'
 p499
-sS'oboeLH3rdFingerHalfClosedLeft'
+sS'recorderRH1stDoubleHoleRightHalfClosedLeft'
 p500
-S'uniE162'
+S'uniE333'
 p501
-sS'fluteRHGizmoTrill'
+sS'bassoonRH1stFingerQuarterClosed'
 p502
-S'uniE04D'
+S'uniE208'
 p503
-sS'fluteLH2ndFingerQuarterClosedRight'
+sS'oboeLH3rdFingerHalfClosedLeft'
 p504
-S'uniE037'
+S'uniE162'
 p505
-sS'recorderRH2ndDoubleHoleRightClosed'
+sS'fluteRHGizmoTrill'
 p506
-S'uniE32A'
+S'uniE04D'
 p507
-sS'fluteKingmaAuxCSharpTrillTrill'
+sS'fluteLH2ndFingerQuarterClosedRight'
 p508
-S'uniE04F'
+S'uniE037'
 p509
-sS'fluteRHCSharpTrill'
+sS'fluteRHDSharpTrillClosed'
 p510
-S'uniE003'
+S'uniE011'
 p511
-sS'bassoonRTBFlatTrill'
+sS'fluteKingmaAuxCSharpTrillTrill'
 p512
-S'uniE227'
+S'uniE04F'
 p513
-sS'bassoonRTLowFSharpTrill'
+sS'clarinetRH4thSideClosed'
 p514
-S'uniE229'
+S'uniE0B1'
 p515
-sS'oboeRH1stFingerHalfClosedLeft'
+sS'bassoonLH1stFingerThreeQuartersClosed'
 p516
-S'uniE163'
+S'uniE20A'
 p517
-sS'bassoonRH2ndFingerHalfClosed'
+sS'bassoonRTLowFSharpTrill'
 p518
-S'uniE204'
+S'uniE229'
 p519
-sS'recorderRH2ndFingerQuarterClosedRight'
+sS'oboeRH1stFingerHalfClosedLeft'
 p520
-S'uniE34F'
+S'uniE163'
 p521
-sS'oboeLHLowBTrill'
+sS'bassoonRH2ndFingerHalfClosed'
 p522
-S'uniE17F'
+S'uniE204'
 p523
-sS'oboeLHBTrillClosed'
+sS'recorderRH2ndFingerQuarterClosedRight'
 p524
-S'uniE145'
+S'uniE34F'
 p525
-sS'fluteRHEFlatPaddleTrill'
+sS'oboeLHLowBTrill'
 p526
-S'uniE049'
+S'uniE17F'
 p527
-sS'oboeLH1stFingerTrill'
+sS'oboeLHBTrillClosed'
 p528
-S'uniE177'
+S'uniE145'
 p529
-sS'clarinetLH1stFingerTrill'
+sS'fluteRHEFlatPaddleTrill'
 p530
-S'uniE0DD'
+S'uniE049'
 p531
-sS'saxophoneRHBFlatSideClosed'
+sS'oboeLH1stFingerTrill'
 p532
-S'uniE291'
+S'uniE177'
 p533
-sS'recorderRH1stDoubleHoleLeftHalfClosedRight'
+sS'clarinetLH1stFingerTrill'
 p534
-S'uniE33C'
+S'uniE0DD'
 p535
-sS'oboeLH2ndOctaveClosed'
+sS'saxophoneRHBFlatSideClosed'
 p536
-S'uniE144'
+S'uniE291'
 p537
-sS'recorderLHThumbHalfClosedRight'
+sS'recorderRH1stDoubleHoleLeftHalfClosedRight'
 p538
-S'uniE336'
+S'uniE33C'
 p539
-sS'oboeRHDTrillClosed'
+sS'oboeLH2ndOctaveClosed'
 p540
-S'uniE152'
+S'uniE144'
 p541
-sS'fluteRH3rdFingerHalfClosedRight'
+sS'recorderLHThumbHalfClosedRight'
 p542
-S'uniE02F'
+S'uniE336'
 p543
-sS'fluteKingmaSystem'
+sS'oboeRHDTrillClosed'
 p544
-S'uniE005'
+S'uniE152'
 p545
-sS'fluteLH3rdFingerHalfClosedLeft'
+sS'fluteRH3rdFingerHalfClosedRight'
 p546
-S'uniE026'
+S'uniE02F'
 p547
-sS'oboeRHLowCTrill'
+sS'fluteKingmaSystem'
 p548
-S'uniE18B'
+S'uniE005'
 p549
-sS'oboeLH2ndOctaveTrill'
+sS'fluteLH3rdFingerHalfClosedLeft'
 p550
-S'uniE178'
+S'uniE026'
 p551
-sS'bassoonChart'
+sS'oboeRHLowCTrill'
 p552
-S'uniE1E0'
+S'uniE18B'
 p553
-sS'bassoonLHLowEFlatClosed'
+sS'oboeLH2ndOctaveTrill'
 p554
-S'uniE1E8'
+S'uniE178'
 p555
-sS'oboeRH2ndFingerHalfClosedLeft'
+sS'bassoonChart'
 p556
-S'uniE164'
+S'uniE1E0'
 p557
-sS'fluteLH2ndFingerHalfClosedRight'
+sS'oboeRH2ndFingerHalfClosedLeft'
 p558
-S'uniE02B'
+S'uniE164'
 p559
 sS'oboeRH3rdFingerHalfClosedLeft'
 p560
@@ -1219,589 +1218,589 @@ sS'oboeRHGSharpTrill'
 p576
 S'uniE184'
 p577
-sS'recorderRH1stDoubleHoleRightQuarterClosedLeft'
+sS'bassoonRTBFlatTrill'
 p578
-S'uniE347'
+S'uniE227'
 p579
-sS'recorderRH1stDoubleHoleLeftQuarterClosedRight'
+sS'recorderRH1stDoubleHoleRightQuarterClosedLeft'
 p580
-S'uniE350'
+S'uniE347'
 p581
-sS'fluteLHGSharpTrill'
+sS'recorderRH1stDoubleHoleLeftQuarterClosedRight'
 p582
-S'uniE041'
+S'uniE350'
 p583
-sS'saxophoneRHESideTrill'
+sS'fluteLHGSharpTrill'
 p584
-S'uniE2AD'
+S'uniE041'
 p585
-sS'saxophoneLHLowBFlatTrill'
+sS'saxophoneRHESideTrill'
 p586
-S'uniE2AC'
+S'uniE2AD'
 p587
-sS'saxophoneBaritoneLHLowATrill'
+sS'saxophoneLHLowBFlatTrill'
 p588
-S'uniE2B7'
+S'uniE2AC'
 p589
-sS'clarinetRH2ndFingerHalfClosedLeft'
+sS'saxophoneBaritoneLHLowATrill'
 p590
-S'uniE0C5'
+S'uniE2B7'
 p591
-sS'oboeLHBTrillTrill'
+sS'clarinetRH2ndFingerHalfClosedLeft'
 p592
-S'uniE179'
+S'uniE0C5'
 p593
-sS'clarinetLH2ndFingerQuarterClosedLeft'
+sS'oboeLHBTrillTrill'
 p594
-S'uniE0CE'
+S'uniE179'
 p595
-sS'oboeLHCSharpTrillTrill'
+sS'clarinetLH2ndFingerQuarterClosedLeft'
 p596
-S'uniE17C'
+S'uniE0CE'
 p597
-sS'fluteLHThumbBClosed'
+sS'oboeLHCSharpTrillTrill'
 p598
-S'uniE007'
+S'uniE17C'
 p599
-sS'clarinetLH2ndFingerQuarterClosedRight'
+sS'bassoonRHCSharpTrillTrill'
 p600
-S'uniE0D4'
+S'uniE216'
 p601
-sS'fluteLHThumbBFlatClosed'
+sS'clarinetLH2ndFingerQuarterClosedRight'
 p602
-S'uniE006'
+S'uniE0D4'
 p603
-sS'bassoonRH2ndFingerThreeQuartersClosed'
+sS'fluteLHThumbBFlatClosed'
 p604
-S'uniE20E'
+S'uniE006'
 p605
-sS'bassoonRH1stFingerTrill'
+sS'bassoonRH2ndFingerThreeQuartersClosed'
 p606
-S'uniE217'
+S'uniE20E'
 p607
-sS'recorderLHThumbQuarterClosedRight'
+sS'bassoonRH1stFingerTrill'
 p608
-S'uniE34A'
+S'uniE217'
 p609
-sS'fluteLH2ndFingerHalfClosedLeft'
+sS'recorderLHThumbQuarterClosedRight'
 p610
-S'uniE025'
+S'uniE34A'
 p611
-sS'clarinetLHATrill'
+sS'fluteLH2ndFingerHalfClosedLeft'
 p612
-S'uniE0DB'
+S'uniE025'
 p613
-sS'bassoonRTAFlatClosed'
+sS'clarinetLHATrill'
 p614
-S'uniE1FF'
+S'uniE0DB'
 p615
-sS'fluteLH3rdFingerTrill'
+sS'bassoonRTAFlatClosed'
 p616
-S'uniE040'
+S'uniE1FF'
 p617
-sS'recorderBellKeyClosed'
+sS'fluteLH3rdFingerTrill'
 p618
-S'uniE32B'
+S'uniE040'
 p619
-sS'oboeRHLowCSharpClosed'
+sS'recorderBellKeyClosed'
 p620
-S'uniE158'
+S'uniE32B'
 p621
-sS'fluteRH3rdFingerRingOnly'
+sS'oboeRHLowCSharpClosed'
 p622
-S'uniE023'
+S'uniE158'
 p623
-sS'bassoonLHLowDFlatClosed'
+sS'fluteRH3rdFingerRingOnly'
 p624
-S'uniE1E9'
+S'uniE023'
 p625
-sS'fluteKingmaBbUpLeverClosed'
+sS'bassoonLHLowDFlatClosed'
 p626
-S'uniE01A'
+S'uniE1E9'
 p627
-sS'fluteRH1stFingerHalfClosedRight'
+sS'fluteKingmaBbUpLeverClosed'
 p628
-S'uniE02D'
+S'uniE01A'
 p629
-sS'recorderRH2ndFingerClosed'
+sS'fluteRH1stFingerHalfClosedRight'
 p630
-S'uniE326'
+S'uniE02D'
 p631
-sS'bassoonLTLowCTrill'
+sS'recorderRH2ndFingerClosed'
 p632
-S'uniE225'
+S'uniE326'
 p633
-sS'recorderRH1stDoubleHoleRightQuarterClosedRight'
+sS'bassoonLTLowCTrill'
 p634
-S'uniE351'
+S'uniE225'
 p635
-sS'clarinetRH3rdFingerClosed'
+sS'recorderRH1stDoubleHoleRightQuarterClosedRight'
 p636
-S'uniE0B5'
+S'uniE351'
 p637
-sS'fluteLH2ndFingerClosed'
+sS'clarinetRH3rdFingerClosed'
 p638
-S'uniE009'
+S'uniE0B5'
 p639
-sS'bassoonLH3rdFingerRingClosed'
+sS'fluteLH2ndFingerClosed'
 p640
-S'uniE1E6'
+S'uniE009'
 p641
-sS'saxophoneRH1stFingerHalfClosed'
+sS'bassoonLH3rdFingerRingClosed'
 p642
-S'uniE29D'
+S'uniE1E6'
 p643
-sS'oboeLH2ndFingerRingOnly'
+sS'saxophoneRH1stFingerHalfClosed'
 p644
-S'uniE15B'
+S'uniE29D'
 p645
-sS'oboeLH3rdOctaveClosed'
+sS'oboeLH2ndFingerRingOnly'
 p646
-S'uniE141'
+S'uniE15B'
 p647
-sS'oboeRHGSharpClosed'
+sS'oboeLH3rdOctaveClosed'
 p648
-S'uniE150'
+S'uniE141'
 p649
-sS'oboeLH2ndFingerClosed'
+sS'oboeRHGSharpClosed'
 p650
-S'uniE147'
+S'uniE150'
 p651
-sS'oboeLHLowBFlatClosed'
+sS'oboeLH2ndFingerClosed'
 p652
-S'uniE14E'
+S'uniE147'
 p653
-sS'oboeLH2ndFingerTrill'
+sS'oboeLHLowBFlatClosed'
 p654
-S'uniE17B'
+S'uniE14E'
 p655
-sS'oboeRHCBananaClosed'
+sS'oboeLH2ndFingerTrill'
 p656
-S'uniE156'
+S'uniE17B'
 p657
-sS'fluteRH2ndFingerClosed'
+sS'oboeRHCBananaClosed'
 p658
-S'uniE010'
+S'uniE156'
 p659
-sS'saxophoneRHCSideTrill'
+sS'fluteRH2ndFingerClosed'
 p660
-S'uniE2AE'
+S'uniE010'
 p661
-sS'recorderLH1stFingerClosed'
+sS'saxophoneRHCSideTrill'
 p662
-S'uniE322'
+S'uniE2AE'
 p663
-sS'clarinetLH3rdFingerHalfClosedLeft'
+sS'recorderLH1stFingerClosed'
 p664
-S'uniE0C3'
+S'uniE322'
 p665
-sS'bassoonRHBFlatTrillClosed'
+sS'clarinetLH3rdFingerHalfClosedLeft'
 p666
-S'uniE1EE'
+S'uniE0C3'
 p667
-sS'saxophoneLHLowBFlatClosed'
+sS'bassoonRHBFlatTrillClosed'
 p668
-S'uniE28E'
+S'uniE1EE'
 p669
-sS'bassoonLH3rdFingerClosed'
+sS'saxophoneLHLowBFlatClosed'
 p670
-S'uniE1E7'
+S'uniE28E'
 p671
-sS'oboeRHDTrillTrill'
+sS'bassoonLH3rdFingerClosed'
 p672
-S'uniE186'
+S'uniE1E7'
 p673
-sS'clarinetLH3rdFingerHalfClosedRight'
+sS'oboeRHDTrillTrill'
 p674
-S'uniE0C9'
+S'uniE186'
 p675
-sS'bassoonRHLowGTrill'
+sS'clarinetLH3rdFingerHalfClosedRight'
 p676
-S'uniE21A'
+S'uniE0C9'
 p677
-sS'bassoonLTCSharpClosed'
+sS'bassoonRHLowGTrill'
 p678
-S'uniE1F6'
+S'uniE21A'
 p679
-sS'bassoonLTLowBClosed'
+sS'bassoonLTCSharpClosed'
 p680
-S'uniE1F9'
+S'uniE1F6'
 p681
-sS'clarinetLH2ndFingerHalfClosedLeft'
+sS'bassoonLTLowBClosed'
 p682
-S'uniE0C2'
+S'uniE1F9'
 p683
-sS'oboeLH1stFingerClosed'
+sS'clarinetLH2ndFingerHalfClosedLeft'
 p684
-S'uniE143'
+S'uniE0C2'
 p685
-sS'bassoonLTHighAClosed'
+sS'oboeLH1stFingerClosed'
 p686
-S'uniE1F5'
+S'uniE143'
 p687
-sS'recorderLH1stFingerHalfClosedLeft'
+sS'bassoonLTHighAClosed'
 p688
-S'uniE32D'
+S'uniE1F5'
 p689
-sS'saxophoneLHEFlatPalmTrill'
-p690
-S'uniE2A6'
-p691
-sS'bassoonRHFSharpClosed'
-p692
-S'uniE1F1'
-p693
-sS'recorderLHThumbQuarterClosedLeft'
-p694
-S'uniE340'
-p695
-sS'oboeChart'
-p696
-S'uniE140'
-p697
-sS'oboeLH3rdFingerClosed'
-p698
-S'uniE149'
-p699
-sS'bassoonLHLowEFlatTrill'
-p700
-S'uniE214'
-p701
-sS'bassoonRHLowFTrill'
-p702
-S'uniE21B'
-p703
 sS'clarinetLH1stFingerClosed'
-p704
+p690
 S'uniE0A6'
+p691
+sS'saxophoneLHEFlatPalmTrill'
+p692
+S'uniE2A6'
+p693
+sS'oboeLHLowBFlatTrill'
+p694
+S'uniE182'
+p695
+sS'recorderLHThumbQuarterClosedLeft'
+p696
+S'uniE340'
+p697
+sS'oboeChart'
+p698
+S'uniE140'
+p699
+sS'oboeLH3rdFingerClosed'
+p700
+S'uniE149'
+p701
+sS'bassoonLHLowEFlatTrill'
+p702
+S'uniE214'
+p703
+sS'bassoonRHLowFTrill'
+p704
+S'uniE21B'
 p705
-sS'clarinetRHFClosed'
+sS'recorderLH1stFingerHalfClosedLeft'
 p706
-S'uniE0B9'
+S'uniE32D'
 p707
-sS'fluteLHThumbBTrill'
+sS'clarinetRHFClosed'
 p708
-S'uniE03D'
+S'uniE0B9'
 p709
-sS'clarinetLHEFlatTrill'
+sS'fluteLHThumbBTrill'
 p710
-S'uniE0DF'
+S'uniE03D'
 p711
-sS'saxophoneLHOctaveTrill'
+sS'clarinetLHEFlatTrill'
 p712
-S'uniE2A0'
+S'uniE0DF'
 p713
-sS'fluteKingmaCUpLeverTrill'
+sS'saxophoneLHOctaveTrill'
 p714
-S'uniE04E'
+S'uniE2A0'
 p715
-sS'clarinetLH1stFingerHalfClosedLeft'
+sS'fluteKingmaCUpLeverTrill'
 p716
-S'uniE0C1'
+S'uniE04E'
 p717
-sS'saxophoneRHLowEFlatClosed'
+sS'clarinetLH1stFingerHalfClosedLeft'
 p718
-S'uniE297'
+S'uniE0C1'
 p719
-sS'clarinetBassEFlatTrill'
+sS'saxophoneRHLowEFlatClosed'
 p720
-S'uniE0F1'
+S'uniE297'
 p721
-sS'clarinetRH3rdFingerHalfClosedLeft'
+sS'clarinetBassEFlatTrill'
 p722
-S'uniE0C6'
+S'uniE0F1'
 p723
-sS'recorderRH2ndDoubleHoleRightQuarterClosedRight'
+sS'fluteLH2ndFingerHalfClosedRight'
 p724
-S'uniE353'
+S'uniE02B'
 p725
-sS'oboeLHGSharpClosed'
+sS'recorderRH2ndDoubleHoleRightQuarterClosedRight'
 p726
-S'uniE14A'
+S'uniE353'
 p727
-sS'clarinetLHThumbClosed'
+sS'oboeLHGSharpClosed'
 p728
-S'uniE0A3'
+S'uniE14A'
 p729
-sS'recorderRH2ndDoubleHoleRightTrill'
+sS'clarinetLHThumbClosed'
 p730
-S'uniE35D'
+S'uniE0A3'
 p731
-sS'clarinetLH1stFingerRingOnly'
+sS'recorderRH2ndDoubleHoleRightTrill'
 p732
-S'uniE0BB'
+S'uniE35D'
 p733
-sS'oboeLHGSharpTrill'
+sS'clarinetLH1stFingerRingOnly'
 p734
-S'uniE17E'
+S'uniE0BB'
 p735
-sS'oboeRH2ndFingerClosed'
+sS'oboeLHGSharpTrill'
 p736
-S'uniE153'
+S'uniE17E'
 p737
-sS'oboeRH2ndFingerQuarterClosedRight'
+sS'oboeRH2ndFingerClosed'
 p738
-S'uniE173'
+S'uniE153'
 p739
-sS'bassoonLH3rdFingerHalfClosed'
+sS'oboeRH2ndFingerQuarterClosedRight'
 p740
-S'uniE202'
+S'uniE173'
 p741
-sS'fluteRHLowCSharpClosed'
+sS'bassoonLH3rdFingerHalfClosed'
 p742
-S'uniE014'
+S'uniE202'
 p743
-sS'recorderLH2ndFingerQuarterClosedRight'
+sS'fluteRHLowCSharpClosed'
 p744
-S'uniE34C'
+S'uniE014'
 p745
-sS'fluteLHGSharpClosed'
+sS'recorderLH2ndFingerQuarterClosedRight'
 p746
-S'uniE00B'
+S'uniE34C'
 p747
-sS'saxophoneRH2ndFingerTrill'
+sS'fluteLHGSharpClosed'
 p748
-S'uniE2B2'
+S'uniE00B'
 p749
-sS'clarinetRH2ndFingerQuarterClosedRight'
+sS'saxophoneRH2ndFingerTrill'
 p750
-S'uniE0D7'
+S'uniE2B2'
 p751
-sS'oboeRHLowEFlatKeyTrill'
+sS'clarinetRH2ndFingerQuarterClosedRight'
 p752
-S'uniE18D'
+S'uniE0D7'
 p753
-sS'oboeRH2ndFingerRingOnly'
+sS'oboeRHLowEFlatKeyTrill'
 p754
-S'uniE15E'
+S'uniE18D'
 p755
-sS'bassoonLTCSharpTrill'
+sS'oboeRH2ndFingerRingOnly'
 p756
-S'uniE221'
+S'uniE15E'
 p757
-sS'bassoonRTBFlatClosed'
+sS'bassoonLTCSharpTrill'
 p758
-S'uniE1FC'
+S'uniE221'
 p759
-sS'saxophoneRHLowCTrill'
+sS'bassoonRTBFlatClosed'
 p760
-S'uniE2B6'
+S'uniE1FC'
 p761
-sS'bassoonLH2ndFingerQuarterClosed'
+sS'saxophoneRHLowCTrill'
 p762
-S'uniE206'
+S'uniE2B6'
 p763
-sS'bassoonRHBFlatTrillTrill'
+sS'bassoonLH2ndFingerQuarterClosed'
 p764
-S'uniE219'
+S'uniE206'
 p765
-sS'saxophoneRHESideClosed'
+sS'bassoonRHBFlatTrillTrill'
 p766
-S'uniE28F'
+S'uniE219'
 p767
-sS'saxophoneLHLowCSharpClosed'
+sS'saxophoneRHESideClosed'
 p768
-S'uniE28C'
+S'uniE28F'
 p769
-sS'recorderRH1stDoubleHoleLeftClosed'
+sS'saxophoneLHLowCSharpClosed'
 p770
-S'uniE327'
+S'uniE28C'
 p771
-sS'clarinetBassEFlatOpen'
+sS'recorderRH1stDoubleHoleLeftClosed'
 p772
-S'uniE0A1'
+S'uniE327'
 p773
-sS'saxophoneLH2ndFingerClosed'
+sS'clarinetBassEFlatOpen'
 p774
-S'uniE286'
+S'uniE0A1'
 p775
-sS'bassoonLTLowBFlatTrill'
+sS'oboeLHCSharpTrillClosed'
 p776
-S'uniE223'
+S'uniE148'
 p777
-sS'fluteRHLowCTrill'
+sS'bassoonLTLowBFlatTrill'
 p778
-S'uniE04B'
+S'uniE223'
 p779
-sS'saxophoneRHHighFSharpTrill'
+sS'fluteRHLowCTrill'
 p780
-S'uniE2B0'
+S'uniE04B'
 p781
-sS'saxophoneRH2ndFingerHalfClosed'
+sS'saxophoneRHHighFSharpTrill'
 p782
-S'uniE29E'
+S'uniE2B0'
 p783
-sS'fluteRHLowCClosed'
+sS'saxophoneRH2ndFingerHalfClosed'
 p784
-S'uniE015'
+S'uniE29E'
 p785
-sS'clarinetLHCSharpClosed'
+sS'fluteRHLowCClosed'
 p786
-S'uniE0AA'
+S'uniE015'
 p787
-sS'recorderRH2ndDoubleHoleLeftQuarterClosedRight'
+sS'clarinetLHCSharpClosed'
 p788
-S'uniE352'
+S'uniE0AA'
 p789
-sS'bassoonRTLowETrill'
+sS'recorderRH2ndDoubleHoleLeftQuarterClosedRight'
 p790
-S'uniE228'
+S'uniE352'
 p791
-sS'recorderRH1stFingerHalfClosedRight'
+sS'bassoonRTLowETrill'
 p792
-S'uniE33A'
+S'uniE228'
 p793
-sS'bassoonLTLowBTrill'
+sS'oboeLH3rdFingerHalfClosedRight'
 p794
-S'uniE224'
+S'uniE167'
 p795
-sS'clarinetLHFClosed'
+sS'bassoonLTLowBTrill'
 p796
-S'uniE0AB'
+S'uniE224'
 p797
-sS'oboeRHAClosed'
+sS'clarinetLHFClosed'
 p798
-S'uniE14F'
+S'uniE0AB'
 p799
-sS'fluteLH3rdFingerQuarterClosedLeft'
+sS'oboeRHAClosed'
 p800
-S'uniE032'
+S'uniE14F'
 p801
-sS'saxophoneLHDPalmTrill'
+sS'fluteLH3rdFingerQuarterClosedLeft'
 p802
-S'uniE2A7'
+S'uniE032'
 p803
-sS'fluteRHLowCSharpTrill'
+sS'saxophoneLHDPalmTrill'
 p804
-S'uniE04A'
+S'uniE2A7'
 p805
-sS'oboeRHCBananaTrill'
+sS'oboeLHLowBClosed'
 p806
-S'uniE18A'
+S'uniE14B'
 p807
-sS'clarinetRH3rdFingerTrill'
+sS'oboeLH3rdFingerQuarterClosedRight'
 p808
-S'uniE0EC'
+S'uniE171'
 p809
-sS'clarinetLHThumbTrill'
+sS'clarinetRH3rdFingerTrill'
 p810
-S'uniE0DA'
+S'uniE0EC'
 p811
-sS'saxophoneLHFPalmTrill'
+sS'clarinetLHThumbTrill'
 p812
-S'uniE2A8'
+S'uniE0DA'
 p813
-sS'fluteLH1stFingerHalfClosedLeft'
+sS'saxophoneLHFPalmTrill'
 p814
-S'uniE024'
+S'uniE2A8'
 p815
-sS'clarinetLHAClosed'
+sS'fluteLH1stFingerHalfClosedLeft'
 p816
-S'uniE0A4'
+S'uniE024'
 p817
-sS'oboeLH3rdFingerQuarterClosedLeft'
+sS'clarinetRH1stSideTrill'
 p818
-S'uniE16C'
+S'uniE0E5'
 p819
-sS'recorderLH3rdFingerHalfClosedLeft'
+sS'oboeLH3rdFingerQuarterClosedLeft'
 p820
-S'uniE32F'
+S'uniE16C'
 p821
-sS'clarinetRH1stFingerClosed'
+sS'recorderLH3rdFingerHalfClosedLeft'
 p822
-S'uniE0B2'
+S'uniE32F'
 p823
-sS'fluteRHCSharpTrillClosed'
+sS'clarinetRH1stFingerClosed'
 p824
-S'uniE00C'
+S'uniE0B2'
 p825
-sS'recorderLH3rdFingerHalfClosedRight'
+sS'fluteRHCSharpTrillClosed'
 p826
-S'uniE339'
+S'uniE00C'
 p827
-sS'recorderLH1stFingerHalfClosedRight'
+sS'recorderLH3rdFingerHalfClosedRight'
 p828
-S'uniE337'
+S'uniE339'
 p829
-sS'oboeLHEFlatTrill'
+sS'recorderLH1stFingerHalfClosedRight'
 p830
-S'uniE180'
+S'uniE337'
 p831
-sS'saxophoneRHLowEFlatTrill'
+sS'oboeLHEFlatTrill'
 p832
-S'uniE2B5'
+S'uniE180'
 p833
-sS'recorderLH3rdFingerClosed'
+sS'saxophoneRHLowEFlatTrill'
 p834
-S'uniE324'
+S'uniE2B5'
 p835
-sS'saxophoneRHLowCClosed'
+sS'clarinetRH3rdFingerRingOnly'
 p836
-S'uniE298'
+S'uniE0C0'
 p837
-sS'clarinetLHEClosed'
+sS'saxophoneRHLowCClosed'
 p838
-S'uniE0AD'
+S'uniE298'
 p839
-sS'bassoonRHAFlatTrill'
+sS'clarinetLHEClosed'
 p840
-S'uniE21D'
+S'uniE0AD'
 p841
-sS'recorderLH3rdFingerQuarterClosedRight'
+sS'bassoonRHAFlatTrill'
 p842
-S'uniE34D'
+S'uniE21D'
 p843
-sS'recorderRH1stDoubleHoleRightHalfClosedRight'
+sS'recorderLH3rdFingerQuarterClosedRight'
 p844
-S'uniE33D'
+S'uniE34D'
 p845
-sS'saxophoneLH3rdFingerHalfClosed'
+sS'recorderRH1stDoubleHoleRightHalfClosedRight'
 p846
-S'uniE29C'
+S'uniE33D'
 p847
-sS'clarinetLH3rdFingerRingOnly'
+sS'saxophoneLH3rdFingerHalfClosed'
 p848
-S'uniE0BD'
+S'uniE29C'
 p849
-sS'bassoonLHLowDFlatTrill'
+sS'clarinetLH3rdFingerRingOnly'
 p850
-S'uniE215'
+S'uniE0BD'
 p851
-sS'oboeRHLowCSharpTrill'
+sS'bassoonLHLowDFlatTrill'
 p852
-S'uniE18C'
+S'uniE215'
 p853
-sS'recorderRH2ndFingerHalfClosedRight'
+sS'oboeRHLowCSharpTrill'
 p854
-S'uniE33B'
+S'uniE18C'
 p855
-sS'recorderRH1stDoubleHoleLeftHalfClosedLeft'
+sS'recorderRH2ndFingerHalfClosedRight'
 p856
-S'uniE332'
+S'uniE33B'
 p857
-sS'saxophoneRHFSharpAlternateTrill'
+sS'recorderRH1stDoubleHoleLeftHalfClosedLeft'
 p858
-S'uniE2B3'
+S'uniE332'
 p859
-sS'bassoonLTLowDClosed'
+sS'saxophoneRHFSharpAlternateTrill'
 p860
-S'uniE1FB'
+S'uniE2B3'
 p861
-sS'saxophoneLHDPalmClosed'
+sS'bassoonLTLowDClosed'
 p862
-S'uniE289'
+S'uniE1FB'
 p863
-sS'bassoonLH2ndFingerThreeQuartersClosed'
+sS'saxophoneLHDPalmClosed'
 p864
-S'uniE20B'
+S'uniE289'
 p865
-sS'saxophoneLH1stFingerClosed'
+sS'bassoonLH2ndFingerThreeQuartersClosed'
 p866
-S'uniE284'
+S'uniE20B'
 p867
-sS'bassoonLTWhisperKeyTrill'
+sS'saxophoneLH1stFingerClosed'
 p868
-S'uniE222'
+S'uniE284'
 p869
 sS'clarinetLH3rdFingerClosed'
 p870
@@ -1835,9 +1834,9 @@ sS'clarinetLHETrill'
 p884
 S'uniE0E4'
 p885
-sS'clarinetRH3rdFingerRingOnly'
+sS'recorderLH3rdFingerClosed'
 p886
-S'uniE0C0'
+S'uniE324'
 p887
 sS'oboeLHFTrill'
 p888
@@ -1847,9 +1846,9 @@ sS'oboeLH3rdOctaveTrill'
 p890
 S'uniE175'
 p891
-sS'recorderRH2ndDoubleHoleLeftTrill'
+sS'bassoonLTWhisperKeyTrill'
 p892
-S'uniE35C'
+S'uniE222'
 p893
 ssS'versionMajor'
 p894
@@ -1867,9 +1866,9 @@ I0
 sS'openTypeOS2SuperscriptXOffset'
 p899
 I0
-sS'openTypeOS2WinAscent'
+sS'postscriptBlueScale'
 p900
-I2012
+F0.039625
 sS'openTypeNameManufacturerURL'
 p901
 S'http://www.steinberg.net/'
@@ -1878,81 +1877,86 @@ sS'openTypeNameDescription'
 p903
 S'This font is licensed under the SIL Open Font License (http://scripts.sil.org/OFL).'
 p904
-sS'openTypeNameLicense'
+sS'openTypeOS2TypoDescender'
 p905
-S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
+I-2012
+sS'openTypeNameLicense'
 p906
-sS'copyright'
-p907
 S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
+p907
+sS'copyright'
 p908
-sS'openTypeOS2UnicodeRanges'
+S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
 p909
-(lp910
+sS'openTypeOS2UnicodeRanges'
+p910
+(lp911
 I46
 aI57
 aI60
 aI88
 asS'openTypeNameVersion'
-p911
-S'Version 0.200'
 p912
-sS'openTypeNamePreferredSubfamilyName'
+S'Version 0.200'
 p913
-S'Regular'
+sS'openTypeNamePreferredSubfamilyName'
 p914
-sS'postscriptIsFixedPitch'
+S'Regular'
 p915
+sS'postscriptIsFixedPitch'
+p916
 I01
 sS'openTypeOS2TypoAscender'
-p916
+p917
 I2012
 sS'postscriptBlueFuzz'
-p917
+p918
 I1
 sS'styleMapFamilyName'
-p918
-S'Fiati Regular'
 p919
-sS'openTypeOS2TypoLineGap'
+S'Fiati Regular'
 p920
+sS'openTypeOS2TypoLineGap'
+p921
 I0
 sS'postscriptFontName'
-p921
-S'Fiati-Regular'
 p922
-sS'openTypeOS2TypoDescender'
+S'Fiati-Regular'
 p923
-I-2012
-sS'postscriptForceBold'
+sS'openTypeOS2CodePageRanges'
 p924
+(lp925
+I0
+aI1
+asS'postscriptForceBold'
+p926
 I00
 sS'postscriptStemSnapH'
-p925
-(lp926
-I78
-asS'postscriptBlueScale'
 p927
-F0.039625
+(lp928
+I78
+asS'openTypeOS2WinAscent'
+p929
+I2012
 sS'openTypeOS2StrikeoutSize'
-p928
+p930
 I50
 sS'openTypeNamePreferredFamilyName'
-p929
-S'Fiati'
-p930
-sS'openTypeOS2SubscriptXSize'
 p931
+S'Fiati'
+p932
+sS'openTypeOS2SubscriptXSize'
+p933
 I700
 sS'ascender'
-p932
+p934
 I2012
 sS'openTypeHheaAscender'
-p933
+p935
 I2012
 sS'openTypeOS2Panose'
-p934
-(lp935
+p936
+(lp937
 I5
 aI6
 aI0
@@ -1964,75 +1968,71 @@ aI0
 aI0
 aI0
 asS'openTypeOS2SuperscriptYSize'
-p936
+p938
 I650
 sS'styleMapStyleName'
-p937
-S'regular'
-p938
-sS'postscriptUnderlinePosition'
 p939
-I-75
-sS'openTypeOS2WeightClass'
+S'regular'
 p940
-I400
-sS'openTypeOS2WinDescent'
+sS'postscriptUnderlinePosition'
 p941
+I-75
+sS'openTypeNameManufacturer'
+p942
+S'Steinberg Media Technologies GmbH'
+p943
+sS'openTypeOS2WinDescent'
+p944
 I2012
 sS'openTypeOS2SubscriptYSize'
-p942
+p945
 I650
 sS'postscriptUnderlineThickness'
-p943
+p946
 I50
 sS'openTypeOS2Type'
-p944
-(lp945
+p947
+(lp948
 sS'descender'
-p946
+p949
 I-2012
 sS'openTypeOS2SubscriptXOffset'
-p947
-I0
-sS'public.glyphOrder'
-p948
-(lp949
-S'.notdef'
 p950
-asS'postscriptBlueValues'
-p951
-(lp952
 I0
-aI0
-asS'openTypeNameDesignerURL'
-p953
+sS'openTypeOS2SuperscriptXSize'
+p951
+I700
+sS'openTypeNameDesignerURL'
+p952
 S'http://www.steinberg.net/'
-p954
+p953
 sS'openTypeOS2StrikeoutPosition'
-p955
+p954
 I250
 sS'openTypeNameUniqueID'
-p956
+p955
 S'Steinberg Media Technologies GmbH: Fiati Regular: 2019'
-p957
+p956
 sS'postscriptStemSnapV'
-p958
-(lp959
+p957
+(lp958
 I90
 asS'openTypeOS2VendorID'
-p960
+p959
 S'SMTG'
-p961
+p960
 sS'unitsPerEm'
-p962
+p961
 I1000
 sS'versionMinor'
-p963
+p962
 I200
-sS'xHeight'
-p964
-I275
-sS'openTypeNameSampleText'
+sS'postscriptBlueValues'
+p963
+(lp964
+I0
+aI0
+asS'openTypeNameSampleText'
 p965
 S'\\xee\\x80\\x80\\xee\\x80\\x81\\xee\\x80\\x82\\xee\\x80\\x83'
 p966
@@ -2065,7 +2065,7 @@ NameList: AGL For New Fonts
 DisplaySize: -128
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 264 8 4
+WinInfo: 352 8 4
 BeginPrivate: 7
 BlueFuzz 1 1
 BlueScale 8 0.039625
@@ -2079,7 +2079,7 @@ Grid
 -500 857.5 m 0
  1500 857.5 l 1024
 EndSplineSet
-BeginChars: 450 424
+BeginChars: 461 424
 
 StartChar: uniE000
 Encoding: 1 57344 0
@@ -11715,118 +11715,118 @@ GlifName: uniE_320
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-250 423 m 256
- 213 423 183 453 183 490 c 256
- 183 526 213 556 250 556 c 256
- 287 556 317 526 317 490 c 256
- 317 453 287 423 250 423 c 256
-250 546 m 256
- 219 546 193 521 193 490 c 256
- 193 458 219 433 250 433 c 256
- 281 433 307 458 307 490 c 256
- 307 521 281 546 250 546 c 256
-250 952 m 256
- 213 952 183 982 183 1019 c 256
- 183 1056 213 1085 250 1085 c 256
- 287 1085 317 1056 317 1019 c 256
- 317 982 287 952 250 952 c 256
-250 1075 m 256
- 219 1075 193 1050 193 1019 c 256
- 193 988 219 962 250 962 c 256
- 281 962 307 988 307 1019 c 256
- 307 1050 281 1075 250 1075 c 256
-67 952 m 256
- 30 952 0 982 0 1019 c 256
- 0 1056 30 1085 67 1085 c 256
- 103 1085 133 1056 133 1019 c 256
- 133 982 103 952 67 952 c 256
-67 1075 m 256
- 35 1075 10 1050 10 1019 c 256
- 10 988 35 962 67 962 c 256
- 98 962 123 988 123 1019 c 256
- 123 1050 98 1075 67 1075 c 256
-250 789 m 256
- 213 789 183 818 183 855 c 256
- 183 892 213 922 250 922 c 256
- 287 922 317 892 317 855 c 256
- 317 818 287 789 250 789 c 256
-250 912 m 256
- 219 912 193 886 193 855 c 256
- 193 824 219 799 250 799 c 256
- 281 799 307 824 307 855 c 256
- 307 886 281 912 250 912 c 256
-250 626 m 256
- 213 626 183 656 183 693 c 256
- 183 729 213 759 250 759 c 256
- 287 759 317 729 317 693 c 256
- 317 656 287 626 250 626 c 256
-250 749 m 256
- 219 749 193 724 193 693 c 256
- 193 661 219 636 250 636 c 256
- 281 636 307 661 307 693 c 256
- 307 724 281 749 250 749 c 256
-250 260 m 256
- 213 260 183 290 183 327 c 256
- 183 363 213 393 250 393 c 256
- 287 393 317 363 317 327 c 256
- 317 290 287 260 250 260 c 256
-250 383 m 256
- 219 383 193 358 193 327 c 256
- 193 295 219 270 250 270 c 256
- 281 270 307 295 307 327 c 256
- 307 358 281 383 250 383 c 256
-193 125 m 256
- 167 125 145 146 145 173 c 256
- 145 199 167 220 193 220 c 256
- 219 220 241 199 241 173 c 256
- 241 146 219 125 193 125 c 256
-193 210 m 256
- 172 210 155 193 155 173 c 256
- 155 152 172 135 193 135 c 256
- 214 135 231 152 231 173 c 256
- 231 193 214 210 193 210 c 256
-308 125 m 256
- 282 125 261 146 261 173 c 256
- 261 199 282 220 308 220 c 256
- 334 220 356 199 356 173 c 256
- 356 146 334 125 308 125 c 256
-308 210 m 256
- 288 210 271 193 271 173 c 256
- 271 152 288 135 308 135 c 256
- 329 135 346 152 346 173 c 256
- 346 193 329 210 308 210 c 256
-193 0 m 256
- 167 0 145 21 145 48 c 256
- 145 74 167 95 193 95 c 256
- 219 95 241 74 241 48 c 256
- 241 21 219 0 193 0 c 256
-193 85 m 256
- 172 85 155 68 155 48 c 256
- 155 27 172 10 193 10 c 256
- 214 10 231 27 231 48 c 256
- 231 68 214 85 193 85 c 256
-308 0 m 256
- 282 0 261 21 261 48 c 256
- 261 74 282 95 308 95 c 256
- 334 95 356 74 356 48 c 256
- 356 21 334 0 308 0 c 256
-308 85 m 256
- 288 85 271 68 271 48 c 256
- 271 27 288 10 308 10 c 256
- 329 10 346 27 346 48 c 256
- 346 68 329 85 308 85 c 256
-384 586 m 258
- 112 586 l 258
- 109 586 107 588 107 591 c 256
- 107 594 109 596 112 596 c 258
- 384 596 l 258
- 387 596 389 594 389 591 c 256
- 389 588 387 586 384 586 c 258
+206 452 m 256
+ 175 452 151 476 151 507 c 256
+ 151 537 175 562 206 562 c 256
+ 237 562 262 537 262 507 c 256
+ 262 476 237 452 206 452 c 256
+206 553 m 256
+ 180 553 159 533 159 507 c 256
+ 159 481 180 460 206 460 c 256
+ 232 460 253 481 253 507 c 256
+ 253 533 232 553 206 553 c 256
+206 888 m 256
+ 175 888 151 913 151 944 c 256
+ 151 975 175 998 206 998 c 256
+ 237 998 262 975 262 944 c 256
+ 262 913 237 888 206 888 c 256
+206 990 m 256
+ 180 990 159 970 159 944 c 256
+ 159 918 180 897 206 897 c 256
+ 232 897 253 918 253 944 c 256
+ 253 970 232 990 206 990 c 256
+55 888 m 256
+ 24 888 0 913 0 944 c 256
+ 0 975 24 998 55 998 c 256
+ 85 998 110 975 110 944 c 256
+ 110 913 85 888 55 888 c 256
+55 990 m 256
+ 29 990 8 970 8 944 c 256
+ 8 918 29 897 55 897 c 256
+ 81 897 101 918 101 944 c 256
+ 101 970 81 990 55 990 c 256
+206 754 m 256
+ 175 754 151 777 151 808 c 256
+ 151 839 175 864 206 864 c 256
+ 237 864 262 839 262 808 c 256
+ 262 777 237 754 206 754 c 256
+206 855 m 256
+ 180 855 159 834 159 808 c 256
+ 159 782 180 762 206 762 c 256
+ 232 762 253 782 253 808 c 256
+ 253 834 232 855 206 855 c 256
+206 619 m 256
+ 175 619 151 644 151 675 c 256
+ 151 705 175 729 206 729 c 256
+ 237 729 262 705 262 675 c 256
+ 262 644 237 619 206 619 c 256
+206 721 m 256
+ 180 721 159 701 159 675 c 256
+ 159 649 180 628 206 628 c 256
+ 232 628 253 649 253 675 c 256
+ 253 701 232 721 206 721 c 256
+206 318 m 256
+ 175 318 151 342 151 373 c 256
+ 151 403 175 427 206 427 c 256
+ 237 427 262 403 262 373 c 256
+ 262 342 237 318 206 318 c 256
+206 419 m 256
+ 180 419 159 399 159 373 c 256
+ 159 347 180 326 206 326 c 256
+ 232 326 253 347 253 373 c 256
+ 253 399 232 419 206 419 c 256
+159 206 m 256
+ 138 206 120 224 120 246 c 256
+ 120 267 138 284 159 284 c 256
+ 180 284 199 267 199 246 c 256
+ 199 224 180 206 159 206 c 256
+159 276 m 256
+ 142 276 128 262 128 246 c 256
+ 128 229 142 214 159 214 c 256
+ 176 214 191 229 191 246 c 256
+ 191 262 176 276 159 276 c 256
+254 206 m 256
+ 233 206 215 224 215 246 c 256
+ 215 267 233 284 254 284 c 256
+ 275 284 294 267 294 246 c 256
+ 294 224 275 206 254 206 c 256
+254 276 m 256
+ 238 276 224 262 224 246 c 256
+ 224 229 238 214 254 214 c 256
+ 271 214 285 229 285 246 c 256
+ 285 262 271 276 254 276 c 256
+159 103 m 256
+ 138 103 120 121 120 143 c 256
+ 120 164 138 181 159 181 c 256
+ 180 181 199 164 199 143 c 256
+ 199 121 180 103 159 103 c 256
+159 173 m 256
+ 142 173 128 159 128 143 c 256
+ 128 126 142 111 159 111 c 256
+ 176 111 191 126 191 143 c 256
+ 191 159 176 173 159 173 c 256
+254 103 m 256
+ 233 103 215 121 215 143 c 256
+ 215 164 233 181 254 181 c 256
+ 275 181 294 164 294 143 c 256
+ 294 121 275 103 254 103 c 256
+254 173 m 256
+ 238 173 224 159 224 143 c 256
+ 224 126 238 111 254 111 c 256
+ 271 111 285 126 285 143 c 256
+ 285 159 271 173 254 173 c 256
+317 586 m 258
+ 92 586 l 258
+ 90 586 88 589 88 591 c 256
+ 88 593 90 595 92 595 c 258
+ 317 595 l 258
+ 319 595 321 593 321 591 c 256
+ 321 589 319 586 317 586 c 258
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE321
@@ -11835,16 +11835,16 @@ GlifName: uniE_321
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-128 1019 m 256
- 128 985 101 957 67 957 c 256
- 33 957 5 985 5 1019 c 256
- 5 1053 33 1080 67 1080 c 256
- 101 1080 128 1053 128 1019 c 256
+106 944 m 256
+ 106 916 83 893 55 893 c 256
+ 27 893 4 916 4 944 c 256
+ 4 972 27 994 55 994 c 256
+ 83 994 106 972 106 944 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE322
@@ -11853,16 +11853,16 @@ GlifName: uniE_322
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-312 1019 m 256
- 312 985 284 957 250 957 c 256
- 216 957 188 985 188 1019 c 256
- 188 1053 216 1080 250 1080 c 256
- 284 1080 312 1053 312 1019 c 256
+257 944 m 256
+ 257 916 234 893 206 893 c 256
+ 178 893 155 916 155 944 c 256
+ 155 972 178 994 206 994 c 256
+ 234 994 257 972 257 944 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE323
@@ -11871,16 +11871,16 @@ GlifName: uniE_323
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-312 855 m 256
- 312 821 284 794 250 794 c 256
- 216 794 188 821 188 855 c 256
- 188 889 216 917 250 917 c 256
- 284 917 312 889 312 855 c 256
+257 808 m 256
+ 257 780 234 758 206 758 c 256
+ 178 758 155 780 155 808 c 256
+ 155 836 178 860 206 860 c 256
+ 234 860 257 836 257 808 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE324
@@ -11889,16 +11889,16 @@ GlifName: uniE_324
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-312 693 m 256
- 312 659 284 631 250 631 c 256
- 216 631 188 659 188 693 c 256
- 188 727 216 754 250 754 c 256
- 284 754 312 727 312 693 c 256
+257 675 m 256
+ 257 647 234 624 206 624 c 256
+ 178 624 155 647 155 675 c 256
+ 155 703 178 725 206 725 c 256
+ 234 725 257 703 257 675 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE325
@@ -11907,16 +11907,16 @@ GlifName: uniE_325
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-312 490 m 256
- 312 456 284 428 250 428 c 256
- 216 428 188 456 188 490 c 256
- 188 524 216 551 250 551 c 256
- 284 551 312 524 312 490 c 256
+257 507 m 256
+ 257 479 234 456 206 456 c 256
+ 178 456 155 479 155 507 c 256
+ 155 535 178 558 206 558 c 256
+ 234 558 257 535 257 507 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE326
@@ -11925,16 +11925,16 @@ GlifName: uniE_326
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-312 327 m 256
- 312 293 284 265 250 265 c 256
- 216 265 188 293 188 327 c 256
- 188 361 216 388 250 388 c 256
- 284 388 312 361 312 327 c 256
+257 373 m 256
+ 257 345 234 322 206 322 c 256
+ 178 322 155 345 155 373 c 256
+ 155 401 178 423 206 423 c 256
+ 234 423 257 401 257 373 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE327
@@ -11943,16 +11943,16 @@ GlifName: uniE_327
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-236 172 m 256
- 236 148 216 129 193 129 c 256
- 169 129 150 148 150 172 c 256
- 150 195 169 214 193 214 c 256
- 216 214 236 195 236 172 c 256
+195 245 m 256
+ 195 225 178 209 159 209 c 256
+ 139 209 124 225 124 245 c 256
+ 124 264 139 280 159 280 c 256
+ 178 280 195 264 195 245 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE328
@@ -11961,16 +11961,16 @@ GlifName: uniE_328
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-351 172 m 256
- 351 148 332 129 308 129 c 256
- 285 129 266 148 266 172 c 256
- 266 195 285 214 308 214 c 256
- 332 214 351 195 351 172 c 256
+290 245 m 256
+ 290 225 274 209 254 209 c 256
+ 235 209 219 225 219 245 c 256
+ 219 264 235 280 254 280 c 256
+ 274 280 290 264 290 245 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE329
@@ -11979,16 +11979,16 @@ GlifName: uniE_329
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-236 48 m 256
- 236 24 216 5 193 5 c 256
- 169 5 150 24 150 48 c 256
- 150 71 169 90 193 90 c 256
- 216 90 236 71 236 48 c 256
+195 143 m 256
+ 195 123 178 107 159 107 c 256
+ 139 107 124 123 124 143 c 256
+ 124 162 139 177 159 177 c 256
+ 178 177 195 162 195 143 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE32A
@@ -11997,16 +11997,16 @@ GlifName: uniE_32A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-351 48 m 256
- 351 24 332 5 308 5 c 256
- 285 5 266 24 266 48 c 256
- 266 71 285 90 308 90 c 256
- 332 90 351 71 351 48 c 256
+290 143 m 256
+ 290 123 274 107 254 107 c 256
+ 235 107 219 123 219 143 c 256
+ 219 162 235 177 254 177 c 256
+ 274 177 290 162 290 143 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE32B
@@ -12015,16 +12015,16 @@ GlifName: uniE_32B_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-322 -74 m 256
- 322 -104 284 -126 250 -126 c 256
- 216 -126 178 -104 178 -74 c 256
- 178 -44 216 -22 250 -22 c 256
- 284 -22 322 -44 322 -74 c 256
+266 49 m 256
+ 266 24 234 6 206 6 c 256
+ 178 6 147 24 147 49 c 256
+ 147 74 178 92 206 92 c 256
+ 234 92 266 74 266 49 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE32C
@@ -12033,15 +12033,15 @@ GlifName: uniE_32C_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-67 1080 m 257
- 67 957 l 257
- 33 957 5 985 5 1019 c 256
- 5 1053 33 1080 67 1080 c 257
+55 994 m 257
+ 55 893 l 257
+ 27 893 4 916 4 944 c 256
+ 4 972 27 994 55 994 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE32D
@@ -12050,15 +12050,15 @@ GlifName: uniE_32D_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-250 1080 m 257
- 250 957 l 257
- 216 957 188 985 188 1019 c 256
- 188 1053 216 1080 250 1080 c 257
+206 994 m 257
+ 206 893 l 257
+ 178 893 155 916 155 944 c 256
+ 155 972 178 994 206 994 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE32E
@@ -12067,15 +12067,15 @@ GlifName: uniE_32E_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-250 916 m 257
- 250 793 l 257
- 216 793 188 821 188 855 c 256
- 188 889 216 916 250 916 c 257
+206 859 m 257
+ 206 757 l 257
+ 178 757 155 780 155 808 c 256
+ 155 836 178 859 206 859 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE32F
@@ -12084,15 +12084,15 @@ GlifName: uniE_32F_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-250 754 m 257
- 250 631 l 257
- 216 631 188 659 188 693 c 256
- 188 727 216 754 250 754 c 257
+206 725 m 257
+ 206 624 l 257
+ 178 624 155 647 155 675 c 256
+ 155 703 178 725 206 725 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE330
@@ -12101,15 +12101,15 @@ GlifName: uniE_330
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-250 551 m 257
- 250 428 l 257
- 216 428 188 456 188 490 c 256
- 188 524 216 551 250 551 c 257
+206 558 m 257
+ 206 456 l 257
+ 178 456 155 479 155 507 c 256
+ 155 535 178 558 206 558 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE331
@@ -12118,15 +12118,15 @@ GlifName: uniE_331
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-250 388 m 257
- 250 265 l 257
- 216 265 188 293 188 327 c 256
- 188 361 216 388 250 388 c 257
+206 423 m 257
+ 206 322 l 257
+ 178 322 155 345 155 373 c 256
+ 155 401 178 423 206 423 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE332
@@ -12135,15 +12135,15 @@ GlifName: uniE_332
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-193 215 m 257
- 193 130 l 257
- 169 130 150 149 150 173 c 256
- 150 196 169 215 193 215 c 257
+159 280 m 257
+ 159 210 l 257
+ 139 210 124 226 124 246 c 256
+ 124 265 139 280 159 280 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE333
@@ -12152,15 +12152,15 @@ GlifName: uniE_333
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-309 215 m 257
- 309 130 l 257
- 285 130 266 149 266 173 c 256
- 266 196 285 215 309 215 c 257
+255 280 m 257
+ 255 210 l 257
+ 235 210 219 226 219 246 c 256
+ 219 265 235 280 255 280 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE334
@@ -12169,15 +12169,15 @@ GlifName: uniE_334
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-193 91 m 257
- 193 5 l 257
- 169 5 150 25 150 48 c 256
- 150 72 169 91 193 91 c 257
+159 178 m 257
+ 159 107 l 257
+ 139 107 124 124 124 143 c 256
+ 124 163 139 178 159 178 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE335
@@ -12186,15 +12186,15 @@ GlifName: uniE_335
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-309 90 m 257
- 309 5 l 257
- 285 5 266 24 266 48 c 256
- 266 71 285 90 309 90 c 257
+255 177 m 257
+ 255 107 l 257
+ 235 107 219 123 219 143 c 256
+ 219 162 235 177 255 177 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE336
@@ -12203,15 +12203,15 @@ GlifName: uniE_336
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-128 1019 m 256
- 128 985 101 957 67 957 c 257
- 67 1080 l 257
- 101 1080 128 1053 128 1019 c 256
+106 944 m 256
+ 106 916 83 893 55 893 c 257
+ 55 994 l 257
+ 83 994 106 972 106 944 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE337
@@ -12220,15 +12220,15 @@ GlifName: uniE_337
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-311 1019 m 256
- 311 985 284 957 250 957 c 257
- 250 1080 l 257
- 284 1080 311 1053 311 1019 c 256
+257 944 m 256
+ 257 916 234 893 206 893 c 257
+ 206 994 l 257
+ 234 994 257 972 257 944 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE338
@@ -12237,15 +12237,15 @@ GlifName: uniE_338
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-311 855 m 256
- 311 821 284 793 250 793 c 257
- 250 916 l 257
- 284 916 311 889 311 855 c 256
+257 808 m 256
+ 257 780 234 757 206 757 c 257
+ 206 859 l 257
+ 234 859 257 836 257 808 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE339
@@ -12254,15 +12254,15 @@ GlifName: uniE_339
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-311 693 m 256
- 311 659 284 631 250 631 c 257
- 250 754 l 257
- 284 754 311 727 311 693 c 256
+257 675 m 256
+ 257 647 234 624 206 624 c 257
+ 206 725 l 257
+ 234 725 257 703 257 675 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE33A
@@ -12271,15 +12271,15 @@ GlifName: uniE_33A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-311 490 m 256
- 311 456 284 428 250 428 c 257
- 250 551 l 257
- 284 551 311 524 311 490 c 256
+257 507 m 256
+ 257 479 234 456 206 456 c 257
+ 206 558 l 257
+ 234 558 257 535 257 507 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE33B
@@ -12288,15 +12288,15 @@ GlifName: uniE_33B_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-311 327 m 256
- 311 293 284 265 250 265 c 257
- 250 388 l 257
- 284 388 311 361 311 327 c 256
+257 373 m 256
+ 257 345 234 322 206 322 c 257
+ 206 423 l 257
+ 234 423 257 401 257 373 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE33C
@@ -12305,15 +12305,15 @@ GlifName: uniE_33C_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-236 173 m 256
- 236 149 216 130 193 130 c 257
- 193 215 l 257
- 216 215 236 196 236 173 c 256
+195 246 m 256
+ 195 226 178 210 159 210 c 257
+ 159 280 l 257
+ 178 280 195 265 195 246 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE33D
@@ -12322,15 +12322,15 @@ GlifName: uniE_33D_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-351 173 m 256
- 351 149 331 130 308 130 c 257
- 308 215 l 257
- 331 215 351 196 351 173 c 256
+290 246 m 256
+ 290 226 273 210 254 210 c 257
+ 254 280 l 257
+ 273 280 290 265 290 246 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE33E
@@ -12339,15 +12339,15 @@ GlifName: uniE_33E_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-236 48 m 256
- 236 24 216 5 193 5 c 257
- 193 90 l 257
- 216 90 236 71 236 48 c 256
+195 143 m 256
+ 195 123 178 107 159 107 c 257
+ 159 177 l 257
+ 178 177 195 162 195 143 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE33F
@@ -12356,15 +12356,15 @@ GlifName: uniE_33F_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-351 48 m 256
- 351 24 331 5 308 5 c 257
- 308 90 l 257
- 331 90 351 71 351 48 c 256
+290 143 m 256
+ 290 123 273 107 254 107 c 257
+ 254 177 l 257
+ 273 177 290 162 290 143 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE340
@@ -12373,15 +12373,15 @@ GlifName: uniE_340
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-35 1072 m 257
- 35 965 l 257
- 16 976 4 996 4 1019 c 256
- 4 1042 16 1061 35 1072 c 257
+29 987 m 257
+ 29 899 l 257
+ 13 908 3 925 3 944 c 256
+ 3 963 13 978 29 987 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE341
@@ -12390,15 +12390,15 @@ GlifName: uniE_341
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-219 1072 m 257
- 219 965 l 257
- 201 976 188 996 188 1019 c 256
- 188 1042 201 1061 219 1072 c 257
+181 987 m 257
+ 181 899 l 257
+ 166 908 155 925 155 944 c 256
+ 155 963 166 978 181 987 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE342
@@ -12407,15 +12407,15 @@ GlifName: uniE_342
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-219 908 m 257
- 219 801 l 257
- 201 812 188 832 188 855 c 256
- 188 878 201 897 219 908 c 257
+181 852 m 257
+ 181 764 l 257
+ 166 773 155 789 155 808 c 256
+ 155 827 166 843 181 852 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE343
@@ -12424,15 +12424,15 @@ GlifName: uniE_343
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-219 746 m 257
- 219 639 l 257
- 201 650 188 670 188 693 c 256
- 188 716 201 735 219 746 c 257
+181 718 m 257
+ 181 630 l 257
+ 166 639 155 656 155 675 c 256
+ 155 694 166 709 181 718 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE344
@@ -12441,15 +12441,15 @@ GlifName: uniE_344
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-219 544 m 257
- 219 437 l 257
- 201 448 188 468 188 490 c 256
- 188 513 201 533 219 544 c 257
+181 552 m 257
+ 181 464 l 257
+ 166 473 155 489 155 507 c 256
+ 155 526 166 543 181 552 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE345
@@ -12458,15 +12458,15 @@ GlifName: uniE_345
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-219 381 m 257
- 219 274 l 257
- 201 285 188 305 188 327 c 256
- 188 350 201 370 219 381 c 257
+181 417 m 257
+ 181 329 l 257
+ 166 338 155 355 155 373 c 256
+ 155 392 166 408 181 417 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE346
@@ -12475,15 +12475,15 @@ GlifName: uniE_346
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-172 209 m 257
- 172 136 l 257
- 159 143 150 157 150 173 c 256
- 150 188 159 202 172 209 c 257
+142 275 m 257
+ 142 215 l 257
+ 131 221 124 233 124 246 c 256
+ 124 258 131 269 142 275 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE347
@@ -12492,15 +12492,15 @@ GlifName: uniE_347
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-287 209 m 257
- 287 136 l 257
- 274 143 266 157 266 173 c 256
- 266 188 274 202 287 209 c 257
+237 275 m 257
+ 237 215 l 257
+ 226 221 219 233 219 246 c 256
+ 219 258 226 269 237 275 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE348
@@ -12509,15 +12509,15 @@ GlifName: uniE_348
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-172 84 m 257
- 172 10 l 257
- 159 18 150 31 150 47 c 256
- 150 63 159 77 172 84 c 257
+142 172 m 257
+ 142 111 l 257
+ 131 118 124 129 124 142 c 256
+ 124 155 131 166 142 172 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE349
@@ -12526,15 +12526,15 @@ GlifName: uniE_349
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-287 85 m 257
- 287 11 l 257
- 274 19 266 32 266 48 c 256
- 266 64 274 78 287 85 c 257
+237 173 m 257
+ 237 112 l 257
+ 226 119 219 130 219 143 c 256
+ 219 156 226 167 237 173 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE34A
@@ -12543,15 +12543,15 @@ GlifName: uniE_34A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-97 965 m 257
- 97 1072 l 257
- 116 1061 128 1042 128 1019 c 256
- 128 996 116 976 97 965 c 257
+80 899 m 257
+ 80 987 l 257
+ 96 978 106 963 106 944 c 256
+ 106 925 96 908 80 899 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE34B
@@ -12560,15 +12560,15 @@ GlifName: uniE_34B_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-281 965 m 257
- 281 1072 l 257
- 299 1061 311 1042 311 1019 c 256
- 311 996 299 976 281 965 c 257
+232 899 m 257
+ 232 987 l 257
+ 247 978 257 963 257 944 c 256
+ 257 925 247 908 232 899 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE34C
@@ -12577,15 +12577,15 @@ GlifName: uniE_34C_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-281 802 m 257
- 281 909 l 257
- 299 898 311 878 311 855 c 256
- 311 833 299 813 281 802 c 257
+232 765 m 257
+ 232 853 l 257
+ 247 844 257 827 257 808 c 256
+ 257 790 247 774 232 765 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE34D
@@ -12594,15 +12594,15 @@ GlifName: uniE_34D_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-281 639 m 257
- 281 746 l 257
- 299 735 311 716 311 693 c 256
- 311 670 299 650 281 639 c 257
+232 630 m 257
+ 232 718 l 257
+ 247 709 257 694 257 675 c 256
+ 257 656 247 639 232 630 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE34E
@@ -12611,15 +12611,15 @@ GlifName: uniE_34E_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-281 436 m 257
- 281 543 l 257
- 299 532 311 513 311 490 c 256
- 311 467 299 447 281 436 c 257
+232 463 m 257
+ 232 551 l 257
+ 247 542 257 526 257 507 c 256
+ 257 488 247 472 232 463 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE34F
@@ -12628,15 +12628,15 @@ GlifName: uniE_34F_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-281 273 m 257
- 281 380 l 257
- 299 369 311 350 311 327 c 256
- 311 304 299 284 281 273 c 257
+232 328 m 257
+ 232 416 l 257
+ 247 407 257 392 257 373 c 256
+ 257 354 247 337 232 328 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE350
@@ -12645,15 +12645,15 @@ GlifName: uniE_350
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-214 136 m 257
- 214 210 l 257
- 227 202 236 189 236 173 c 256
- 236 157 227 143 214 136 c 257
+177 215 m 257
+ 177 276 l 257
+ 188 269 195 259 195 246 c 256
+ 195 233 188 221 177 215 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE351
@@ -12662,15 +12662,15 @@ GlifName: uniE_351
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-330 136 m 257
- 330 210 l 257
- 342 202 351 189 351 173 c 256
- 351 157 342 143 330 136 c 257
+272 215 m 257
+ 272 276 l 257
+ 282 269 290 259 290 246 c 256
+ 290 233 282 221 272 215 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE352
@@ -12679,15 +12679,15 @@ GlifName: uniE_352
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-214 11 m 257
- 214 84 l 257
- 227 77 236 63 236 48 c 256
- 236 32 227 18 214 11 c 257
+177 112 m 257
+ 177 172 l 257
+ 188 166 195 155 195 143 c 256
+ 195 130 188 118 177 112 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE353
@@ -12696,15 +12696,15 @@ GlifName: uniE_353
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-330 11 m 257
- 330 84 l 257
- 342 77 351 63 351 48 c 256
- 351 32 342 18 330 11 c 257
+272 112 m 257
+ 272 172 l 257
+ 282 166 290 155 290 143 c 256
+ 290 130 282 118 272 112 c 257
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE354
@@ -12713,22 +12713,22 @@ GlifName: uniE_354
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-4 950 m 256
- 3 950 2 951 1 952 c 256
- 0 953 -1 954 -1 955 c 256
- -1 956 0 958 1 959 c 258
- 128 1086 l 258
- 129 1087 130 1087 131 1087 c 256
- 132 1087 134 1087 135 1086 c 256
- 136 1085 136 1083 136 1082 c 256
- 136 1081 136 1080 135 1079 c 258
- 8 952 l 258
- 7 951 5 950 4 950 c 256
+3 887 m 256
+ 2 887 2 887 1 888 c 256
+ 0 889 -1 890 -1 891 c 256
+ -1 892 0 893 1 894 c 258
+ 106 999 l 258
+ 107 1000 107 1000 108 1000 c 256
+ 109 1000 110 1000 111 999 c 256
+ 112 998 112 997 112 996 c 256
+ 112 995 112 994 111 993 c 258
+ 7 888 l 258
+ 6 887 4 887 3 887 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE355
@@ -12737,22 +12737,22 @@ GlifName: uniE_355
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-187 950 m 256
- 185 950 184 951 183 952 c 256
- 182 953 181 954 181 955 c 256
- 181 956 182 958 183 959 c 258
- 311 1086 l 258
- 311 1087 313 1087 314 1087 c 256
- 315 1087 317 1087 318 1086 c 256
- 319 1085 319 1083 319 1082 c 256
- 319 1081 319 1080 318 1079 c 258
- 190 952 l 258
- 189 951 188 950 187 950 c 256
+154 887 m 256
+ 152 887 152 887 151 888 c 256
+ 150 889 149 890 149 891 c 256
+ 149 892 150 893 151 894 c 258
+ 257 999 l 258
+ 257 1000 258 1000 259 1000 c 256
+ 260 1000 261 1000 262 999 c 256
+ 263 998 263 997 263 996 c 256
+ 263 995 263 994 262 993 c 258
+ 157 888 l 258
+ 156 887 155 887 154 887 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE356
@@ -12761,22 +12761,22 @@ GlifName: uniE_356
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-187 787 m 256
- 185 787 184 788 183 789 c 256
- 182 790 181 791 181 792 c 256
- 181 793 182 795 183 796 c 258
- 311 923 l 258
- 311 924 313 924 314 924 c 256
- 315 924 317 924 318 923 c 256
- 319 922 319 920 319 919 c 256
- 319 918 319 917 318 916 c 258
- 190 789 l 258
- 189 788 188 787 187 787 c 256
+154 752 m 256
+ 152 752 152 753 151 754 c 256
+ 150 755 149 755 149 756 c 256
+ 149 757 150 759 151 760 c 258
+ 257 864 l 258
+ 257 865 258 865 259 865 c 256
+ 260 865 261 865 262 864 c 256
+ 263 863 263 862 263 861 c 256
+ 263 860 263 860 262 859 c 258
+ 157 754 l 258
+ 156 753 155 752 154 752 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE357
@@ -12785,22 +12785,22 @@ GlifName: uniE_357
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-187 625 m 256
- 185 625 184 625 183 626 c 256
- 182 627 181 629 181 630 c 256
- 181 631 182 632 183 633 c 258
- 311 761 l 258
- 311 762 313 762 314 762 c 256
- 315 762 317 762 318 761 c 256
- 319 760 319 758 319 757 c 256
- 319 756 319 755 318 754 c 258
- 190 626 l 258
- 189 625 188 625 187 625 c 256
+154 619 m 256
+ 152 619 152 618 151 619 c 256
+ 150 620 149 622 149 623 c 256
+ 149 624 150 624 151 625 c 258
+ 257 731 l 258
+ 257 732 258 732 259 732 c 256
+ 260 732 261 732 262 731 c 256
+ 263 730 263 729 263 728 c 256
+ 263 727 263 726 262 725 c 258
+ 157 619 l 258
+ 156 618 155 619 154 619 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE358
@@ -12809,22 +12809,22 @@ GlifName: uniE_358
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-187 422 m 256
- 185 422 184 422 183 423 c 256
- 182 424 181 426 181 427 c 256
- 181 428 182 429 183 430 c 258
- 311 558 l 258
- 311 559 313 559 314 559 c 256
- 315 559 317 559 318 558 c 256
- 319 557 319 555 319 554 c 256
- 319 553 319 552 318 551 c 258
- 190 423 l 258
- 189 422 188 422 187 422 c 256
+154 451 m 256
+ 152 451 152 451 151 452 c 256
+ 150 453 149 454 149 455 c 256
+ 149 456 150 457 151 458 c 258
+ 257 563 l 258
+ 257 564 258 564 259 564 c 256
+ 260 564 261 564 262 563 c 256
+ 263 562 263 561 263 560 c 256
+ 263 559 263 559 262 558 c 258
+ 157 452 l 258
+ 156 451 155 451 154 451 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE359
@@ -12833,22 +12833,22 @@ GlifName: uniE_359
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-187 259 m 256
- 185 259 184 259 183 260 c 256
- 182 261 181 263 181 264 c 256
- 181 265 182 266 183 267 c 258
- 311 395 l 258
- 311 396 313 396 314 396 c 256
- 315 396 317 396 318 395 c 256
- 319 394 319 392 319 391 c 256
- 319 390 319 389 318 388 c 258
- 190 260 l 258
- 189 259 188 259 187 259 c 256
+154 317 m 256
+ 152 317 152 317 151 318 c 256
+ 150 319 149 320 149 321 c 256
+ 149 322 150 322 151 323 c 258
+ 257 429 l 258
+ 257 430 258 430 259 430 c 256
+ 260 430 261 430 262 429 c 256
+ 263 428 263 427 263 426 c 256
+ 263 425 263 424 262 423 c 258
+ 157 318 l 258
+ 156 317 155 317 154 317 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE35A
@@ -12857,22 +12857,22 @@ GlifName: uniE_35A_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-144 119 m 256
- 142 119 141 120 140 121 c 256
- 139 122 138 123 138 124 c 256
- 138 125 139 127 140 128 c 258
- 236 224 l 258
- 237 225 238 225 239 225 c 256
- 240 225 242 225 243 224 c 256
- 244 223 244 221 244 220 c 256
- 244 219 244 218 243 217 c 258
- 147 121 l 258
- 146 120 145 119 144 119 c 256
+119 201 m 256
+ 117 201 117 202 116 203 c 256
+ 115 204 114 204 114 205 c 256
+ 114 206 115 208 116 209 c 258
+ 195 288 l 258
+ 196 289 196 289 197 289 c 256
+ 198 289 199 289 200 288 c 256
+ 201 287 201 285 201 284 c 256
+ 201 283 201 283 200 282 c 258
+ 121 203 l 258
+ 120 202 120 201 119 201 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE35B
@@ -12881,22 +12881,22 @@ GlifName: uniE_35B_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-261 119 m 256
- 259 119 258 120 257 121 c 256
- 256 122 255 123 255 124 c 256
- 255 125 256 127 257 128 c 258
- 353 224 l 258
- 354 225 355 225 356 225 c 256
- 357 225 359 225 360 224 c 256
- 361 223 361 221 361 220 c 256
- 361 219 361 218 360 217 c 258
- 264 121 l 258
- 263 120 262 119 261 119 c 256
+215 201 m 256
+ 213 201 213 202 212 203 c 256
+ 211 204 210 204 210 205 c 256
+ 210 206 211 208 212 209 c 258
+ 291 288 l 258
+ 292 289 293 289 294 289 c 256
+ 295 289 296 289 297 288 c 256
+ 298 287 298 285 298 284 c 256
+ 298 283 298 283 297 282 c 258
+ 218 203 l 258
+ 217 202 216 201 215 201 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE35C
@@ -12905,22 +12905,22 @@ GlifName: uniE_35C_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-144 -2 m 256
- 142 -2 141 -2 140 -1 c 256
- 139 0 138 2 138 3 c 256
- 138 4 139 5 140 6 c 258
- 236 102 l 258
- 237 103 238 103 239 103 c 256
- 240 103 242 103 243 102 c 256
- 244 101 244 100 244 99 c 256
- 244 98 244 96 243 95 c 258
- 147 -1 l 258
- 146 -2 145 -2 144 -2 c 256
+119 101 m 256
+ 117 101 117 101 116 102 c 256
+ 115 103 114 104 114 105 c 256
+ 114 106 115 107 116 108 c 258
+ 195 187 l 258
+ 196 188 196 188 197 188 c 256
+ 198 188 199 188 200 187 c 256
+ 201 186 201 186 201 185 c 256
+ 201 184 201 182 200 181 c 258
+ 121 102 l 258
+ 120 101 120 101 119 101 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE35D
@@ -12929,22 +12929,22 @@ GlifName: uniE_35D_
 Width: 0
 VWidth: 0
 GlyphClass: 2
+Flags: H
 LayerCount: 2
 Fore
 SplineSet
-261 -2 m 256
- 259 -2 258 -2 257 -1 c 256
- 256 0 255 2 255 3 c 256
- 255 4 256 5 257 6 c 258
- 353 102 l 258
- 354 103 355 103 356 103 c 256
- 357 103 359 103 360 102 c 256
- 361 101 361 100 361 99 c 256
- 361 98 361 96 360 95 c 258
- 264 -1 l 258
- 263 -2 262 -2 261 -2 c 256
+215 101 m 256
+ 213 101 213 101 212 102 c 256
+ 211 103 210 104 210 105 c 256
+ 210 106 211 107 212 108 c 258
+ 291 187 l 258
+ 292 188 293 188 294 188 c 256
+ 295 188 296 188 297 187 c 256
+ 298 186 298 186 298 185 c 256
+ 298 184 298 182 297 181 c 258
+ 218 102 l 258
+ 217 101 216 101 215 101 c 256
 EndSplineSet
-Validated: 1
 EndChar
 EndChars
 EndSplineFont
