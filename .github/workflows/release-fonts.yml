@@ -26,19 +26,24 @@ jobs:
       #     sudo apt-get install libjson-perl libtext-csv-perl libharfbuzz-bin -y
       #     sudo apt-get install smith-font -y --no-install-recommends
       - name: Configure / build / test / release
-        run: |
-          ./preflight
-          smith version
-          smith configure
-          smith build
-          smith test
-          smith ttfcheck
-          smith fontlint
-          # smith zip
-          # smith release
-          cp ./*.txt results/
-          cd ./results
-          zip -R ./releases/fiati.zip "*.txt" "*.otf" "*.ttf" "*.woff"
+        uses: docker://eduardomourar/smith-font
+        with:
+          entrypoint: /bin/bash
+          args:
+            - -c
+            - |
+              ./preflight
+              smith version
+              smith configure
+              smith build
+              smith test
+              smith ttfcheck
+              smith fontlint
+              # smith zip
+              # smith release
+              cp ./*.txt results/
+              cd ./results
+              zip -R ./releases/fiati.zip "*.txt" "*.otf" "*.ttf" "*.woff"
       - uses: actions/upload-artifact@master
         with:
           name: artifacts

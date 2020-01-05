@@ -24,11 +24,15 @@ jobs:
       #     sudo apt-get install smith-font -y --no-install-recommends
       - name: Configure / build / test
         uses: docker://eduardomourar/smith-font
-        run: |
-          ./preflight
-          smith version
-          smith configure
-          smith build
-          smith test
-          smith ttfcheck
-          smith fontlint
+        with:
+          entrypoint: /bin/bash
+          args:
+            - -c
+            - |
+              ./preflight
+              smith version
+              smith configure
+              smith build
+              smith test
+              smith ttfcheck
+              smith fontlint
