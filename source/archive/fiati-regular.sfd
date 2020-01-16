@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1578249596
-ModificationTime: 1579123311
+ModificationTime: 1579171954
 PfmFamily: 16
 TTFWeight: 400
 TTFWidth: 5
@@ -73,9 +73,9 @@ p5
 sS'openTypeOS2WeightClass'
 p6
 I400
-sS'openTypeOS2WidthClass'
+sS'openTypeOS2TypoDescender'
 p7
-I5
+I-2012
 sS'capHeight'
 p8
 I475
@@ -182,677 +182,677 @@ sS'recorderRH2ndDoubleHoleRightQuarterClosedLeft'
 p58
 S'uniE349'
 p59
-sS'bassoonLTHighATrill'
+sS'saxophoneRH2ndFingerTrill'
 p60
-S'uniE220'
+S'uniE2B2'
 p61
-sS'clarinetRHFTrill'
+sS'bassoonLTHighATrill'
 p62
-S'uniE0F0'
+S'uniE220'
 p63
-sS'oboeRH2ndFingerQuarterClosedLeft'
+sS'clarinetRHFTrill'
 p64
-S'uniE16E'
+S'uniE0F0'
 p65
-sS'bassoonLHHighEFlatClosed'
+sS'oboeRH2ndFingerQuarterClosedLeft'
 p66
-S'uniE1E4'
+S'uniE16E'
 p67
-sS'clarinetRH3rdSideClosed'
+sS'bassoonLHHighEFlatClosed'
 p68
-S'uniE0B0'
+S'uniE1E4'
 p69
-sS'oboeRH3rdFingerHalfClosedRight'
+sS'clarinetRH3rdSideClosed'
 p70
-S'uniE16A'
+S'uniE0B0'
 p71
-sS'clarinetRegisterTrill'
+sS'oboeRH3rdFingerHalfClosedRight'
 p72
-S'uniE0D9'
+S'uniE16A'
 p73
-sS'bassoonLTHighDClosed'
+sS'clarinetRegisterTrill'
 p74
-S'uniE1F3'
+S'uniE0D9'
 p75
-sS'oboeRH3rdFingerTrill'
+sS'bassoonLTHighDClosed'
 p76
-S'uniE189'
+S'uniE1F3'
 p77
-sS'oboeRH3rdFingerRingOnly'
+sS'oboeRH3rdFingerTrill'
 p78
-S'uniE15F'
+S'uniE189'
 p79
-sS'fluteRH2ndFingerRingOnly'
+sS'oboeRH3rdFingerRingOnly'
 p80
-S'uniE022'
+S'uniE15F'
 p81
-sS'recorderLHThumbClosed'
+sS'fluteRH2ndFingerRingOnly'
 p82
-S'uniE321'
+S'uniE022'
 p83
-sS'clarinetRH3rdFingerQuarterClosedLeft'
+sS'recorderLHThumbClosed'
 p84
-S'uniE0D2'
+S'uniE321'
 p85
-sS'saxophoneLHLowBTrill'
+sS'clarinetRH3rdFingerQuarterClosedLeft'
 p86
-S'uniE2AB'
+S'uniE0D2'
 p87
-sS'fluteRH3rdFingerHalfClosedLeft'
+sS'saxophoneLHLowBTrill'
 p88
-S'uniE029'
+S'uniE2AB'
 p89
-sS'saxophoneLHGSharpClosed'
+sS'fluteRH3rdFingerHalfClosedLeft'
 p90
-S'uniE28B'
+S'uniE029'
 p91
-sS'clarinetLH2ndFingerHalfClosedRight'
+sS'saxophoneLHGSharpClosed'
 p92
-S'uniE0C8'
+S'uniE28B'
 p93
-sS'clarinetRHGSharpTrill'
+sS'clarinetLH2ndFingerHalfClosedRight'
 p94
-S'uniE0EE'
+S'uniE0C8'
 p95
-sS'recorderLH1stFingerQuarterClosedRight'
+sS'clarinetRHGSharpTrill'
 p96
-S'uniE34B'
+S'uniE0EE'
 p97
-sS'clarinetRHBTrill'
+sS'recorderLH1stFingerQuarterClosedRight'
 p98
-S'uniE0EB'
+S'uniE34B'
 p99
-sS'recorderLH1stFingerTrill'
+sS'clarinetRHBTrill'
 p100
-S'uniE355'
+S'uniE0EB'
 p101
-sS'clarinetRH1stSideClosed'
+sS'recorderLH1stFingerTrill'
 p102
-S'uniE0AE'
+S'uniE355'
 p103
-sS'clarinetRHFSharpClosed'
-p104
-S'uniE0B6'
-p105
-sS'clarinetLH1stFingerQuarterClosedRight'
-p106
-S'uniE0D3'
-p107
-sS'fluteRHGizmoClosed'
-p108
-S'uniE017'
-p109
-sS'recorderRH2ndDoubleHoleRightHalfClosedRight'
-p110
-S'uniE33F'
-p111
-sS'fluteRH3rdFingerQuarterClosedRight'
-p112
-S'uniE03B'
-p113
-sS'fluteKingmaDUpLeverClosed'
-p114
-S'uniE01E'
-p115
-sS'fluteBFoot'
-p116
-S'uniE002'
-p117
-sS'oboeLH3rdFingerRingOnly'
-p118
-S'uniE15C'
-p119
-sS'recorderLHThumbHalfClosedLeft'
-p120
-S'uniE32C'
-p121
-sS'oboeRHFTrill'
-p122
-S'uniE188'
-p123
-sS'oboeLH1stFingerHalfClosed'
-p124
-S'uniE160'
-p125
-sS'bassoonLHHighEFlatTrill'
-p126
-S'uniE211'
-p127
-sS'fluteRH1stFingerRingOnly'
-p128
-S'uniE021'
-p129
-sS'bassoonRH1stFingerHalfClosed'
-p130
-S'uniE203'
-p131
-sS'saxophoneRH2ndFingerClosed'
-p132
-S'uniE294'
-p133
-sS'fluteRH2ndFingerTrill'
-p134
-S'uniE046'
-p135
-sS'bassoonRHCSharpTrillClosed'
-p136
-S'uniE1EA'
-p137
-sS'saxophoneLHGSharpTrill'
-p138
-S'uniE2A9'
-p139
-sS'clarinetLH2ndFingerRingOnly'
-p140
-S'uniE0BC'
-p141
-sS'oboeLH2ndFingerQuarterClosedRight'
-p142
-S'uniE170'
-p143
-sS'saxophoneRHBFlatSideTrill'
-p144
-S'uniE2AF'
-p145
-sS'saxophoneLHFrontFClosed'
-p146
-S'uniE283'
-p147
-sS'fluteKingmaDUpLeverTrill'
-p148
-S'uniE054'
-p149
-sS'clarinetRegisterClosed'
-p150
-S'uniE0A2'
-p151
-sS'clarinetRH1stFingerRingOnly'
-p152
-S'uniE0BE'
-p153
-sS'oboeRHLowEFlatKeyClosed'
-p154
-S'uniE159'
-p155
-sS'oboeLH2ndFingerQuarterClosedLeft'
-p156
-S'uniE16B'
-p157
-sS'saxophoneRHHighFSharpClosed'
-p158
-S'uniE292'
-p159
-sS'bassoonLTHighBTrill'
-p160
-S'uniE21F'
-p161
-sS'clarinetRHGSharpClosed'
-p162
-S'uniE0B7'
-p163
-sS'fluteRH3rdFingerClosed'
-p164
-S'uniE012'
-p165
-sS'recorderRH1stFingerHalfClosedRight'
-p166
-S'uniE33A'
-p167
-sS'fluteRHDTrillTrill'
-p168
-S'uniE045'
-p169
-sS'oboeRH2ndFingerHalfClosedRight'
-p170
-S'uniE169'
-p171
-sS'saxophoneLHOctaveClosed'
-p172
-S'uniE282'
-p173
-sS'clarinetLHGSharpClosed'
-p174
-S'uniE0A5'
-p175
-sS'clarinetLH1stFingerHalfClosedRight'
-p176
-S'uniE0C7'
-p177
-sS'bassoonRTLowFSharpClosed'
-p178
-S'uniE1FE'
-p179
-sS'recorderLH2ndFingerHalfClosedRight'
-p180
-S'uniE338'
-p181
-sS'oboeRH1stFingerRingOnly'
-p182
-S'uniE15D'
-p183
-sS'oboeRHFClosed'
-p184
-S'uniE154'
-p185
-sS'clarinetRH3rdFingerHalfClosedRight'
-p186
-S'uniE0CC'
-p187
-sS'oboeLH2ndFingerHalfClosedLeft'
-p188
-S'uniE161'
-p189
-sS'clarinetRHFSharpTrill'
-p190
-S'uniE0ED'
-p191
-sS'fluteRH1stFingerClosed'
-p192
-S'uniE00E'
-p193
-sS'bassoonLH2ndFingerClosed'
-p194
-S'uniE1E5'
-p195
-sS'clarinetChart'
-p196
-S'uniE0A0'
-p197
-sS'bassoonRTAFlatTrill'
-p198
-S'uniE22A'
-p199
-sS'recorderRH1stDoubleHoleLeftTrill'
-p200
-S'uniE35A'
-p201
-sS'recorderRH2ndDoubleHoleLeftHalfClosedRight'
-p202
-S'uniE33E'
-p203
-sS'bassoonChartThumbsHands'
-p204
-S'uniE1E1'
-p205
-sS'clarinetRH3rdFingerQuarterClosedRight'
-p206
-S'uniE0D8'
-p207
-sS'oboeRH1stFingerClosed'
-p208
-S'uniE151'
-p209
-sS'recorderRH2ndDoubleHoleLeftTrill'
-p210
-S'uniE35C'
-p211
-sS'bassoonLH3rdFingerThreeQuartersClosed'
-p212
-S'uniE20C'
-p213
-sS'saxophoneLHBFlatTrill'
-p214
-S'uniE2A3'
-p215
-sS'bassoonLH2ndFingerTrill'
-p216
-S'uniE212'
-p217
-sS'fluteOpenHoleSystem'
-p218
-S'uniE004'
-p219
-sS'bassoonRHLowFClosed'
-p220
-S'uniE1F0'
-p221
-sS'bassoonLTHighBClosed'
-p222
-S'uniE1F4'
-p223
-sS'clarinetLH1stFingerQuarterClosedLeft'
-p224
-S'uniE0CD'
-p225
-sS'oboeLHCSharpTrillClosed'
-p226
-S'uniE148'
-p227
-sS'fluteLH3rdFingerClosed'
-p228
-S'uniE00A'
-p229
-sS'fluteRHCSharpTrillTrill'
-p230
-S'uniE042'
-p231
-sS'recorderRH1stFingerClosed'
-p232
-S'uniE325'
-p233
-sS'recorderRH1stDoubleHoleLeftQuarterClosedLeft'
-p234
-S'uniE346'
-p235
-sS'fluteLH2ndFingerQuarterClosedLeft'
-p236
-S'uniE031'
-p237
-sS'clarinetBassEFlatClosed'
-p238
-S'uniE0BA'
-p239
-sS'clarinetLH3rdFingerTrill'
-p240
-S'uniE0E0'
-p241
-sS'saxophoneLHLowBClosed'
-p242
-S'uniE28D'
-p243
-sS'recorderRH1stDoubleHoleRightClosed'
-p244
-S'uniE328'
-p245
-sS'fluteKingmaBbUpLeverTrill'
-p246
-S'uniE050'
-p247
-sS'oboeLHDTrillTrill'
-p248
-S'uniE17A'
-p249
-sS'fluteRH2ndFingerHalfClosedRight'
-p250
-S'uniE02E'
-p251
-sS'clarinetLH3rdFingerQuarterClosedRight'
-p252
-S'uniE0D5'
-p253
-sS'recorderRH1stFingerHalfClosedLeft'
-p254
-S'uniE330'
-p255
-sS'fluteRH1stFingerQuarterClosedRight'
-p256
-S'uniE039'
-p257
-sS'clarinetRH4thSideTrill'
-p258
-S'uniE0E8'
-p259
-sS'fluteLH3rdFingerQuarterClosedRight'
-p260
-S'uniE038'
-p261
-sS'bassoonLH1stFingerHalfClosed'
-p262
-S'uniE200'
-p263
-sS'saxophoneLH2ndFingerHalfClosed'
-p264
-S'uniE29B'
-p265
-sS'recorderRH1stFingerTrill'
-p266
-S'uniE358'
-p267
-sS'bassoonLH2ndFingerHalfClosed'
-p268
-S'uniE201'
-p269
-sS'bassoonLH1stFingerQuarterClosed'
-p270
-S'uniE205'
-p271
-sS'recorderRH1stFingerQuarterClosedLeft'
-p272
-S'uniE344'
-p273
-sS'fluteRHDSharpTrillTrill'
-p274
-S'uniE047'
-p275
-sS'fluteRHDTrillClosed'
-p276
-S'uniE00F'
-p277
-sS'recorderRH2ndDoubleHoleLeftHalfClosedLeft'
-p278
-S'uniE334'
-p279
-sS'fluteRH3rdFingerTrill'
-p280
-S'uniE048'
-p281
-sS'saxophoneLHFrontFTrill'
-p282
-S'uniE2A1'
-p283
-sS'oboeRH2ndFingerTrill'
-p284
-S'uniE187'
-p285
-sS'oboeRHATrill'
-p286
-S'uniE183'
-p287
-sS'oboeLH1stOctaveTrill'
-p288
-S'uniE176'
-p289
-sS'clarinetLHEFlatClosed'
-p290
-S'uniE0A8'
-p291
 sS'saxophoneBaritoneLHLowAOpen'
-p292
+p104
 S'uniE281'
+p105
+sS'clarinetRH1stSideClosed'
+p106
+S'uniE0AE'
+p107
+sS'clarinetRHFSharpClosed'
+p108
+S'uniE0B6'
+p109
+sS'clarinetLH1stFingerQuarterClosedRight'
+p110
+S'uniE0D3'
+p111
+sS'fluteRHGizmoClosed'
+p112
+S'uniE017'
+p113
+sS'recorderRH2ndDoubleHoleRightHalfClosedRight'
+p114
+S'uniE33F'
+p115
+sS'fluteRH3rdFingerQuarterClosedRight'
+p116
+S'uniE03B'
+p117
+sS'fluteKingmaDUpLeverClosed'
+p118
+S'uniE01E'
+p119
+sS'fluteBFoot'
+p120
+S'uniE002'
+p121
+sS'oboeLH3rdFingerRingOnly'
+p122
+S'uniE15C'
+p123
+sS'recorderLHThumbHalfClosedLeft'
+p124
+S'uniE32C'
+p125
+sS'oboeRHFTrill'
+p126
+S'uniE188'
+p127
+sS'oboeLH1stFingerHalfClosed'
+p128
+S'uniE160'
+p129
+sS'bassoonLHHighEFlatTrill'
+p130
+S'uniE211'
+p131
+sS'fluteRH1stFingerRingOnly'
+p132
+S'uniE021'
+p133
+sS'bassoonRH1stFingerHalfClosed'
+p134
+S'uniE203'
+p135
+sS'saxophoneRH2ndFingerClosed'
+p136
+S'uniE294'
+p137
+sS'fluteRH2ndFingerTrill'
+p138
+S'uniE046'
+p139
+sS'bassoonRHCSharpTrillClosed'
+p140
+S'uniE1EA'
+p141
+sS'saxophoneLHGSharpTrill'
+p142
+S'uniE2A9'
+p143
+sS'clarinetLH2ndFingerRingOnly'
+p144
+S'uniE0BC'
+p145
+sS'oboeLH2ndFingerQuarterClosedRight'
+p146
+S'uniE170'
+p147
+sS'saxophoneRHBFlatSideTrill'
+p148
+S'uniE2AF'
+p149
+sS'saxophoneLHFrontFClosed'
+p150
+S'uniE283'
+p151
+sS'fluteKingmaDUpLeverTrill'
+p152
+S'uniE054'
+p153
+sS'clarinetRegisterClosed'
+p154
+S'uniE0A2'
+p155
+sS'clarinetRH1stFingerRingOnly'
+p156
+S'uniE0BE'
+p157
+sS'oboeRHLowEFlatKeyClosed'
+p158
+S'uniE159'
+p159
+sS'oboeLH2ndFingerQuarterClosedLeft'
+p160
+S'uniE16B'
+p161
+sS'saxophoneRHHighFSharpClosed'
+p162
+S'uniE292'
+p163
+sS'bassoonLTHighBTrill'
+p164
+S'uniE21F'
+p165
+sS'clarinetRHGSharpClosed'
+p166
+S'uniE0B7'
+p167
+sS'fluteRH3rdFingerClosed'
+p168
+S'uniE012'
+p169
+sS'recorderRH1stFingerHalfClosedRight'
+p170
+S'uniE33A'
+p171
+sS'fluteRHDTrillTrill'
+p172
+S'uniE045'
+p173
+sS'oboeRH2ndFingerHalfClosedRight'
+p174
+S'uniE169'
+p175
+sS'saxophoneLHOctaveClosed'
+p176
+S'uniE282'
+p177
+sS'clarinetLHGSharpClosed'
+p178
+S'uniE0A5'
+p179
+sS'clarinetLH1stFingerHalfClosedRight'
+p180
+S'uniE0C7'
+p181
+sS'bassoonRTLowFSharpClosed'
+p182
+S'uniE1FE'
+p183
+sS'recorderLH2ndFingerHalfClosedRight'
+p184
+S'uniE338'
+p185
+sS'oboeRH1stFingerRingOnly'
+p186
+S'uniE15D'
+p187
+sS'oboeRHFClosed'
+p188
+S'uniE154'
+p189
+sS'clarinetRH3rdFingerHalfClosedRight'
+p190
+S'uniE0CC'
+p191
+sS'oboeLH2ndFingerHalfClosedLeft'
+p192
+S'uniE161'
+p193
+sS'clarinetRHFSharpTrill'
+p194
+S'uniE0ED'
+p195
+sS'fluteRH1stFingerClosed'
+p196
+S'uniE00E'
+p197
+sS'bassoonLH2ndFingerClosed'
+p198
+S'uniE1E5'
+p199
+sS'clarinetChart'
+p200
+S'uniE0A0'
+p201
+sS'bassoonRTAFlatTrill'
+p202
+S'uniE22A'
+p203
+sS'recorderRH1stDoubleHoleLeftTrill'
+p204
+S'uniE35A'
+p205
+sS'recorderRH2ndDoubleHoleLeftHalfClosedRight'
+p206
+S'uniE33E'
+p207
+sS'clarinetRH3rdFingerHalfClosedLeft'
+p208
+S'uniE0C6'
+p209
+sS'clarinetRH3rdFingerQuarterClosedRight'
+p210
+S'uniE0D8'
+p211
+sS'oboeRH1stFingerClosed'
+p212
+S'uniE151'
+p213
+sS'bassoonLH3rdFingerThreeQuartersClosed'
+p214
+S'uniE20C'
+p215
+sS'saxophoneLHBFlatTrill'
+p216
+S'uniE2A3'
+p217
+sS'bassoonLH2ndFingerTrill'
+p218
+S'uniE212'
+p219
+sS'fluteOpenHoleSystem'
+p220
+S'uniE004'
+p221
+sS'bassoonRHLowFClosed'
+p222
+S'uniE1F0'
+p223
+sS'bassoonLTHighBClosed'
+p224
+S'uniE1F4'
+p225
+sS'clarinetLH1stFingerQuarterClosedLeft'
+p226
+S'uniE0CD'
+p227
+sS'saxophoneLH2ndFingerClosed'
+p228
+S'uniE286'
+p229
+sS'fluteLH3rdFingerClosed'
+p230
+S'uniE00A'
+p231
+sS'fluteRHCSharpTrillTrill'
+p232
+S'uniE042'
+p233
+sS'recorderRH1stFingerClosed'
+p234
+S'uniE325'
+p235
+sS'recorderRH1stDoubleHoleLeftQuarterClosedLeft'
+p236
+S'uniE346'
+p237
+sS'fluteLH2ndFingerQuarterClosedLeft'
+p238
+S'uniE031'
+p239
+sS'clarinetBassEFlatClosed'
+p240
+S'uniE0BA'
+p241
+sS'clarinetLH3rdFingerTrill'
+p242
+S'uniE0E0'
+p243
+sS'saxophoneLHLowBClosed'
+p244
+S'uniE28D'
+p245
+sS'recorderRH1stDoubleHoleRightClosed'
+p246
+S'uniE328'
+p247
+sS'fluteKingmaBbUpLeverTrill'
+p248
+S'uniE050'
+p249
+sS'oboeLHDTrillTrill'
+p250
+S'uniE17A'
+p251
+sS'fluteRH2ndFingerHalfClosedRight'
+p252
+S'uniE02E'
+p253
+sS'clarinetLH3rdFingerQuarterClosedRight'
+p254
+S'uniE0D5'
+p255
+sS'recorderRH1stFingerHalfClosedLeft'
+p256
+S'uniE330'
+p257
+sS'fluteRH1stFingerQuarterClosedRight'
+p258
+S'uniE039'
+p259
+sS'clarinetRH4thSideTrill'
+p260
+S'uniE0E8'
+p261
+sS'fluteLH3rdFingerQuarterClosedRight'
+p262
+S'uniE038'
+p263
+sS'bassoonLH1stFingerHalfClosed'
+p264
+S'uniE200'
+p265
+sS'saxophoneLH2ndFingerHalfClosed'
+p266
+S'uniE29B'
+p267
+sS'recorderRH1stFingerTrill'
+p268
+S'uniE358'
+p269
+sS'bassoonLH2ndFingerHalfClosed'
+p270
+S'uniE201'
+p271
+sS'bassoonLH1stFingerQuarterClosed'
+p272
+S'uniE205'
+p273
+sS'recorderRH1stFingerQuarterClosedLeft'
+p274
+S'uniE344'
+p275
+sS'fluteRHDSharpTrillTrill'
+p276
+S'uniE047'
+p277
+sS'fluteRHDTrillClosed'
+p278
+S'uniE00F'
+p279
+sS'recorderRH2ndDoubleHoleLeftHalfClosedLeft'
+p280
+S'uniE334'
+p281
+sS'fluteRH3rdFingerTrill'
+p282
+S'uniE048'
+p283
+sS'saxophoneLHFrontFTrill'
+p284
+S'uniE2A1'
+p285
+sS'oboeRH2ndFingerTrill'
+p286
+S'uniE187'
+p287
+sS'oboeRHATrill'
+p288
+S'uniE183'
+p289
+sS'oboeLH1stOctaveTrill'
+p290
+S'uniE176'
+p291
+sS'clarinetLHEFlatClosed'
+p292
+S'uniE0A8'
 p293
-sS'bassoonRHAFlatClosed'
+sS'recorderRH2ndDoubleHoleLeftTrill'
 p294
-S'uniE1F2'
+S'uniE35C'
 p295
-sS'fluteRH2ndFingerQuarterClosedRight'
+sS'bassoonRHAFlatClosed'
 p296
-S'uniE03A'
+S'uniE1F2'
 p297
-sS'fluteKingmaGUpLeverTrill'
+sS'fluteRH2ndFingerQuarterClosedRight'
 p298
-S'uniE052'
+S'uniE03A'
 p299
-sS'fluteRHLowBTrill'
+sS'fluteKingmaGUpLeverTrill'
 p300
-S'uniE04C'
+S'uniE052'
 p301
-sS'recorderRH1stDoubleHoleRightTrill'
+sS'fluteRHLowBTrill'
 p302
-S'uniE35B'
+S'uniE04C'
 p303
-sS'clarinetRHEClosed'
+sS'recorderRH1stDoubleHoleRightTrill'
 p304
-S'uniE0B8'
+S'uniE35B'
 p305
-sS'fluteLH1stFingerHalfClosedRight'
+sS'clarinetRHEClosed'
 p306
-S'uniE02A'
+S'uniE0B8'
 p307
-sS'bassoonRTLowEClosed'
+sS'fluteLH1stFingerHalfClosedRight'
 p308
-S'uniE1FD'
+S'uniE02A'
 p309
-sS'oboeLH1stOctaveClosed'
+sS'bassoonRTLowEClosed'
 p310
-S'uniE142'
+S'uniE1FD'
 p311
-sS'oboeLHEFlatClosed'
+sS'oboeLH1stOctaveClosed'
 p312
-S'uniE14C'
+S'uniE142'
 p313
-sS'saxophoneLH1stFingerTrill'
+sS'oboeLHEFlatClosed'
 p314
-S'uniE2A2'
+S'uniE14C'
 p315
-sS'fluteLH1stFingerClosed'
+sS'saxophoneLH1stFingerTrill'
 p316
-S'uniE008'
+S'uniE2A2'
 p317
-sS'oboeRH3rdFingerClosed'
+sS'fluteLH1stFingerClosed'
 p318
-S'uniE155'
+S'uniE008'
 p319
-sS'bassoonRH1stFingerThreeQuartersClosed'
+sS'oboeRH3rdFingerClosed'
 p320
-S'uniE20D'
+S'uniE155'
 p321
-sS'clarinetRH1stFingerHalfClosedLeft'
+sS'bassoonRH1stFingerThreeQuartersClosed'
 p322
-S'uniE0C4'
+S'uniE20D'
 p323
-sS'oboeRH1stFingerQuarterClosedRight'
+sS'clarinetRH1stFingerHalfClosedLeft'
 p324
-S'uniE172'
+S'uniE0C4'
 p325
-sS'recorderLH1stFingerQuarterClosedLeft'
+sS'oboeRH1stFingerQuarterClosedRight'
 p326
-S'uniE341'
+S'uniE172'
 p327
-sS'bassoonLH3rdFingerQuarterClosed'
+sS'recorderLH1stFingerQuarterClosedLeft'
 p328
-S'uniE207'
+S'uniE341'
 p329
-sS'fluteLH3rdFingerRingOnly'
+sS'bassoonLH3rdFingerQuarterClosed'
 p330
-S'uniE020'
+S'uniE207'
 p331
-sS'fluteLH3rdFingerHalfClosedRight'
+sS'fluteLH3rdFingerRingOnly'
 p332
-S'uniE02C'
+S'uniE020'
 p333
-sS'bassoonLHLowEFlatClosed'
+sS'fluteLH3rdFingerHalfClosedRight'
 p334
-S'uniE1E8'
+S'uniE02C'
 p335
-sS'clarinetRH2ndSideTrill'
+sS'bassoonLHLowEFlatClosed'
 p336
-S'uniE0E6'
+S'uniE1E8'
 p337
-sS'bassoonRH2ndFingerQuarterClosed'
+sS'clarinetRH2ndSideTrill'
 p338
-S'uniE209'
+S'uniE0E6'
 p339
-sS'clarinetRH2ndSideClosed'
+sS'bassoonRH2ndFingerQuarterClosed'
 p340
-S'uniE0AF'
+S'uniE209'
 p341
-sS'bassoonLTWhisperKeyClosed'
+sS'clarinetRH2ndSideClosed'
 p342
-S'uniE1F7'
+S'uniE0AF'
 p343
-sS'fluteKingmaBUpLeverClosed'
+sS'bassoonLTWhisperKeyClosed'
 p344
-S'uniE01B'
+S'uniE1F7'
 p345
-sS'saxophoneLH3rdFingerTrill'
+sS'fluteKingmaBUpLeverClosed'
 p346
-S'uniE2A5'
+S'uniE01B'
 p347
-sS'saxophoneLHLowCSharpTrill'
+sS'saxophoneLH3rdFingerTrill'
 p348
-S'uniE2AA'
+S'uniE2A5'
 p349
-sS'recorderRH2ndFingerHalfClosedLeft'
+sS'saxophoneLHLowCSharpTrill'
 p350
-S'uniE331'
+S'uniE2AA'
 p351
-sS'bassoonLTLowBFlatClosed'
+sS'recorderRH2ndFingerHalfClosedLeft'
 p352
-S'uniE1F8'
+S'uniE331'
 p353
-sS'bassoonLH1stFingerTrill'
+sS'bassoonLTLowBFlatClosed'
 p354
-S'uniE210'
+S'uniE1F8'
 p355
-sS'clarinetRH1stFingerHalfClosedRight'
+sS'bassoonLH1stFingerTrill'
 p356
-S'uniE0CA'
+S'uniE210'
 p357
-sS'fluteKingmaGUpLeverClosed'
+sS'clarinetRH1stFingerHalfClosedRight'
 p358
-S'uniE01C'
+S'uniE0CA'
 p359
-sS'fluteRHBFlatTrillClosed'
+sS'fluteKingmaGUpLeverClosed'
 p360
-S'uniE00D'
+S'uniE01C'
 p361
-sS'clarinetRH2ndFingerTrill'
+sS'fluteRHBFlatTrillClosed'
 p362
-S'uniE0EA'
+S'uniE00D'
 p363
-sS'fluteRHBFlatTrillTrill'
+sS'clarinetRH2ndFingerTrill'
 p364
-S'uniE043'
+S'uniE0EA'
 p365
-sS'saxophoneRHCSideClosed'
+sS'fluteRHBFlatTrillTrill'
 p366
-S'uniE290'
+S'uniE043'
 p367
-sS'oboeRH3rdFingerQuarterClosedRight'
+sS'saxophoneRHCSideClosed'
 p368
-S'uniE174'
+S'uniE290'
 p369
-sS'recorderRH2ndDoubleHoleRightClosed'
+sS'oboeRH3rdFingerQuarterClosedRight'
 p370
-S'uniE32A'
+S'uniE174'
 p371
-sS'oboeRH1stFingerTrill'
+sS'recorderRH2ndDoubleHoleRightClosed'
 p372
-S'uniE185'
+S'uniE32A'
 p373
-sS'saxophoneBaritoneLHLowAClosed'
+sS'oboeRH1stFingerTrill'
 p374
-S'uniE299'
+S'uniE185'
 p375
-sS'recorderLH2ndFingerTrill'
+sS'saxophoneBaritoneLHLowAClosed'
 p376
-S'uniE356'
+S'uniE299'
 p377
-sS'fluteRHLowCSharpTrill'
+sS'clarinetRH2ndFingerQuarterClosedLeft'
 p378
-S'uniE04A'
+S'uniE0D1'
 p379
-sS'fluteRHCSharpTrill'
+sS'fluteRHLowCSharpTrill'
 p380
-S'uniE003'
+S'uniE04A'
 p381
-sS'recorderRH2ndFingerTrill'
+sS'fluteRHCSharpTrill'
 p382
-S'uniE359'
+S'uniE003'
 p383
-sS'fluteKingmaAuxCSharpTrillClosed'
+sS'recorderRH2ndFingerTrill'
 p384
-S'uniE019'
+S'uniE359'
 p385
-sS'fluteLH1stFingerQuarterClosedRight'
+sS'fluteKingmaAuxCSharpTrillClosed'
 p386
-S'uniE036'
+S'uniE019'
 p387
-sS'fluteLHThumbBClosed'
+sS'fluteLH1stFingerQuarterClosedRight'
 p388
-S'uniE007'
+S'uniE036'
 p389
-sS'oboeRHCBananaTrill'
+sS'fluteLHThumbBClosed'
 p390
-S'uniE18A'
+S'uniE007'
 p391
-sS'clarinetLHGSharpAltTrill'
+sS'oboeRHCBananaTrill'
 p392
-S'uniE0E3'
+S'uniE18A'
 p393
-sS'bassoonRHFSharpTrill'
+sS'clarinetLHGSharpAltTrill'
 p394
-S'uniE21C'
+S'uniE0E3'
 p395
 sS'recorderChart'
 p396
@@ -1010,9 +1010,9 @@ sS'clarinetLHGSharpTrill'
 p472
 S'uniE0DC'
 p473
-sS'clarinetBassEFlatOpen'
+sS'recorderLH2ndFingerTrill'
 p474
-S'uniE0A1'
+S'uniE356'
 p475
 sS'clarinetLHAClosed'
 p476
@@ -1174,449 +1174,449 @@ sS'bassoonChart'
 p554
 S'uniE1E0'
 p555
-sS'clarinetRH2ndFingerQuarterClosedLeft'
-p556
-S'uniE0D1'
-p557
 sS'oboeRH2ndFingerHalfClosedLeft'
-p558
+p556
 S'uniE164'
+p557
+sS'oboeLHCSharpTrillClosed'
+p558
+S'uniE148'
 p559
-sS'fluteLH2ndFingerHalfClosedRight'
-p560
-S'uniE02B'
-p561
 sS'oboeRH3rdFingerHalfClosedLeft'
-p562
+p560
 S'uniE165'
-p563
+p561
 sS'fluteLH1stFingerTrill'
-p564
+p562
 S'uniE03E'
-p565
+p563
 sS'clarinetRH2ndFingerClosed'
-p566
+p564
 S'uniE0B3'
-p567
+p565
 sS'oboeLHDTrillClosed'
-p568
+p566
 S'uniE146'
-p569
+p567
 sS'fluteRH1stFingerQuarterClosedLeft'
-p570
+p568
 S'uniE033'
-p571
+p569
 sS'clarinetLHCSharpTrill'
-p572
+p570
 S'uniE0E1'
-p573
+p571
 sS'clarinetRH1stFingerQuarterClosedLeft'
-p574
+p572
 S'uniE0D0'
-p575
+p573
 sS'fluteKingmaFSharpBarClosed'
-p576
+p574
 S'uniE01D'
-p577
+p575
 sS'oboeRHGSharpTrill'
-p578
+p576
 S'uniE184'
-p579
+p577
 sS'bassoonRTBFlatTrill'
-p580
+p578
 S'uniE227'
-p581
+p579
 sS'recorderRH1stDoubleHoleRightQuarterClosedLeft'
-p582
+p580
 S'uniE347'
-p583
+p581
 sS'recorderRH1stDoubleHoleLeftQuarterClosedRight'
-p584
+p582
 S'uniE350'
-p585
+p583
 sS'fluteLHGSharpTrill'
-p586
+p584
 S'uniE041'
-p587
+p585
 sS'saxophoneRHESideTrill'
-p588
+p586
 S'uniE2AD'
-p589
+p587
 sS'saxophoneLHLowBFlatTrill'
-p590
+p588
 S'uniE2AC'
-p591
+p589
 sS'saxophoneBaritoneLHLowATrill'
-p592
+p590
 S'uniE2B7'
-p593
+p591
 sS'clarinetRH2ndFingerHalfClosedLeft'
-p594
+p592
 S'uniE0C5'
-p595
+p593
 sS'oboeLHBTrillTrill'
-p596
+p594
 S'uniE179'
-p597
+p595
 sS'clarinetLH2ndFingerQuarterClosedLeft'
-p598
+p596
 S'uniE0CE'
-p599
+p597
 sS'oboeLHCSharpTrillTrill'
-p600
+p598
 S'uniE17C'
-p601
+p599
 sS'bassoonRHCSharpTrillTrill'
-p602
+p600
 S'uniE216'
-p603
+p601
 sS'clarinetLH2ndFingerQuarterClosedRight'
-p604
+p602
 S'uniE0D4'
-p605
+p603
 sS'fluteLHThumbBFlatClosed'
-p606
+p604
 S'uniE006'
-p607
+p605
 sS'bassoonRH2ndFingerThreeQuartersClosed'
-p608
+p606
 S'uniE20E'
-p609
+p607
 sS'bassoonRH1stFingerTrill'
-p610
+p608
 S'uniE217'
-p611
+p609
 sS'recorderLHThumbQuarterClosedRight'
-p612
+p610
 S'uniE34A'
-p613
+p611
 sS'fluteLH2ndFingerHalfClosedLeft'
-p614
+p612
 S'uniE025'
-p615
+p613
 sS'clarinetLHATrill'
-p616
+p614
 S'uniE0DB'
-p617
+p615
 sS'bassoonRTAFlatClosed'
-p618
+p616
 S'uniE1FF'
-p619
+p617
 sS'fluteLH3rdFingerTrill'
-p620
+p618
 S'uniE040'
-p621
+p619
 sS'recorderBellKeyClosed'
-p622
+p620
 S'uniE32B'
-p623
+p621
 sS'oboeRHLowCSharpClosed'
-p624
+p622
 S'uniE158'
-p625
+p623
 sS'fluteRH3rdFingerRingOnly'
-p626
+p624
 S'uniE023'
-p627
+p625
 sS'bassoonLHLowDFlatClosed'
-p628
+p626
 S'uniE1E9'
-p629
+p627
 sS'fluteKingmaBbUpLeverClosed'
-p630
+p628
 S'uniE01A'
-p631
+p629
 sS'fluteRH1stFingerHalfClosedRight'
-p632
+p630
 S'uniE02D'
-p633
+p631
 sS'recorderRH2ndFingerClosed'
-p634
+p632
 S'uniE326'
-p635
+p633
 sS'bassoonLTLowCTrill'
-p636
+p634
 S'uniE225'
-p637
+p635
 sS'recorderRH1stDoubleHoleRightQuarterClosedRight'
-p638
+p636
 S'uniE351'
-p639
+p637
 sS'clarinetRH3rdFingerClosed'
-p640
+p638
 S'uniE0B5'
-p641
+p639
 sS'fluteLH2ndFingerClosed'
-p642
+p640
 S'uniE009'
-p643
+p641
 sS'bassoonLH3rdFingerRingClosed'
-p644
+p642
 S'uniE1E6'
-p645
+p643
 sS'saxophoneRH1stFingerHalfClosed'
-p646
+p644
 S'uniE29D'
-p647
+p645
 sS'oboeLH2ndFingerRingOnly'
-p648
+p646
 S'uniE15B'
-p649
+p647
 sS'oboeLH3rdOctaveClosed'
-p650
+p648
 S'uniE141'
-p651
+p649
 sS'oboeRHGSharpClosed'
-p652
+p650
 S'uniE150'
-p653
+p651
 sS'oboeLH2ndFingerClosed'
-p654
+p652
 S'uniE147'
-p655
+p653
 sS'oboeLHLowBFlatClosed'
-p656
+p654
 S'uniE14E'
-p657
+p655
 sS'oboeLH2ndFingerTrill'
-p658
+p656
 S'uniE17B'
-p659
+p657
 sS'oboeRHCBananaClosed'
-p660
+p658
 S'uniE156'
-p661
+p659
 sS'fluteRH2ndFingerClosed'
-p662
+p660
 S'uniE010'
-p663
+p661
 sS'saxophoneRHCSideTrill'
-p664
+p662
 S'uniE2AE'
-p665
+p663
 sS'recorderLH1stFingerClosed'
-p666
+p664
 S'uniE322'
-p667
+p665
 sS'clarinetLH3rdFingerHalfClosedLeft'
-p668
+p666
 S'uniE0C3'
-p669
+p667
 sS'bassoonRHBFlatTrillClosed'
-p670
+p668
 S'uniE1EE'
-p671
+p669
 sS'saxophoneLHLowBFlatClosed'
-p672
+p670
 S'uniE28E'
-p673
+p671
 sS'bassoonLH3rdFingerClosed'
-p674
+p672
 S'uniE1E7'
-p675
+p673
 sS'oboeRHDTrillTrill'
-p676
+p674
 S'uniE186'
-p677
+p675
 sS'clarinetLH3rdFingerHalfClosedRight'
-p678
+p676
 S'uniE0C9'
-p679
+p677
 sS'bassoonRHLowGTrill'
-p680
+p678
 S'uniE21A'
-p681
+p679
 sS'bassoonLTCSharpClosed'
-p682
+p680
 S'uniE1F6'
-p683
+p681
 sS'bassoonLTLowBClosed'
-p684
+p682
 S'uniE1F9'
-p685
+p683
 sS'clarinetLH2ndFingerHalfClosedLeft'
-p686
+p684
 S'uniE0C2'
-p687
+p685
 sS'oboeLH1stFingerClosed'
-p688
+p686
 S'uniE143'
-p689
+p687
 sS'bassoonLTHighAClosed'
-p690
+p688
 S'uniE1F5'
-p691
+p689
 sS'clarinetLH1stFingerClosed'
-p692
+p690
 S'uniE0A6'
-p693
+p691
 sS'saxophoneLHEFlatPalmTrill'
-p694
+p692
 S'uniE2A6'
-p695
+p693
 sS'oboeLHLowBFlatTrill'
-p696
+p694
 S'uniE182'
-p697
+p695
 sS'recorderLHThumbQuarterClosedLeft'
-p698
+p696
 S'uniE340'
-p699
+p697
 sS'oboeChart'
-p700
+p698
 S'uniE140'
-p701
+p699
 sS'oboeLH3rdFingerClosed'
-p702
+p700
 S'uniE149'
-p703
+p701
 sS'bassoonLHLowEFlatTrill'
-p704
+p702
 S'uniE214'
-p705
+p703
 sS'bassoonRHLowFTrill'
-p706
+p704
 S'uniE21B'
-p707
+p705
 sS'recorderLH1stFingerHalfClosedLeft'
-p708
+p706
 S'uniE32D'
-p709
+p707
 sS'clarinetRHFClosed'
-p710
+p708
 S'uniE0B9'
-p711
+p709
 sS'fluteLHThumbBTrill'
-p712
+p710
 S'uniE03D'
-p713
+p711
 sS'clarinetLHEFlatTrill'
-p714
+p712
 S'uniE0DF'
-p715
+p713
 sS'saxophoneLHOctaveTrill'
-p716
+p714
 S'uniE2A0'
-p717
+p715
 sS'fluteKingmaCUpLeverTrill'
-p718
+p716
 S'uniE04E'
-p719
+p717
 sS'clarinetLH1stFingerHalfClosedLeft'
-p720
+p718
 S'uniE0C1'
-p721
+p719
 sS'saxophoneRHLowEFlatClosed'
-p722
+p720
 S'uniE297'
-p723
+p721
 sS'clarinetBassEFlatTrill'
-p724
+p722
 S'uniE0F1'
+p723
+sS'bassoonChartThumbsHands'
+p724
+S'uniE1E1'
 p725
-sS'clarinetRH3rdFingerHalfClosedLeft'
-p726
-S'uniE0C6'
-p727
 sS'recorderRH2ndDoubleHoleRightQuarterClosedRight'
-p728
+p726
 S'uniE353'
-p729
+p727
 sS'oboeLHGSharpClosed'
-p730
+p728
 S'uniE14A'
-p731
+p729
 sS'clarinetLHThumbClosed'
-p732
+p730
 S'uniE0A3'
-p733
+p731
 sS'recorderRH2ndDoubleHoleRightTrill'
-p734
+p732
 S'uniE35D'
-p735
+p733
 sS'clarinetLH1stFingerRingOnly'
-p736
+p734
 S'uniE0BB'
-p737
+p735
 sS'oboeLHGSharpTrill'
-p738
+p736
 S'uniE17E'
-p739
+p737
 sS'oboeRH2ndFingerClosed'
-p740
+p738
 S'uniE153'
-p741
+p739
 sS'oboeRH2ndFingerQuarterClosedRight'
-p742
+p740
 S'uniE173'
-p743
+p741
 sS'bassoonLH3rdFingerHalfClosed'
-p744
+p742
 S'uniE202'
-p745
+p743
 sS'fluteRHLowCSharpClosed'
-p746
+p744
 S'uniE014'
-p747
+p745
 sS'recorderLH2ndFingerQuarterClosedRight'
-p748
+p746
 S'uniE34C'
-p749
+p747
 sS'fluteLHGSharpClosed'
-p750
+p748
 S'uniE00B'
+p749
+sS'fluteLH2ndFingerHalfClosedRight'
+p750
+S'uniE02B'
 p751
-sS'saxophoneRH2ndFingerTrill'
-p752
-S'uniE2B2'
-p753
 sS'clarinetRH2ndFingerQuarterClosedRight'
-p754
+p752
 S'uniE0D7'
-p755
+p753
 sS'oboeRHLowEFlatKeyTrill'
-p756
+p754
 S'uniE18D'
-p757
+p755
 sS'oboeRH2ndFingerRingOnly'
-p758
+p756
 S'uniE15E'
-p759
+p757
 sS'bassoonLTCSharpTrill'
-p760
+p758
 S'uniE221'
-p761
+p759
 sS'bassoonRTBFlatClosed'
-p762
+p760
 S'uniE1FC'
-p763
+p761
 sS'saxophoneRHLowCTrill'
-p764
+p762
 S'uniE2B6'
-p765
+p763
 sS'bassoonLH2ndFingerQuarterClosed'
-p766
+p764
 S'uniE206'
-p767
+p765
 sS'bassoonRHBFlatTrillTrill'
-p768
+p766
 S'uniE219'
-p769
+p767
 sS'saxophoneRHESideClosed'
-p770
+p768
 S'uniE28F'
-p771
+p769
 sS'saxophoneLHLowCSharpClosed'
-p772
+p770
 S'uniE28C'
-p773
+p771
 sS'recorderRH1stDoubleHoleLeftClosed'
-p774
+p772
 S'uniE327'
+p773
+sS'clarinetBassEFlatOpen'
+p774
+S'uniE0A1'
 p775
-sS'saxophoneLH2ndFingerClosed'
+sS'bassoonRHFSharpTrill'
 p776
-S'uniE286'
+S'uniE21C'
 p777
 sS'bassoonLTLowBFlatTrill'
 p778
@@ -1877,17 +1877,17 @@ sS'openTypeNameDescription'
 p903
 S'This font is licensed under the SIL Open Font License (http://scripts.sil.org/OFL).'
 p904
-sS'openTypeOS2TypoDescender'
-p905
-I-2012
 sS'openTypeNameLicense'
+p905
+S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
 p906
-S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
-p907
 sS'copyright'
-p908
+p907
 S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
+p908
+sS'openTypeOS2WidthClass'
 p909
+I5
 sS'openTypeOS2UnicodeRanges'
 p910
 (lp911
@@ -2065,7 +2065,7 @@ NameList: AGL For New Fonts
 DisplaySize: -128
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 424 8 2
+WinInfo: 488 8 2
 BeginPrivate: 7
 BlueFuzz 1 1
 BlueScale 8 0.039625
@@ -2079,7 +2079,7 @@ Grid
 -500 857.5 m 0
  1500 857.5 l 1024
 EndSplineSet
-BeginChars: 433 432
+BeginChars: 501 500
 
 StartChar: uniE000
 Encoding: 1 57344 0
@@ -2287,6 +2287,7 @@ SplineSet
  155 153 147 153 140 153 c 258
  115 153 l 258
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE001
@@ -2352,6 +2353,7 @@ SplineSet
  214 12 212 13 212 15 c 256
  212 21 204 28 198 28 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE002
@@ -2378,6 +2380,7 @@ SplineSet
  219 81 l 258
  219 84 216 87 211 87 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE003
@@ -2410,6 +2413,7 @@ SplineSet
  170 548 166 550 162 553 c 256
  153 559 145 575 145 591 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE004
@@ -2472,6 +2476,7 @@ SplineSet
  201 183 212 194 212 204 c 256
  212 214 201 225 191 225 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE005
@@ -2504,6 +2509,7 @@ SplineSet
  124 895 138 904 140 907 c 257
  138 910 122 919 109 919 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE006
@@ -2529,6 +2535,7 @@ SplineSet
  82 743 l 257
  82 742 81 741 79 740 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE007
@@ -2549,6 +2556,7 @@ SplineSet
  50 853 51 846 51 837 c 256
  51 828 51 758 51 758 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE008
@@ -2566,6 +2574,7 @@ SplineSet
  144 973 165 993 191 993 c 256
  217 993 238 973 238 947 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE009
@@ -2583,6 +2592,7 @@ SplineSet
  144 853 165 873 191 873 c 256
  217 873 238 853 238 827 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE00A
@@ -2600,6 +2610,7 @@ SplineSet
  144 730 165 750 191 750 c 256
  217 750 238 730 238 704 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE00B
@@ -2623,6 +2634,7 @@ SplineSet
  297 701 303 686 303 672 c 256
  303 640 270 626 257 626 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE00C
@@ -2646,6 +2658,7 @@ SplineSet
  194 528 193 524 191 522 c 256
  187 517 180 515 170 515 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE00D
@@ -2669,6 +2682,7 @@ SplineSet
  141 496 140 492 138 490 c 256
  134 485 127 483 117 483 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE00E
@@ -2686,6 +2700,7 @@ SplineSet
  144 473 165 494 191 494 c 256
  217 494 238 473 238 447 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE00F
@@ -2703,6 +2718,7 @@ SplineSet
  136 403 155 393 155 388 c 256
  155 384 137 373 122 373 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE010
@@ -2720,6 +2736,7 @@ SplineSet
  144 352 165 372 191 372 c 256
  217 372 238 352 238 326 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE011
@@ -2737,6 +2754,7 @@ SplineSet
  136 280 155 271 155 266 c 256
  155 261 137 251 122 251 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE012
@@ -2754,6 +2772,7 @@ SplineSet
  144 230 165 251 191 251 c 256
  217 251 238 230 238 204 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE013
@@ -2777,6 +2796,7 @@ SplineSet
  194 120 222 120 222 120 c 257
  222 106 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE014
@@ -2797,6 +2817,7 @@ SplineSet
  142 90 l 257
  152 90 156 83 156 72 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE015
@@ -2816,6 +2837,7 @@ SplineSet
  185 90 189 86 189 81 c 257
  189 54 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE016
@@ -2835,6 +2857,7 @@ SplineSet
  218 90 222 86 222 81 c 257
  222 54 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE017
@@ -2856,6 +2879,7 @@ SplineSet
  222 15 l 257
  222 3 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE01F
@@ -2878,6 +2902,7 @@ SplineSet
  205 804 214 812 214 826 c 256
  214 840 205 849 191 849 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE020
@@ -2900,6 +2925,7 @@ SplineSet
  205 681 214 689 214 703 c 256
  214 717 205 726 191 726 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE021
@@ -2922,6 +2948,7 @@ SplineSet
  205 425 214 433 214 447 c 256
  214 461 205 470 191 470 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE022
@@ -2944,6 +2971,7 @@ SplineSet
  205 303 214 311 214 325 c 256
  214 339 205 348 191 348 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE023
@@ -2966,6 +2994,7 @@ SplineSet
  205 182 214 190 214 204 c 256
  214 218 205 227 191 227 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE024
@@ -2982,6 +3011,7 @@ SplineSet
  144 973 165 993 191 993 c 257
  191 900 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE025
@@ -2998,6 +3028,7 @@ SplineSet
  144 853 165 873 191 873 c 257
  191 780 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE026
@@ -3014,6 +3045,7 @@ SplineSet
  144 730 165 750 191 750 c 257
  191 657 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE027
@@ -3030,6 +3062,7 @@ SplineSet
  144 473 165 494 191 494 c 257
  191 401 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE028
@@ -3046,6 +3079,7 @@ SplineSet
  144 352 165 372 191 372 c 257
  191 279 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE029
@@ -3062,6 +3096,7 @@ SplineSet
  144 230 165 251 191 251 c 257
  191 158 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE02A
@@ -3078,6 +3113,7 @@ SplineSet
  191 993 l 257
  217 993 238 973 238 947 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE02B
@@ -3094,6 +3130,7 @@ SplineSet
  191 873 l 257
  217 873 238 853 238 827 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE02C
@@ -3110,6 +3147,7 @@ SplineSet
  191 750 l 257
  217 750 238 730 238 704 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE02D
@@ -3126,6 +3164,7 @@ SplineSet
  191 494 l 257
  217 494 238 473 238 447 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE02E
@@ -3142,6 +3181,7 @@ SplineSet
  191 372 l 257
  217 372 238 352 238 326 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE02F
@@ -3158,6 +3198,7 @@ SplineSet
  191 251 l 257
  217 251 238 230 238 204 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE030
@@ -3174,6 +3215,7 @@ SplineSet
  144 930 154 915 168 906 c 257
  168 987 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE031
@@ -3190,6 +3232,7 @@ SplineSet
  144 810 154 795 168 786 c 257
  168 867 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE032
@@ -3206,6 +3249,7 @@ SplineSet
  144 686 154 671 168 663 c 257
  168 744 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE033
@@ -3222,6 +3266,7 @@ SplineSet
  144 430 154 415 168 406 c 257
  168 487 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE034
@@ -3238,6 +3283,7 @@ SplineSet
  144 308 154 293 168 285 c 257
  168 366 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE035
@@ -3254,6 +3300,7 @@ SplineSet
  144 187 154 172 168 164 c 257
  168 244 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE036
@@ -3270,6 +3317,7 @@ SplineSet
  238 930 228 915 214 906 c 257
  214 987 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE037
@@ -3286,6 +3334,7 @@ SplineSet
  238 810 228 795 214 786 c 257
  214 867 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE038
@@ -3302,6 +3351,7 @@ SplineSet
  238 686 228 671 214 662 c 257
  214 743 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE039
@@ -3318,6 +3368,7 @@ SplineSet
  238 430 228 415 214 406 c 257
  214 487 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE03A
@@ -3334,6 +3385,7 @@ SplineSet
  238 309 228 294 214 285 c 257
  214 366 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE03B
@@ -3350,6 +3402,7 @@ SplineSet
  238 187 228 172 214 164 c 257
  214 244 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE03C
@@ -3369,6 +3422,7 @@ SplineSet
  94 980 94 980 6 892 c 257
  4 891 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE03D
@@ -3389,6 +3443,7 @@ SplineSet
  9 790 l 257
  9 789 8 789 7 789 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE03E
@@ -3409,6 +3464,7 @@ SplineSet
  144 897 l 257
  143 896 142 896 142 896 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE03F
@@ -3429,6 +3485,7 @@ SplineSet
  144 776 l 257
  143 775 142 775 142 775 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE040
@@ -3449,6 +3506,7 @@ SplineSet
  144 651 l 257
  143 650 142 650 142 650 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE041
@@ -3469,6 +3527,7 @@ SplineSet
  224 617 l 257
  223 616 223 616 222 616 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE042
@@ -3489,6 +3548,7 @@ SplineSet
  131 516 l 257
  130 515 130 515 129 515 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE043
@@ -3509,6 +3569,7 @@ SplineSet
  79 483 l 257
  78 482 78 482 77 482 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE044
@@ -3529,6 +3590,7 @@ SplineSet
  144 398 l 257
  143 398 142 398 142 398 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE045
@@ -3549,6 +3611,7 @@ SplineSet
  152 369 152 367 151 366 c 256
  150 365 149 365 149 365 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE046
@@ -3569,6 +3632,7 @@ SplineSet
  144 272 l 257
  143 272 142 272 142 272 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE047
@@ -3589,6 +3653,7 @@ SplineSet
  152 247 152 245 151 244 c 256
  150 243 149 243 149 243 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE048
@@ -3609,6 +3674,7 @@ SplineSet
  144 154 l 257
  143 154 142 154 142 154 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE049
@@ -3629,6 +3695,7 @@ SplineSet
  119 97 l 257
  118 97 117 96 117 96 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE04A
@@ -3649,6 +3716,7 @@ SplineSet
  105 30 l 257
  104 29 103 29 103 29 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE04B
@@ -3669,6 +3737,7 @@ SplineSet
  166 53 l 257
  165 52 165 52 164 52 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE04C
@@ -3689,6 +3758,7 @@ SplineSet
  199 53 l 257
  199 52 198 52 197 52 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE04D
@@ -3709,6 +3779,7 @@ SplineSet
  184 -7 l 257
  184 -8 183 -8 182 -8 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE0A0
@@ -4104,6 +4175,7 @@ SplineSet
  61 44 57 42 56 42 c 257
  56 28 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A1
@@ -4131,6 +4203,7 @@ SplineSet
  27 25 23 24 22 23 c 257
  22 9 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A2
@@ -4154,6 +4227,7 @@ SplineSet
  57 926 52 924 46 924 c 257
  46 924 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A3
@@ -4172,6 +4246,7 @@ SplineSet
  54 914 60 908 60 900 c 257
  60 900 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A4
@@ -4195,6 +4270,7 @@ SplineSet
  97 833 93 831 87 831 c 257
  87 831 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A5
@@ -4219,6 +4295,7 @@ SplineSet
  161 796 155 794 147 794 c 257
  147 794 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A6
@@ -4237,6 +4314,7 @@ SplineSet
  122 760 106 744 87 744 c 257
  87 744 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A7
@@ -4255,6 +4333,7 @@ SplineSet
  122 673 106 657 87 657 c 257
  87 657 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A8
@@ -4277,6 +4356,7 @@ SplineSet
  109 634 97 634 92 634 c 257
  92 634 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0A9
@@ -4295,6 +4375,7 @@ SplineSet
  122 570 106 554 87 554 c 257
  87 554 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0AA
@@ -4317,6 +4398,7 @@ SplineSet
  113 523 109 522 106 522 c 257
  106 522 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0AB
@@ -4338,6 +4420,7 @@ SplineSet
  150 503 147 501 141 501 c 257
  141 501 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0AC
@@ -4356,6 +4439,7 @@ SplineSet
  157 478 153 473 145 473 c 258
  129 473 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE0AD
@@ -4376,6 +4460,7 @@ SplineSet
  107 506 117 503 117 475 c 257
  117 475 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0AE
@@ -4396,6 +4481,7 @@ SplineSet
  38 434 41 431 41 427 c 257
  41 427 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0AF
@@ -4416,6 +4502,7 @@ SplineSet
  38 411 41 408 41 404 c 257
  41 404 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B0
@@ -4436,6 +4523,7 @@ SplineSet
  38 388 41 385 41 381 c 257
  41 381 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B1
@@ -4456,6 +4544,7 @@ SplineSet
  38 365 41 362 41 357 c 257
  41 357 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B2
@@ -4474,6 +4563,7 @@ SplineSet
  122 314 106 298 87 298 c 257
  87 298 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B3
@@ -4492,6 +4582,7 @@ SplineSet
  122 227 106 211 87 211 c 257
  87 211 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B4
@@ -4512,6 +4603,7 @@ SplineSet
  63 202 65 200 65 196 c 257
  65 196 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B5
@@ -4530,6 +4622,7 @@ SplineSet
  122 123 106 107 87 107 c 257
  87 107 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B6
@@ -4550,6 +4643,7 @@ SplineSet
  47 71 37 69 32 69 c 257
  32 69 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B7
@@ -4570,6 +4664,7 @@ SplineSet
  80 55 70 53 66 53 c 257
  66 53 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B8
@@ -4590,6 +4685,7 @@ SplineSet
  47 36 37 34 32 34 c 257
  32 34 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0B9
@@ -4610,6 +4706,7 @@ SplineSet
  80 21 70 19 66 19 c 257
  66 19 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0BA
@@ -4630,6 +4727,7 @@ SplineSet
  47 2 37 0 32 0 c 257
  32 0 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0BB
@@ -4654,6 +4752,7 @@ SplineSet
  64 792 74 802 87 802 c 257
  87 802 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0BC
@@ -4678,6 +4777,7 @@ SplineSet
  64 705 74 715 87 715 c 257
  87 715 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0BD
@@ -4702,6 +4802,7 @@ SplineSet
  64 602 74 612 87 612 c 257
  87 612 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0BE
@@ -4726,6 +4827,7 @@ SplineSet
  64 346 74 356 87 356 c 257
  87 356 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0BF
@@ -4750,6 +4852,7 @@ SplineSet
  64 259 74 269 87 269 c 257
  87 269 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C0
@@ -4774,6 +4877,7 @@ SplineSet
  64 155 74 165 87 165 c 257
  87 165 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C1
@@ -4791,6 +4895,7 @@ SplineSet
  51 799 67 815 87 815 c 257
  87 744 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C2
@@ -4808,6 +4913,7 @@ SplineSet
  51 712 67 728 87 728 c 257
  87 657 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C3
@@ -4825,6 +4931,7 @@ SplineSet
  51 609 67 625 87 625 c 257
  87 554 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C4
@@ -4842,6 +4949,7 @@ SplineSet
  51 353 67 369 87 369 c 257
  87 298 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C5
@@ -4859,6 +4967,7 @@ SplineSet
  51 266 67 282 87 282 c 257
  87 211 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C6
@@ -4876,6 +4985,7 @@ SplineSet
  51 162 67 178 87 178 c 257
  87 107 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C7
@@ -4893,6 +5003,7 @@ SplineSet
  122 799 106 815 87 815 c 257
  87 744 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C8
@@ -4910,6 +5021,7 @@ SplineSet
  122 712 106 728 87 728 c 257
  87 657 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0C9
@@ -4927,6 +5039,7 @@ SplineSet
  122 609 106 625 87 625 c 257
  87 554 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0CA
@@ -4944,6 +5057,7 @@ SplineSet
  122 353 106 369 87 369 c 257
  87 298 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0CB
@@ -4961,6 +5075,7 @@ SplineSet
  122 266 106 282 87 282 c 257
  87 211 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0CC
@@ -4978,6 +5093,7 @@ SplineSet
  122 162 106 178 87 178 c 257
  87 107 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0CD
@@ -4994,6 +5110,7 @@ SplineSet
  51 793 59 805 70 811 c 257
  70 748 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE0CE
@@ -5010,6 +5127,7 @@ SplineSet
  51 706 59 718 70 724 c 257
  70 661 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE0CF
@@ -5026,6 +5144,7 @@ SplineSet
  51 603 59 615 70 621 c 257
  70 558 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE0D0
@@ -5042,6 +5161,7 @@ SplineSet
  51 347 59 359 70 365 c 257
  70 302 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE0D1
@@ -5058,6 +5178,7 @@ SplineSet
  51 260 59 272 70 278 c 257
  70 215 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE0D2
@@ -5074,6 +5195,7 @@ SplineSet
  51 156 59 168 70 174 c 257
  70 111 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE0D3
@@ -5090,6 +5212,7 @@ SplineSet
  122 793 114 805 103 811 c 257
  103 748 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0D4
@@ -5106,6 +5229,7 @@ SplineSet
  122 706 114 718 103 724 c 257
  103 661 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0D5
@@ -5122,6 +5246,7 @@ SplineSet
  122 603 114 615 103 621 c 257
  103 558 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0D6
@@ -5138,6 +5263,7 @@ SplineSet
  122 347 114 359 103 365 c 257
  103 302 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0D7
@@ -5154,6 +5280,7 @@ SplineSet
  122 260 114 272 103 278 c 257
  103 215 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0D8
@@ -5170,6 +5297,7 @@ SplineSet
  122 156 114 168 103 174 c 257
  103 111 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0D9
@@ -5190,6 +5318,7 @@ SplineSet
  20 935 22 934 23 933 c 257
  26 935 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0DA
@@ -5209,6 +5338,7 @@ SplineSet
  21 876 23 875 24 875 c 257
  26 876 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0DB
@@ -5228,6 +5358,7 @@ SplineSet
  61 840 63 839 64 839 c 257
  66 840 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0DC
@@ -5247,6 +5378,7 @@ SplineSet
  119 795 121 794 122 794 c 257
  124 795 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE0DD
@@ -5268,6 +5400,7 @@ SplineSet
  53 743 52 743 51 743 c 257
  51 743 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0DE
@@ -5289,6 +5422,7 @@ SplineSet
  53 657 52 657 51 657 c 257
  51 657 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0DF
@@ -5310,6 +5444,7 @@ SplineSet
  93 625 93 625 92 625 c 257
  92 625 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E0
@@ -5331,6 +5466,7 @@ SplineSet
  53 552 52 552 51 552 c 257
  51 552 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E1
@@ -5352,6 +5488,7 @@ SplineSet
  55 509 54 509 53 509 c 257
  53 509 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E2
@@ -5373,6 +5510,7 @@ SplineSet
  129 497 128 496 127 496 c 257
  127 496 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E3
@@ -5394,6 +5532,7 @@ SplineSet
  129 465 128 465 127 465 c 257
  127 465 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E4
@@ -5415,6 +5554,7 @@ SplineSet
  86 478 85 477 84 477 c 257
  84 477 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E5
@@ -5436,6 +5576,7 @@ SplineSet
  19 412 18 412 17 412 c 257
  17 412 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E6
@@ -5457,6 +5598,7 @@ SplineSet
  19 389 18 389 17 389 c 257
  17 389 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E7
@@ -5478,6 +5620,7 @@ SplineSet
  15 366 14 366 14 366 c 257
  14 366 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E8
@@ -5499,6 +5642,7 @@ SplineSet
  11 342 10 341 9 341 c 257
  9 341 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0E9
@@ -5520,6 +5664,7 @@ SplineSet
  53 297 52 297 51 297 c 257
  51 297 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0EA
@@ -5541,6 +5686,7 @@ SplineSet
  53 212 52 212 51 212 c 257
  51 212 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0EB
@@ -5562,6 +5708,7 @@ SplineSet
  33 180 32 179 31 179 c 257
  31 179 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0EC
@@ -5583,6 +5730,7 @@ SplineSet
  53 105 52 105 51 105 c 257
  51 105 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0ED
@@ -5604,6 +5752,7 @@ SplineSet
  17 65 16 65 16 65 c 257
  16 65 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0EE
@@ -5625,6 +5774,7 @@ SplineSet
  52 49 51 49 51 49 c 257
  51 49 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0EF
@@ -5646,6 +5796,7 @@ SplineSet
  17 31 16 30 16 30 c 257
  16 30 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0F0
@@ -5667,6 +5818,7 @@ SplineSet
  52 15 51 15 51 15 c 257
  51 15 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE0F1
@@ -5690,6 +5842,7 @@ SplineSet
  14 -4 15 -4 16 -4 c 257
  16 -5 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE140
@@ -6139,6 +6292,7 @@ SplineSet
  198 502 190 507 183 507 c 258
  167 507 l 258
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE141
@@ -6159,6 +6313,7 @@ SplineSet
  31 965 27 995 20 995 c 257
  20 995 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE142
@@ -6185,6 +6340,7 @@ SplineSet
  10 895 8 892 7 891 c 257
  7 891 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE143
@@ -6207,6 +6363,7 @@ SplineSet
  51 861 64 845 82 840 c 257
  82 840 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE144
@@ -6229,6 +6386,7 @@ SplineSet
  152 846 156 839 162 839 c 257
  162 839 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE145
@@ -6250,6 +6408,7 @@ SplineSet
  52 774 54 776 54 780 c 257
  54 780 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE146
@@ -6268,6 +6427,7 @@ SplineSet
  166 798 147 808 134 808 c 257
  134 808 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE147
@@ -6286,6 +6446,7 @@ SplineSet
  70 779 51 760 51 737 c 257
  51 737 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE148
@@ -6304,6 +6465,7 @@ SplineSet
  149 664 166 675 166 682 c 257
  166 682 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE149
@@ -6322,6 +6484,7 @@ SplineSet
  51 603 70 585 93 585 c 257
  93 585 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE14A
@@ -6343,6 +6506,7 @@ SplineSet
  98 561 100 558 106 558 c 257
  106 558 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE14B
@@ -6362,6 +6526,7 @@ SplineSet
  151 544 138 541 138 518 c 257
  138 518 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE14C
@@ -6383,6 +6548,7 @@ SplineSet
  131 527 121 533 118 534 c 258
  107 541 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE14D
@@ -6403,6 +6569,7 @@ SplineSet
  153 465 159 471 159 484 c 258
  159 506 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE14E
@@ -6424,6 +6591,7 @@ SplineSet
  198 502 190 507 183 507 c 258
  167 507 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE14F
@@ -6443,6 +6611,7 @@ SplineSet
  21 440 12 432 12 423 c 258
  12 405 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE150
@@ -6463,6 +6632,7 @@ SplineSet
  22 387 14 382 14 371 c 257
  14 371 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE151
@@ -6481,6 +6651,7 @@ SplineSet
  51 365 70 347 93 347 c 257
  93 347 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE152
@@ -6499,6 +6670,7 @@ SplineSet
  118 327 124 318 134 318 c 257
  134 318 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE153
@@ -6517,6 +6689,7 @@ SplineSet
  135 305 117 324 93 324 c 257
  93 324 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE154
@@ -6538,6 +6711,7 @@ SplineSet
  91 221 89 224 85 224 c 257
  85 224 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE155
@@ -6556,6 +6730,7 @@ SplineSet
  135 168 117 187 93 187 c 257
  93 187 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE156
@@ -6575,6 +6750,7 @@ SplineSet
  155 186 150 180 150 174 c 258
  150 117 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE157
@@ -6602,6 +6778,7 @@ SplineSet
  77 85 73 86 69 86 c 258
  56 88 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE158
@@ -6623,6 +6800,7 @@ SplineSet
  88 58 84 59 78 59 c 257
  78 59 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE159
@@ -6650,6 +6828,7 @@ SplineSet
  51 3 53 3 56 3 c 258
  69 5 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE15A
@@ -6674,6 +6853,7 @@ SplineSet
  135 904 117 923 93 923 c 257
  93 923 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE15B
@@ -6698,6 +6878,7 @@ SplineSet
  135 760 117 779 93 779 c 257
  93 779 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE15C
@@ -6722,6 +6903,7 @@ SplineSet
  66 642 78 654 93 654 c 257
  93 654 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE15D
@@ -6746,6 +6928,7 @@ SplineSet
  66 404 78 416 93 416 c 257
  93 416 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE15E
@@ -6770,6 +6953,7 @@ SplineSet
  66 297 78 309 93 309 c 257
  93 309 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE15F
@@ -6794,6 +6978,7 @@ SplineSet
  66 160 78 172 93 172 c 257
  93 172 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE160
@@ -6812,6 +6997,7 @@ SplineSet
  104 843 113 834 113 823 c 257
  113 823 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE161
@@ -6829,6 +7015,7 @@ SplineSet
  51 760 70 779 93 779 c 257
  93 695 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE162
@@ -6846,6 +7033,7 @@ SplineSet
  51 650 70 669 93 669 c 257
  93 585 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE163
@@ -6863,6 +7051,7 @@ SplineSet
  51 412 70 431 93 431 c 257
  93 347 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE164
@@ -6880,6 +7069,7 @@ SplineSet
  93 324 l 257
  93 240 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE165
@@ -6897,6 +7087,7 @@ SplineSet
  93 187 l 257
  93 103 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE166
@@ -6913,6 +7104,7 @@ SplineSet
  135 760 117 779 93 779 c 257
  93 695 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE167
@@ -6930,6 +7122,7 @@ SplineSet
  135 650 117 669 93 669 c 257
  93 585 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE168
@@ -6947,6 +7140,7 @@ SplineSet
  135 412 117 431 93 431 c 257
  93 347 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE169
@@ -6964,6 +7158,7 @@ SplineSet
  93 324 l 257
  93 240 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE16A
@@ -6981,6 +7176,7 @@ SplineSet
  93 187 l 257
  93 103 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE16B
@@ -6997,6 +7193,7 @@ SplineSet
  51 753 60 767 74 774 c 257
  74 700 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE16C
@@ -7013,6 +7210,7 @@ SplineSet
  51 643 60 657 74 664 c 257
  74 589 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE16D
@@ -7029,6 +7227,7 @@ SplineSet
  51 405 60 419 74 426 c 257
  74 351 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE16E
@@ -7045,6 +7244,7 @@ SplineSet
  51 298 60 312 74 319 c 257
  74 244 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE16F
@@ -7061,6 +7261,7 @@ SplineSet
  51 161 60 175 74 182 c 257
  74 107 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE170
@@ -7077,6 +7278,7 @@ SplineSet
  135 753 126 767 113 774 c 257
  113 700 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE171
@@ -7093,6 +7295,7 @@ SplineSet
  135 643 126 657 113 664 c 257
  113 590 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE172
@@ -7109,6 +7312,7 @@ SplineSet
  135 405 126 419 113 426 c 257
  113 352 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE173
@@ -7125,6 +7329,7 @@ SplineSet
  135 298 126 312 113 319 c 257
  113 245 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE174
@@ -7141,6 +7346,7 @@ SplineSet
  135 161 126 175 113 182 c 257
  113 108 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE175
@@ -7162,6 +7368,7 @@ SplineSet
  -3 919 -4 919 -5 919 c 257
  -5 919 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE176
@@ -7183,6 +7390,7 @@ SplineSet
  -2 844 -3 844 -3 844 c 257
  -3 844 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE177
@@ -7213,6 +7421,7 @@ SplineSet
  73 800 72 800 71 800 c 257
  71 800 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE178
@@ -7234,6 +7443,7 @@ SplineSet
  138 880 137 880 137 880 c 257
  137 880 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE179
@@ -7255,6 +7465,7 @@ SplineSet
  68 777 67 777 67 777 c 257
  67 777 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE17A
@@ -7276,6 +7487,7 @@ SplineSet
  161 767 161 767 160 767 c 257
  160 767 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE17B
@@ -7297,6 +7509,7 @@ SplineSet
  55 693 54 693 54 693 c 257
  54 693 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE17C
@@ -7318,6 +7531,7 @@ SplineSet
  161 657 161 657 160 657 c 257
  160 657 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE17D
@@ -7339,6 +7553,7 @@ SplineSet
  55 583 54 583 54 583 c 257
  54 583 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE17E
@@ -7360,6 +7575,7 @@ SplineSet
  150 548 150 548 149 548 c 257
  149 548 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE17F
@@ -7381,6 +7597,7 @@ SplineSet
  138 509 137 509 137 509 c 257
  137 509 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE180
@@ -7402,6 +7619,7 @@ SplineSet
  89 498 89 498 88 498 c 257
  88 498 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE181
@@ -7423,6 +7641,7 @@ SplineSet
  129 468 128 468 127 468 c 257
  127 468 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE182
@@ -7444,6 +7663,7 @@ SplineSet
  161 468 161 467 160 467 c 257
  160 467 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE183
@@ -7465,6 +7685,7 @@ SplineSet
  8 394 7 394 6 394 c 257
  6 394 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE184
@@ -7486,6 +7707,7 @@ SplineSet
  9 337 9 337 8 337 c 257
  8 337 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE185
@@ -7507,6 +7729,7 @@ SplineSet
  55 347 54 347 54 347 c 257
  54 347 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE186
@@ -7528,6 +7751,7 @@ SplineSet
  161 312 161 312 160 312 c 257
  160 312 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE187
@@ -7549,6 +7773,7 @@ SplineSet
  55 235 54 235 54 235 c 257
  54 235 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE188
@@ -7570,6 +7795,7 @@ SplineSet
  46 190 45 190 44 190 c 257
  44 190 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE189
@@ -7591,6 +7817,7 @@ SplineSet
  55 102 54 102 54 102 c 257
  54 102 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE18A
@@ -7612,6 +7839,7 @@ SplineSet
  140 124 139 124 138 124 c 257
  138 124 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE18B
@@ -7633,6 +7861,7 @@ SplineSet
  16 43 16 43 15 43 c 257
  15 43 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE18C
@@ -7654,6 +7883,7 @@ SplineSet
  60 26 59 26 58 26 c 257
  58 26 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE18D
@@ -7675,6 +7905,7 @@ SplineSet
  12 -1 12 -1 11 -1 c 257
  11 -1 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE1E0
@@ -8265,6 +8496,7 @@ SplineSet
  546 404 560 418 560 435 c 256
  560 453 546 467 528 467 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E1
@@ -8294,6 +8526,7 @@ SplineSet
  632 546 630 547 629 547 c 257
  310 547 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E2
@@ -8314,6 +8547,7 @@ SplineSet
  449 949 468 956 468 970 c 256
  468 984 457 984 454 984 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E3
@@ -8331,6 +8565,7 @@ SplineSet
  450 871 464 885 464 902 c 256
  464 919 450 934 433 934 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E4
@@ -8352,6 +8587,7 @@ SplineSet
  455 861 396 846 390 845 c 257
  385 843 382 840 382 834 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E5
@@ -8369,6 +8605,7 @@ SplineSet
  415 812 401 798 401 780 c 256
  401 763 415 749 433 749 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E6
@@ -8394,6 +8631,7 @@ SplineSet
  346 674 l 257
  385 674 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E7
@@ -8411,6 +8649,7 @@ SplineSet
  395 669 409 655 426 655 c 256
  443 655 457 669 457 686 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E8
@@ -8437,6 +8676,7 @@ SplineSet
  533 672 531 671 530 671 c 256
  508 665 472 661 472 633 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1E9
@@ -8460,6 +8700,7 @@ SplineSet
  488 598 l 258
  487 598 486 596 486 595 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1EA
@@ -8490,6 +8731,7 @@ SplineSet
  436 478 l 257
  436 470 440 464 447 461 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1EB
@@ -8507,6 +8749,7 @@ SplineSet
  546 404 560 418 560 435 c 256
  560 453 546 467 528 467 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1EC
@@ -8533,6 +8776,7 @@ SplineSet
  604 355 l 257
  565 355 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE1ED
@@ -8550,6 +8794,7 @@ SplineSet
  555 360 540 374 523 374 c 256
  506 374 492 360 492 342 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1EE
@@ -8572,6 +8817,7 @@ SplineSet
  571 246 574 250 574 254 c 256
  574 257 572 260 567 261 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1EF
@@ -8595,6 +8841,7 @@ SplineSet
  565 182 569 187 569 192 c 256
  569 196 566 200 560 202 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F0
@@ -8614,6 +8861,7 @@ SplineSet
  361 143 375 134 390 129 c 257
  414 167 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F1
@@ -8635,6 +8883,7 @@ SplineSet
  406 126 456 110 468 94 c 256
  476 84 476 26 476 8 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F2
@@ -8663,6 +8912,7 @@ SplineSet
  338 141 331 138 324 120 c 256
  322 115 322 111 322 107 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F3
@@ -8686,6 +8936,7 @@ SplineSet
  205 895 205 985 205 985 c 257
  188 985 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F4
@@ -8709,6 +8960,7 @@ SplineSet
  188 837 184 830 183 821 c 256
  183 808 197 804 206 804 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F5
@@ -8736,6 +8988,7 @@ SplineSet
  218 743 228 746 238 749 c 256
  241 749 244 750 247 750 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F6
@@ -8758,6 +9011,7 @@ SplineSet
  214 684 217 683 217 669 c 256
  217 656 217 577 217 577 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F7
@@ -8775,6 +9029,7 @@ SplineSet
  206 674 192 686 176 686 c 256
  160 686 146 674 146 660 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F8
@@ -8800,6 +9055,7 @@ SplineSet
  115 844 131 818 136 815 c 256
  137 815 138 814 139 814 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1F9
@@ -8825,6 +9081,7 @@ SplineSet
  78 814 81 808 86 805 c 256
  87 805 88 804 89 804 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1FA
@@ -8842,6 +9099,7 @@ SplineSet
  12 846 5 835 5 822 c 256
  5 803 19 787 34 787 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1FB
@@ -8869,6 +9127,7 @@ SplineSet
  58 621 59 626 59 632 c 258
  59 636 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1FC
@@ -8896,6 +9155,7 @@ SplineSet
  171 464 149 475 139 479 c 256
  132 482 123 483 113 483 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1FD
@@ -8918,6 +9178,7 @@ SplineSet
  134 302 158 321 165 347 c 257
  208 347 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1FE
@@ -8940,6 +9201,7 @@ SplineSet
  46 225 45 216 43 207 c 257
  50 207 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE1FF
@@ -8962,6 +9224,7 @@ SplineSet
  88 172 87 157 86 148 c 257
  92 148 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE200
@@ -8978,6 +9241,7 @@ SplineSet
  415 934 401 919 401 902 c 257
  464 902 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE201
@@ -8994,6 +9258,7 @@ SplineSet
  415 812 401 798 401 780 c 257
  464 780 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE202
@@ -9010,6 +9275,7 @@ SplineSet
  409 717 395 703 395 686 c 257
  457 686 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE203
@@ -9026,6 +9292,7 @@ SplineSet
  511 467 497 453 497 435 c 257
  560 435 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE204
@@ -9042,6 +9309,7 @@ SplineSet
  506 374 492 360 492 342 c 257
  555 342 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE205
@@ -9058,6 +9326,7 @@ SplineSet
  421 934 410 927 405 917 c 257
  460 917 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE206
@@ -9074,6 +9343,7 @@ SplineSet
  420 812 409 805 404 794 c 257
  461 794 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE207
@@ -9090,6 +9360,7 @@ SplineSet
  414 717 404 710 398 700 c 257
  454 700 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE208
@@ -9106,6 +9377,7 @@ SplineSet
  516 467 506 460 501 450 c 257
  556 450 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE209
@@ -9122,6 +9394,7 @@ SplineSet
  511 374 500 367 495 356 c 257
  552 356 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE20A
@@ -9140,6 +9413,7 @@ SplineSet
  463 893 464 897 464 902 c 256
  464 919 450 934 433 934 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE20B
@@ -9158,6 +9432,7 @@ SplineSet
  401 775 402 770 404 766 c 257
  461 766 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE20C
@@ -9176,6 +9451,7 @@ SplineSet
  454 672 l 257
  456 676 457 681 457 686 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE20D
@@ -9194,6 +9470,7 @@ SplineSet
  559 426 560 430 560 435 c 256
  560 453 546 467 528 467 c 256
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE20E
@@ -9212,6 +9489,7 @@ SplineSet
  506 374 492 360 492 342 c 256
  492 337 493 332 495 328 c 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE20F
@@ -9236,6 +9514,7 @@ SplineSet
  400 941 399 940 398 940 c 257
  398 940 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE210
@@ -9259,6 +9538,7 @@ SplineSet
  397 857 l 257
  396 856 394 856 393 856 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE211
@@ -9283,6 +9563,7 @@ SplineSet
  418 817 416 816 415 816 c 257
  415 816 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE212
@@ -9306,6 +9587,7 @@ SplineSet
  397 735 l 257
  396 734 394 734 393 734 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE213
@@ -9330,6 +9612,7 @@ SplineSet
  384 636 382 635 381 635 c 257
  381 635 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE214
@@ -9354,6 +9637,7 @@ SplineSet
  474 592 472 592 471 592 c 257
  471 592 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE215
@@ -9378,6 +9662,7 @@ SplineSet
  496 545 495 545 493 545 c 257
  493 545 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE216
@@ -9401,6 +9686,7 @@ SplineSet
  413 447 l 257
  412 446 411 446 410 446 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE217
@@ -9424,6 +9710,7 @@ SplineSet
  492 392 l 257
  491 391 489 391 488 391 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE218
@@ -9448,6 +9735,7 @@ SplineSet
  484 297 482 296 481 296 c 257
  481 296 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE219
@@ -9472,6 +9760,7 @@ SplineSet
  501 228 500 228 498 228 c 257
  498 228 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE21A
@@ -9496,6 +9785,7 @@ SplineSet
  463 159 462 158 461 158 c 257
  461 158 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE21B
@@ -9520,6 +9810,7 @@ SplineSet
  362 136 361 135 359 135 c 257
  359 135 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE21C
@@ -9544,6 +9835,7 @@ SplineSet
  451 88 449 87 448 87 c 257
  448 87 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE21D
@@ -9568,6 +9860,7 @@ SplineSet
  383 55 381 54 380 54 c 257
  380 54 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE21E
@@ -9591,6 +9884,7 @@ SplineSet
  213 856 213 855 212 854 c 256
  211 853 210 853 209 853 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE21F
@@ -9614,6 +9908,7 @@ SplineSet
  241 804 241 803 240 802 c 256
  239 801 237 801 236 801 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE220
@@ -9638,6 +9933,7 @@ SplineSet
  253 735 251 735 250 735 c 257
  250 735 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE221
@@ -9661,6 +9957,7 @@ SplineSet
  203 680 l 257
  202 679 200 679 199 679 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE222
@@ -9685,6 +9982,7 @@ SplineSet
  204 630 203 630 202 630 c 257
  202 630 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE223
@@ -9709,6 +10007,7 @@ SplineSet
  120 815 119 814 118 814 c 257
  118 814 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE224
@@ -9732,6 +10031,7 @@ SplineSet
  68 802 l 257
  67 801 66 801 64 801 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE225
@@ -9755,6 +10055,7 @@ SplineSet
  9 785 l 257
  8 784 6 783 5 783 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE226
@@ -9779,6 +10080,7 @@ SplineSet
  19 696 17 696 16 696 c 257
  16 696 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE227
@@ -9803,6 +10105,7 @@ SplineSet
  107 426 105 425 104 425 c 257
  104 425 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE228
@@ -9827,6 +10130,7 @@ SplineSet
  55 297 54 296 52 296 c 257
  52 296 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE229
@@ -9851,6 +10155,7 @@ SplineSet
  106 215 105 215 103 215 c 257
  103 215 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE22A
@@ -9875,6 +10180,7 @@ SplineSet
  132 156 130 156 129 156 c 257
  129 156 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE280
@@ -10190,6 +10496,7 @@ SplineSet
  189 915 182 908 182 899 c 258
  182 874 l 258
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE281
@@ -10222,6 +10529,7 @@ SplineSet
  16 886 14 887 13 888 c 257
  13 888 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE282
@@ -10240,6 +10548,7 @@ SplineSet
  18 919 25 910 35 909 c 257
  35 909 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE283
@@ -10258,6 +10567,7 @@ SplineSet
  77 878 90 866 106 866 c 257
  106 866 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE284
@@ -10276,6 +10586,7 @@ SplineSet
  63 781 82 763 104 763 c 257
  104 763 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE285
@@ -10294,6 +10605,7 @@ SplineSet
  168 744 157 756 143 756 c 257
  143 756 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE286
@@ -10312,6 +10624,7 @@ SplineSet
  63 632 82 614 104 614 c 257
  104 614 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE287
@@ -10330,6 +10643,7 @@ SplineSet
  63 530 82 512 104 512 c 257
  104 512 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE288
@@ -10349,6 +10663,7 @@ SplineSet
  184 915 191 922 191 931 c 258
  191 956 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE289
@@ -10368,6 +10683,7 @@ SplineSet
  189 915 182 908 182 899 c 258
  182 874 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE28A
@@ -10387,6 +10703,7 @@ SplineSet
  172 832 179 839 179 848 c 258
  179 873 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE28B
@@ -10405,6 +10722,7 @@ SplineSet
  188 463 l 257
  188 467 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE28C
@@ -10422,6 +10740,7 @@ SplineSet
  156 459 l 257
  156 415 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE28D
@@ -10439,6 +10758,7 @@ SplineSet
  119 459 l 257
  119 415 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE28E
@@ -10457,6 +10777,7 @@ SplineSet
  119 411 l 257
  119 407 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE28F
@@ -10476,6 +10797,7 @@ SplineSet
  24 313 31 320 31 329 c 258
  31 354 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE290
@@ -10495,6 +10817,7 @@ SplineSet
  24 255 31 261 31 270 c 258
  31 295 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE291
@@ -10514,6 +10837,7 @@ SplineSet
  24 196 31 203 31 211 c 258
  31 236 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE292
@@ -10533,6 +10857,7 @@ SplineSet
  41 281 36 275 36 269 c 258
  36 208 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE293
@@ -10551,6 +10876,7 @@ SplineSet
  145 313 127 331 104 331 c 257
  104 331 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE294
@@ -10569,6 +10895,7 @@ SplineSet
  145 211 127 229 104 229 c 257
  104 229 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE295
@@ -10593,6 +10920,7 @@ SplineSet
  42 163 37 159 37 153 c 258
  37 120 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE296
@@ -10611,6 +10939,7 @@ SplineSet
  145 109 127 127 104 127 c 257
  104 127 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE297
@@ -10631,6 +10960,7 @@ SplineSet
  36 66 29 64 24 59 c 258
  21 57 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE298
@@ -10651,6 +10981,7 @@ SplineSet
  18 54 l 257
  15 51 l 258
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE299
@@ -10671,6 +11002,7 @@ SplineSet
  13 891 14 891 49 879 c 257
  49 879 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE29A
@@ -10687,6 +11019,7 @@ SplineSet
  82 845 63 826 63 804 c 257
  145 804 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE29B
@@ -10703,6 +11036,7 @@ SplineSet
  82 696 63 677 63 655 c 257
  145 655 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE29C
@@ -10719,6 +11053,7 @@ SplineSet
  82 594 63 575 63 553 c 257
  145 553 l 257
 EndSplineSet
+Validated: 9
 EndChar
 
 StartChar: uniE29D
@@ -10736,6 +11071,7 @@ SplineSet
  82 331 63 313 63 290 c 257
  145 290 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE29E
@@ -10753,6 +11089,7 @@ SplineSet
  82 229 63 211 63 188 c 257
  145 188 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE29F
@@ -10770,6 +11107,7 @@ SplineSet
  82 127 63 109 63 86 c 257
  145 86 l 257
 EndSplineSet
+Validated: 5
 EndChar
 
 StartChar: uniE2A0
@@ -10792,6 +11130,7 @@ SplineSet
  44 983 l 257
  44 909 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A1
@@ -10819,6 +11158,7 @@ SplineSet
  122 914 l 257
  122 874 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A2
@@ -10851,6 +11191,7 @@ SplineSet
  129 833 l 257
  129 774 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A3
@@ -10873,6 +11214,7 @@ SplineSet
  152 750 l 257
  152 709 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A4
@@ -10905,6 +11247,7 @@ SplineSet
  129 684 l 257
  129 625 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A5
@@ -10937,6 +11280,7 @@ SplineSet
  129 582 l 257
  129 524 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A6
@@ -10954,6 +11298,7 @@ SplineSet
  178 967 l 257
  178 919 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A7
@@ -10971,6 +11316,7 @@ SplineSet
  200 911 l 257
  200 863 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A8
@@ -10988,6 +11334,7 @@ SplineSet
  166 884 l 257
  166 835 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2A9
@@ -11015,6 +11362,7 @@ SplineSet
  170 496 l 257
  170 467 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2AA
@@ -11032,6 +11380,7 @@ SplineSet
  175 456 l 257
  175 419 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2AB
@@ -11049,6 +11398,7 @@ SplineSet
  138 456 l 257
  138 419 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2AC
@@ -11076,6 +11426,7 @@ SplineSet
  141 408 l 257
  141 379 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2AD
@@ -11093,6 +11444,7 @@ SplineSet
  18 365 l 257
  18 316 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2AE
@@ -11110,6 +11462,7 @@ SplineSet
  18 306 l 257
  18 257 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2AF
@@ -11127,6 +11480,7 @@ SplineSet
  18 248 l 257
  18 199 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2B0
@@ -11144,6 +11498,7 @@ SplineSet
  50 277 l 257
  50 201 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2B1
@@ -11176,6 +11531,7 @@ SplineSet
  129 319 l 257
  129 261 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2B2
@@ -11208,6 +11564,7 @@ SplineSet
  129 217 l 257
  129 159 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2B3
@@ -11225,6 +11582,7 @@ SplineSet
  55 157 l 257
  55 115 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2B4
@@ -11257,6 +11615,7 @@ SplineSet
  129 115 l 257
  129 57 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2B5
@@ -11279,6 +11638,7 @@ SplineSet
  58 61 l 257
  58 24 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2B6
@@ -11301,6 +11661,7 @@ SplineSet
  36 30 l 257
  36 7 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE2B7
@@ -11328,6 +11689,7 @@ SplineSet
  46 882 l 257
  46 854 l 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE320
@@ -11447,6 +11809,7 @@ SplineSet
  319 595 321 593 321 591 c 256
  321 589 319 586 317 586 c 258
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE321
@@ -11464,6 +11827,7 @@ SplineSet
  4 972 27 994 55 994 c 256
  83 994 106 972 106 944 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE322
@@ -11481,6 +11845,7 @@ SplineSet
  155 972 178 994 206 994 c 256
  234 994 257 972 257 944 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE323
@@ -11498,6 +11863,7 @@ SplineSet
  155 836 178 860 206 860 c 256
  234 860 257 836 257 808 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE324
@@ -11515,6 +11881,7 @@ SplineSet
  155 703 178 725 206 725 c 256
  234 725 257 703 257 675 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE325
@@ -11532,6 +11899,7 @@ SplineSet
  155 535 178 558 206 558 c 256
  234 558 257 535 257 507 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE326
@@ -11549,6 +11917,7 @@ SplineSet
  155 401 178 423 206 423 c 256
  234 423 257 401 257 373 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE327
@@ -11566,6 +11935,7 @@ SplineSet
  124 264 139 280 159 280 c 256
  178 280 195 264 195 245 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE328
@@ -11583,6 +11953,7 @@ SplineSet
  219 264 235 280 254 280 c 256
  274 280 290 264 290 245 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE329
@@ -11600,6 +11971,7 @@ SplineSet
  124 162 139 177 159 177 c 256
  178 177 195 162 195 143 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE32A
@@ -11617,6 +11989,7 @@ SplineSet
  219 162 235 177 254 177 c 256
  274 177 290 162 290 143 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE32B
@@ -11634,6 +12007,7 @@ SplineSet
  147 74 178 92 206 92 c 256
  234 92 266 74 266 49 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE32C
@@ -11645,11 +12019,12 @@ GlyphClass: 2
 LayerCount: 2
 Fore
 SplineSet
-55 994 m 257
- 55 893 l 257
- 27 893 4 916 4 944 c 256
- 4 972 27 994 55 994 c 257
+55 994 m 261
+ 55 893 l 261
+ 27 893 4 916 4 944 c 260
+ 4 972 27 994 55 994 c 261
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE32D
@@ -11666,6 +12041,7 @@ SplineSet
  178 893 155 916 155 944 c 256
  155 972 178 994 206 994 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE32E
@@ -11682,6 +12058,7 @@ SplineSet
  178 757 155 780 155 808 c 256
  155 836 178 859 206 859 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE32F
@@ -11698,6 +12075,7 @@ SplineSet
  178 624 155 647 155 675 c 256
  155 703 178 725 206 725 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE330
@@ -11714,6 +12092,7 @@ SplineSet
  178 456 155 479 155 507 c 256
  155 535 178 558 206 558 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE331
@@ -11730,6 +12109,7 @@ SplineSet
  178 322 155 345 155 373 c 256
  155 401 178 423 206 423 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE332
@@ -11746,6 +12126,7 @@ SplineSet
  139 210 124 226 124 246 c 256
  124 265 139 280 159 280 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE333
@@ -11762,6 +12143,7 @@ SplineSet
  235 210 219 226 219 246 c 256
  219 265 235 280 255 280 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE334
@@ -11778,6 +12160,7 @@ SplineSet
  139 107 124 124 124 143 c 256
  124 163 139 178 159 178 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE335
@@ -11794,6 +12177,7 @@ SplineSet
  235 107 219 123 219 143 c 256
  219 162 235 177 255 177 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE336
@@ -11810,6 +12194,7 @@ SplineSet
  55 994 l 257
  83 994 106 972 106 944 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE337
@@ -11826,6 +12211,7 @@ SplineSet
  206 994 l 257
  234 994 257 972 257 944 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE338
@@ -11842,6 +12228,7 @@ SplineSet
  206 859 l 257
  234 859 257 836 257 808 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE339
@@ -11858,6 +12245,7 @@ SplineSet
  206 725 l 257
  234 725 257 703 257 675 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE33A
@@ -11874,6 +12262,7 @@ SplineSet
  206 558 l 257
  234 558 257 535 257 507 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE33B
@@ -11890,6 +12279,7 @@ SplineSet
  206 423 l 257
  234 423 257 401 257 373 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE33C
@@ -11906,6 +12296,7 @@ SplineSet
  159 280 l 257
  178 280 195 265 195 246 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE33D
@@ -11922,6 +12313,7 @@ SplineSet
  254 280 l 257
  273 280 290 265 290 246 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE33E
@@ -11938,6 +12330,7 @@ SplineSet
  159 177 l 257
  178 177 195 162 195 143 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE33F
@@ -11954,6 +12347,7 @@ SplineSet
  254 177 l 257
  273 177 290 162 290 143 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE340
@@ -11970,6 +12364,7 @@ SplineSet
  13 908 3 925 3 944 c 256
  3 963 13 978 29 987 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE341
@@ -11986,6 +12381,7 @@ SplineSet
  166 908 155 925 155 944 c 256
  155 963 166 978 181 987 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE342
@@ -12002,6 +12398,7 @@ SplineSet
  166 773 155 789 155 808 c 256
  155 827 166 843 181 852 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE343
@@ -12018,6 +12415,7 @@ SplineSet
  166 639 155 656 155 675 c 256
  155 694 166 709 181 718 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE344
@@ -12034,6 +12432,7 @@ SplineSet
  166 473 155 489 155 507 c 256
  155 526 166 543 181 552 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE345
@@ -12050,6 +12449,7 @@ SplineSet
  166 338 155 355 155 373 c 256
  155 392 166 408 181 417 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE346
@@ -12066,6 +12466,7 @@ SplineSet
  131 221 124 233 124 246 c 256
  124 258 131 269 142 275 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE347
@@ -12082,6 +12483,7 @@ SplineSet
  226 221 219 233 219 246 c 256
  219 258 226 269 237 275 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE348
@@ -12098,6 +12500,7 @@ SplineSet
  131 118 124 129 124 142 c 256
  124 155 131 166 142 172 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE349
@@ -12114,6 +12517,7 @@ SplineSet
  226 119 219 130 219 143 c 256
  219 156 226 167 237 173 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE34A
@@ -12130,6 +12534,7 @@ SplineSet
  96 978 106 963 106 944 c 256
  106 925 96 908 80 899 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE34B
@@ -12146,6 +12551,7 @@ SplineSet
  247 978 257 963 257 944 c 256
  257 925 247 908 232 899 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE34C
@@ -12162,6 +12568,7 @@ SplineSet
  247 844 257 827 257 808 c 256
  257 790 247 774 232 765 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE34D
@@ -12178,6 +12585,7 @@ SplineSet
  247 709 257 694 257 675 c 256
  257 656 247 639 232 630 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE34E
@@ -12194,6 +12602,7 @@ SplineSet
  247 542 257 526 257 507 c 256
  257 488 247 472 232 463 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE34F
@@ -12210,6 +12619,7 @@ SplineSet
  247 407 257 392 257 373 c 256
  257 354 247 337 232 328 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE350
@@ -12226,6 +12636,7 @@ SplineSet
  188 269 195 259 195 246 c 256
  195 233 188 221 177 215 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE351
@@ -12242,6 +12653,7 @@ SplineSet
  282 269 290 259 290 246 c 256
  290 233 282 221 272 215 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE352
@@ -12258,6 +12670,7 @@ SplineSet
  188 166 195 155 195 143 c 256
  195 130 188 118 177 112 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE353
@@ -12274,6 +12687,7 @@ SplineSet
  282 166 290 155 290 143 c 256
  290 130 282 118 272 112 c 257
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE354
@@ -12297,6 +12711,7 @@ SplineSet
  7 888 l 258
  6 887 4 887 3 887 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE355
@@ -12320,6 +12735,7 @@ SplineSet
  157 888 l 258
  156 887 155 887 154 887 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE356
@@ -12331,18 +12747,19 @@ GlyphClass: 2
 LayerCount: 2
 Fore
 SplineSet
-154 752 m 256
- 152 752 152 753 151 754 c 256
- 150 755 149 755 149 756 c 256
- 149 757 150 759 151 760 c 258
- 257 864 l 258
- 257 865 258 865 259 865 c 256
- 260 865 261 865 262 864 c 256
- 263 863 263 862 263 861 c 256
- 263 860 263 860 262 859 c 258
- 157 754 l 258
- 156 753 155 752 154 752 c 256
+154 752 m 260
+ 152 752 152 753 151 754 c 260
+ 150 755 149 755 149 756 c 260
+ 149 757 150 759 151 760 c 262
+ 257 864 l 262
+ 257 865 258 865 259 865 c 260
+ 260 865 261 865 262 864 c 260
+ 263 863 263 862 263 861 c 260
+ 263 860 263 860 262 859 c 262
+ 157 754 l 262
+ 156 753 155 752 154 752 c 260
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE357
@@ -12366,6 +12783,7 @@ SplineSet
  157 619 l 258
  156 618 155 619 154 619 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE358
@@ -12389,6 +12807,7 @@ SplineSet
  157 452 l 258
  156 451 155 451 154 451 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE359
@@ -12412,6 +12831,7 @@ SplineSet
  157 318 l 258
  156 317 155 317 154 317 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE35A
@@ -12435,6 +12855,7 @@ SplineSet
  121 203 l 258
  120 202 120 201 119 201 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE35B
@@ -12458,6 +12879,7 @@ SplineSet
  218 203 l 258
  217 202 216 201 215 201 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE35C
@@ -12481,6 +12903,7 @@ SplineSet
  121 102 l 258
  120 101 120 101 119 101 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE35D
@@ -12504,6 +12927,7 @@ SplineSet
  218 102 l 258
  217 101 216 101 215 101 c 256
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE3C0
@@ -12516,11 +12940,11 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-196 524 m 256
+196 524 m 260
  167 524 144 547 144 576 c 256
  144 605 167 628 196 628 c 256
  225 628 248 605 248 576 c 256
- 248 547 225 524 196 524 c 256
+ 248 547 225 524 196 524 c 260
 196 620 m 256
  171 620 152 601 152 576 c 256
  152 551 171 532 196 532 c 256
@@ -12564,6 +12988,7 @@ SplineSet
  303 505 305 503 305 501 c 256
  305 499 303 496 301 496 c 258
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE3C1
@@ -12576,17 +13001,18 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-196 896 m 256
- 167 896 144 919 144 948 c 256
- 144 977 167 1000 196 1000 c 256
- 225 1000 248 977 248 948 c 256
- 248 919 225 896 196 896 c 256
-196 992 m 256
- 171 992 152 973 152 948 c 256
- 152 923 171 904 196 904 c 256
- 221 904 240 923 240 948 c 256
- 240 973 221 992 196 992 c 256
+196 896 m 260
+ 167 896 144 919 144 948 c 260
+ 144 977 167 1000 196 1000 c 260
+ 225 1000 248 977 248 948 c 260
+ 248 919 225 896 196 896 c 260
+196 992 m 260
+ 171 992 152 973 152 948 c 260
+ 152 923 171 904 196 904 c 260
+ 221 904 240 923 240 948 c 260
+ 240 973 221 992 196 992 c 260
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE3C2
@@ -12599,17 +13025,18 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-52 834 m 256
- 23 834 0 857 0 886 c 256
- 0 915 23 938 52 938 c 256
- 81 938 104 915 104 886 c 256
- 104 857 81 834 52 834 c 256
-52 930 m 256
- 27 930 8 911 8 886 c 256
- 8 861 27 842 52 842 c 256
- 77 842 96 861 96 886 c 256
- 96 911 77 930 52 930 c 256
+52 834 m 260
+ 23 834 0 857 0 886 c 260
+ 0 915 23 938 52 938 c 260
+ 81 938 104 915 104 886 c 260
+ 104 857 81 834 52 834 c 260
+52 930 m 260
+ 27 930 8 911 8 886 c 260
+ 8 861 27 842 52 842 c 260
+ 77 842 96 861 96 886 c 260
+ 96 911 77 930 52 930 c 260
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE3C3
@@ -12622,17 +13049,18 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-196 772 m 256
- 167 772 144 795 144 824 c 256
- 144 853 167 876 196 876 c 256
- 225 876 248 853 248 824 c 256
- 248 795 225 772 196 772 c 256
-196 868 m 256
- 171 868 152 849 152 824 c 256
- 152 799 171 780 196 780 c 256
- 221 780 240 799 240 824 c 256
- 240 849 221 868 196 868 c 256
+196 772 m 260
+ 167 772 144 795 144 824 c 260
+ 144 853 167 876 196 876 c 260
+ 225 876 248 853 248 824 c 260
+ 248 795 225 772 196 772 c 260
+196 868 m 260
+ 171 868 152 849 152 824 c 260
+ 152 799 171 780 196 780 c 260
+ 221 780 240 799 240 824 c 260
+ 240 849 221 868 196 868 c 260
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE3C4
@@ -12645,17 +13073,18 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-52 710 m 256
- 23 710 0 733 0 762 c 256
- 0 791 23 814 52 814 c 256
- 81 814 104 791 104 762 c 256
- 104 733 81 710 52 710 c 256
-52 806 m 256
- 27 806 8 787 8 762 c 256
- 8 737 27 718 52 718 c 256
- 77 718 96 737 96 762 c 256
- 96 787 77 806 52 806 c 256
+52 710 m 260
+ 23 710 0 733 0 762 c 260
+ 0 791 23 814 52 814 c 260
+ 81 814 104 791 104 762 c 260
+ 104 733 81 710 52 710 c 260
+52 806 m 260
+ 27 806 8 787 8 762 c 260
+ 8 737 27 718 52 718 c 260
+ 77 718 96 737 96 762 c 260
+ 96 787 77 806 52 806 c 260
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE3C5
@@ -12668,17 +13097,18 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-52 310 m 256
- 23 310 0 333 0 362 c 256
- 0 391 23 414 52 414 c 256
- 81 414 104 391 104 362 c 256
- 104 333 81 310 52 310 c 256
-52 406 m 256
- 27 406 8 387 8 362 c 256
- 8 337 27 318 52 318 c 256
- 77 318 96 337 96 362 c 256
- 96 387 77 406 52 406 c 256
+52 310 m 260
+ 23 310 0 333 0 362 c 260
+ 0 391 23 414 52 414 c 260
+ 81 414 104 391 104 362 c 260
+ 104 333 81 310 52 310 c 260
+52 406 m 260
+ 27 406 8 387 8 362 c 260
+ 8 337 27 318 52 318 c 260
+ 77 318 96 337 96 362 c 260
+ 96 387 77 406 52 406 c 260
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE3C6
@@ -12691,17 +13121,18 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-196 124 m 256
- 167 124 144 147 144 176 c 256
- 144 205 167 228 196 228 c 256
- 225 228 248 205 248 176 c 256
- 248 147 225 124 196 124 c 256
-196 220 m 256
- 171 220 152 201 152 176 c 256
- 152 151 171 132 196 132 c 256
- 221 132 240 151 240 176 c 256
- 240 201 221 220 196 220 c 256
+196 124 m 260
+ 167 124 144 147 144 176 c 260
+ 144 205 167 228 196 228 c 260
+ 225 228 248 205 248 176 c 260
+ 248 147 225 124 196 124 c 260
+196 220 m 260
+ 171 220 152 201 152 176 c 260
+ 152 151 171 132 196 132 c 260
+ 221 132 240 151 240 176 c 260
+ 240 201 221 220 196 220 c 260
 EndSplineSet
+Validated: 1
 EndChar
 
 StartChar: uniE3C7
@@ -12714,16 +13145,1224 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
+196 0 m 260
+ 167 0 144 23 144 52 c 260
+ 144 81 167 104 196 104 c 260
+ 225 104 248 81 248 52 c 260
+ 248 23 225 0 196 0 c 260
+196 96 m 260
+ 171 96 152 77 152 52 c 260
+ 152 27 171 8 196 8 c 260
+ 221 8 240 27 240 52 c 260
+ 240 77 221 96 196 96 c 260
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3CD
+Encoding: 433 58317 432
+GlifName: uniE_3CD_
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 896 m 260
+ 167 896 144 919 144 948 c 260
+ 144 977 167 1000 196 1000 c 260
+ 225 1000 248 977 248 948 c 260
+ 248 919 225 896 196 896 c 260
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3CE
+Encoding: 434 58318 433
+GlifName: uniE_3CE_
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+52 834 m 256
+ 23 834 0 857 0 886 c 256
+ 0 915 23 938 52 938 c 256
+ 81 938 104 915 104 886 c 256
+ 104 857 81 834 52 834 c 256
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3CF
+Encoding: 435 58319 434
+GlifName: uniE_3CF_
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 772 m 256
+ 167 772 144 795 144 824 c 256
+ 144 853 167 876 196 876 c 256
+ 225 876 248 853 248 824 c 256
+ 248 795 225 772 196 772 c 256
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3D0
+Encoding: 436 58320 435
+GlifName: uniE_3D_0
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+52 710 m 260
+ 23 710 0 733 0 762 c 260
+ 0 791 23 814 52 814 c 260
+ 81 814 104 791 104 762 c 260
+ 104 733 81 710 52 710 c 260
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3D1
+Encoding: 437 58321 436
+GlifName: uniE_3D_1
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 648 m 260
+ 167 648 144 671 144 700 c 260
+ 144 729 167 752 196 752 c 260
+ 225 752 248 729 248 700 c 260
+ 248 671 225 648 196 648 c 260
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3D2
+Encoding: 438 58322 437
+GlifName: uniE_3D_2
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 524 m 260
+ 167 524 144 547 144 576 c 260
+ 144 605 167 628 196 628 c 260
+ 225 628 248 605 248 576 c 260
+ 248 547 225 524 196 524 c 260
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3D3
+Encoding: 439 58323 438
+GlifName: uniE_3D_3
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 372 m 256
+ 167 372 144 395 144 424 c 256
+ 144 453 167 476 196 476 c 256
+ 225 476 248 453 248 424 c 256
+ 248 395 225 372 196 372 c 256
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3D4
+Encoding: 440 58324 439
+GlifName: uniE_3D_4
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+52 310 m 260
+ 23 310 0 333 0 362 c 260
+ 0 391 23 414 52 414 c 260
+ 81 414 104 391 104 362 c 260
+ 104 333 81 310 52 310 c 260
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3D5
+Encoding: 441 58325 440
+GlifName: uniE_3D_5
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 248 m 260
+ 167 248 144 271 144 300 c 260
+ 144 329 167 352 196 352 c 260
+ 225 352 248 329 248 300 c 260
+ 248 271 225 248 196 248 c 260
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3D6
+Encoding: 442 58326 441
+GlifName: uniE_3D_6
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 124 m 260
+ 167 124 144 147 144 176 c 260
+ 144 205 167 228 196 228 c 260
+ 225 228 248 205 248 176 c 260
+ 248 147 225 124 196 124 c 260
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3D7
+Encoding: 443 58327 442
+GlifName: uniE_3D_7
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
 196 0 m 256
  167 0 144 23 144 52 c 256
  144 81 167 104 196 104 c 256
  225 104 248 81 248 52 c 256
  248 23 225 0 196 0 c 256
-196 96 m 256
- 171 96 152 77 152 52 c 256
- 152 27 171 8 196 8 c 256
- 221 8 240 27 240 52 c 256
- 240 77 221 96 196 96 c 256
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3DD
+Encoding: 444 58333 443
+GlifName: uniE_3DD
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 896 m 261
+ 167 896 144 919 144 948 c 256
+ 144 977 167 1000 196 1000 c 261
+ 196 896 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3DE
+Encoding: 445 58334 444
+GlifName: uniE_3DE
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+52 834 m 261
+ 23 834 0 857 0 886 c 256
+ 0 915 23 938 52 938 c 261
+ 52 834 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3DF
+Encoding: 446 58335 445
+GlifName: uniE_3DF
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 772 m 261
+ 167 772 144 795 144 824 c 256
+ 144 853 167 876 196 876 c 261
+ 196 772 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3E0
+Encoding: 447 58336 446
+GlifName: uniE_3E_0
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+52 710 m 261
+ 23 710 0 733 0 762 c 256
+ 0 791 23 814 52 814 c 261
+ 52 710 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3E1
+Encoding: 448 58337 447
+GlifName: uniE_3E_1
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 648 m 261
+ 167 648 144 671 144 700 c 256
+ 144 729 167 752 196 752 c 261
+ 196 648 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3E2
+Encoding: 449 58338 448
+GlifName: uniE_3E_2
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 523 m 261
+ 167 523 144 547 144 576 c 256
+ 144 605 167 627 196 627 c 261
+ 196 523 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3E3
+Encoding: 450 58339 449
+GlifName: uniE_3E_3
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 372 m 261
+ 167 372 144 395 144 424 c 256
+ 144 453 167 476 196 476 c 261
+ 196 372 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3E4
+Encoding: 451 58340 450
+GlifName: uniE_3E_4
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+52 310 m 261
+ 23 310 0 333 0 362 c 256
+ 0 391 23 414 52 414 c 261
+ 52 310 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3E5
+Encoding: 452 58341 451
+GlifName: uniE_3E_5
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 248 m 261
+ 167 248 144 271 144 300 c 256
+ 144 329 167 352 196 352 c 261
+ 196 248 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3E6
+Encoding: 453 58342 452
+GlifName: uniE_3E_6
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 124 m 261
+ 167 124 144 147 144 176 c 256
+ 144 205 167 228 196 228 c 261
+ 196 124 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3E7
+Encoding: 454 58343 453
+GlifName: uniE_3E_7
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: H
+LayerCount: 2
+Fore
+SplineSet
+196 0 m 261
+ 167 0 144 23 144 52 c 256
+ 144 81 167 104 196 104 c 261
+ 196 0 l 261
+EndSplineSet
+Validated: 1
+EndChar
+
+StartChar: uniE3ED
+Encoding: 455 58349 454
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+196 896 m 261
+ 225 896 248 919 248 948 c 256
+ 248 977 225 1000 196 1000 c 261
+ 196 896 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3EE
+Encoding: 456 58350 455
+Width: 0
+VWidth: 0
+GlyphClass: 2
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+52 834 m 261
+ 81 834 104 857 104 886 c 256
+ 104 915 81 938 52 938 c 261
+ 52 834 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3EF
+Encoding: 457 58351 456
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+202 34 m 1
+ 202 0 l 1
+ 190 0 l 1
+ 190 34 l 1
+ 156 34 l 1
+ 156 46 l 1
+ 190 46 l 1
+ 190 80 l 1
+ 202 80 l 1
+ 202 46 l 1
+ 236 46 l 1
+ 236 34 l 1
+ 202 34 l 1
+EndSplineSet
+EndChar
+
+StartChar: uniE3F0
+Encoding: 458 58352 457
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+247 34 m 1
+ 247 0 l 1
+ 235 0 l 1
+ 235 34 l 1
+ 201 34 l 1
+ 201 46 l 1
+ 235 46 l 1
+ 235 80 l 1
+ 247 80 l 1
+ 247 46 l 1
+ 281 46 l 1
+ 281 34 l 1
+ 247 34 l 1
+157 34 m 1
+ 157 0 l 1
+ 145 0 l 1
+ 145 34 l 1
+ 111 34 l 1
+ 111 46 l 1
+ 145 46 l 1
+ 145 80 l 1
+ 157 80 l 1
+ 157 46 l 1
+ 191 46 l 1
+ 191 34 l 1
+ 157 34 l 1
+EndSplineSet
+EndChar
+
+StartChar: uniE3F1
+Encoding: 459 58353 458
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+196 772 m 261
+ 225 772 248 795 248 824 c 256
+ 248 853 225 876 196 876 c 261
+ 196 772 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3F2
+Encoding: 460 58354 459
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+52 710 m 257
+ 81 710 104 733 104 762 c 256
+ 104 791 81 814 52 814 c 257
+ 52 710 l 257
+EndSplineSet
+EndChar
+
+StartChar: uniE3F3
+Encoding: 461 58355 460
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+196 648 m 261
+ 225 648 248 671 248 700 c 256
+ 248 729 225 752 196 752 c 261
+ 196 648 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3F4
+Encoding: 462 58356 461
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+196 524 m 261
+ 225 524 248 547 248 576 c 256
+ 248 605 225 628 196 628 c 261
+ 196 524 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3F5
+Encoding: 463 58357 462
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+196 372 m 261
+ 225 372 248 395 248 424 c 256
+ 248 453 225 476 196 476 c 261
+ 196 372 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3F6
+Encoding: 464 58358 463
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+52 310 m 261
+ 81 310 104 333 104 362 c 256
+ 104 391 81 414 52 414 c 261
+ 52 310 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3F7
+Encoding: 465 58359 464
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+196 248 m 261
+ 225 248 248 271 248 300 c 256
+ 248 329 225 352 196 352 c 261
+ 196 248 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3FD
+Encoding: 466 58365 465
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+196 124 m 261
+ 225 124 248 147 248 176 c 256
+ 248 205 225 228 196 228 c 261
+ 196 124 l 261
+EndSplineSet
+EndChar
+
+StartChar: uniE3FE
+Encoding: 467 58366 466
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+196 0 m 257
+ 225 0 248 23 248 52 c 256
+ 248 81 225 104 196 104 c 257
+ 196 0 l 257
+EndSplineSet
+EndChar
+
+StartChar: uniE3FF
+Encoding: 468 58367 467
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+170 902.823636097 m 5
+ 154.386254443 911.733790831 144 928.512166575 144 948 c 4
+ 144 967.487833425 154.386254443 984.266209169 170 993.176363903 c 5
+ 170 902.823636097 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE400
+Encoding: 469 58368 468
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+26 840.823242188 m 5
+ 10.38671875 849.733398438 0 866.51171875 0 886 c 4
+ 0 905.48828125 10.38671875 922.266601562 26 931.176757812 c 5
+ 26 840.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE401
+Encoding: 470 58369 469
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+170 778.823242188 m 5
+ 154.38671875 787.733398438 144 804.51171875 144 824 c 4
+ 144 843.48828125 154.38671875 860.266601562 170 869.176757812 c 5
+ 170 778.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE402
+Encoding: 471 58370 470
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+26 716.823242188 m 5
+ 10.38671875 725.733398438 0 742.51171875 0 762 c 4
+ 0 781.48828125 10.38671875 798.266601562 26 807.176757812 c 5
+ 26 716.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE403
+Encoding: 472 58371 471
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+170 654.823242188 m 5
+ 154.38671875 663.733398438 144 680.51171875 144 700 c 4
+ 144 719.48828125 154.38671875 736.266601562 170 745.176757812 c 5
+ 170 654.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE404
+Encoding: 473 58372 472
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+170 530.823242188 m 5
+ 154.38671875 539.733398438 144 556.51171875 144 576 c 4
+ 144 595.48828125 154.38671875 612.266601562 170 621.176757812 c 5
+ 170 530.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE405
+Encoding: 474 58373 473
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+170 378.823242188 m 5
+ 154.38671875 387.733398438 144 404.51171875 144 424 c 4
+ 144 443.48828125 154.38671875 460.266601562 170 469.176757812 c 5
+ 170 378.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE406
+Encoding: 475 58374 474
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+26 316.823242188 m 5
+ 10.38671875 325.733398438 0 342.51171875 0 362 c 4
+ 0 381.48828125 10.38671875 398.266601562 26 407.176757812 c 5
+ 26 316.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE407
+Encoding: 476 58375 475
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+170 254.823242188 m 5
+ 154.38671875 263.733398438 144 280.51171875 144 300 c 4
+ 144 319.48828125 154.38671875 336.266601562 170 345.176757812 c 5
+ 170 254.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE40D
+Encoding: 477 58381 476
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+170 130.823242188 m 5
+ 154.38671875 139.733398438 144 156.51171875 144 176 c 4
+ 144 195.48828125 154.38671875 212.266601562 170 221.176757812 c 5
+ 170 130.823242188 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE40E
+Encoding: 478 58382 477
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+170 6.8232421875 m 5
+ 154.38671875 15.7333984375 144 32.51171875 144 52 c 4
+ 144 71.48828125 154.38671875 88.2666015625 170 97.1767578125 c 5
+ 170 6.8232421875 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE40F
+Encoding: 479 58383 478
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+222 993.176363903 m 5
+ 237.613745557 984.266209169 248 967.487833425 248 948 c 4
+ 248 928.512166575 237.613745557 911.733790831 222 902.823636097 c 5
+ 222 993.176363903 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE410
+Encoding: 480 58384 479
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+78 931.176757812 m 5
+ 93.61328125 922.266601562 104 905.48828125 104 886 c 4
+ 104 866.51171875 93.61328125 849.733398438 78 840.823242188 c 5
+ 78 931.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE411
+Encoding: 481 58385 480
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+212 869.176757812 m 5
+ 227.61328125 860.266601562 238 843.48828125 238 824 c 4
+ 238 804.51171875 227.61328125 787.733398438 212 778.823242188 c 5
+ 212 869.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE412
+Encoding: 482 58386 481
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+78 807.176757812 m 5
+ 93.61328125 798.266601562 104 781.48828125 104 762 c 4
+ 104 742.51171875 93.61328125 725.733398438 78 716.823242188 c 5
+ 78 807.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE413
+Encoding: 483 58387 482
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+222 745.176757812 m 5
+ 237.61328125 736.266601562 248 719.48828125 248 700 c 4
+ 248 680.51171875 237.61328125 663.733398438 222 654.823242188 c 5
+ 222 745.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE414
+Encoding: 484 58388 483
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+222 621.176757812 m 5
+ 237.61328125 612.266601562 248 595.48828125 248 576 c 4
+ 248 556.51171875 237.61328125 539.733398438 222 530.823242188 c 5
+ 222 621.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE415
+Encoding: 485 58389 484
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+222 469.176757812 m 5
+ 237.61328125 460.266601562 248 443.48828125 248 424 c 4
+ 248 404.51171875 237.61328125 387.733398438 222 378.823242188 c 5
+ 222 469.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE416
+Encoding: 486 58390 485
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+78 407.176757812 m 5
+ 93.61328125 398.266601562 104 381.48828125 104 362 c 4
+ 104 342.51171875 93.61328125 325.733398438 78 316.823242188 c 5
+ 78 407.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE417
+Encoding: 487 58391 486
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+222 345.176757812 m 5
+ 237.61328125 336.266601562 248 319.48828125 248 300 c 4
+ 248 280.51171875 237.61328125 263.733398438 222 254.823242188 c 5
+ 222 345.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE41D
+Encoding: 488 58397 487
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+222 221.176757812 m 5
+ 237.61328125 212.266601562 248 195.48828125 248 176 c 4
+ 248 156.51171875 237.61328125 139.733398438 222 130.823242188 c 5
+ 222 221.176757812 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE41E
+Encoding: 489 58398 488
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+222 97.1767578125 m 5
+ 237.61328125 88.2666015625 248 71.48828125 248 52 c 4
+ 248 32.51171875 237.61328125 15.7333984375 222 6.8232421875 c 5
+ 222 97.1767578125 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE41F
+Encoding: 490 58399 489
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+144 892 m 260
+ 142 892 142 893 141 894 c 260
+ 140 895 139 895 139 896 c 260
+ 139 897 140 899 141 900 c 262
+ 247 1004 l 262
+ 247 1005 248 1005 249 1005 c 260
+ 250 1005 251 1005 252 1004 c 260
+ 253 1003 253 1002 253 1001 c 260
+ 253 1000 253 1000 252 999 c 262
+ 147 894 l 262
+ 146 893 145 892 144 892 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE420
+Encoding: 491 58400 490
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+5 824 m 260
+ 3 824 3 825 2 826 c 260
+ 1 827 0 827 0 828 c 260
+ 0 829 1 831 2 832 c 262
+ 108 936 l 262
+ 108 937 109 937 110 937 c 260
+ 111 937 112 937 113 936 c 260
+ 114 935 114 934 114 933 c 260
+ 114 932 114 932 113 931 c 262
+ 8 826 l 262
+ 7 825 6 824 5 824 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE421
+Encoding: 492 58401 491
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+145 764 m 256
+ 143 764 143 765 142 766 c 256
+ 141 767 140 767 140 768 c 256
+ 140 769 141 771 142 772 c 258
+ 248 876 l 258
+ 248 877 249 877 250 877 c 256
+ 251 877 252 877 253 876 c 256
+ 254 875 254 874 254 873 c 256
+ 254 872 254 872 253 871 c 258
+ 148 766 l 258
+ 147 765 146 764 145 764 c 256
+EndSplineSet
+EndChar
+
+StartChar: uniE422
+Encoding: 493 58402 492
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+5 704 m 260
+ 3 704 3 705 2 706 c 260
+ 1 707 0 707 0 708 c 260
+ 0 709 1 711 2 712 c 262
+ 108 816 l 262
+ 108 817 109 817 110 817 c 260
+ 111 817 112 817 113 816 c 260
+ 114 815 114 814 114 813 c 260
+ 114 812 114 812 113 811 c 262
+ 8 706 l 262
+ 7 705 6 704 5 704 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE423
+Encoding: 494 58403 493
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+145 644 m 260
+ 143 644 143 645 142 646 c 260
+ 141 647 140 647 140 648 c 260
+ 140 649 141 651 142 652 c 262
+ 248 756 l 262
+ 248 757 249 757 250 757 c 260
+ 251 757 252 757 253 756 c 260
+ 254 755 254 754 254 753 c 260
+ 254 752 254 752 253 751 c 262
+ 148 646 l 262
+ 147 645 146 644 145 644 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE424
+Encoding: 495 58404 494
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+145 521 m 260
+ 143 521 143 522 142 523 c 260
+ 141 524 140 524 140 525 c 260
+ 140 526 141 528 142 529 c 262
+ 248 633 l 262
+ 248 634 249 634 250 634 c 260
+ 251 634 252 634 253 633 c 260
+ 254 632 254 631 254 630 c 260
+ 254 629 254 629 253 628 c 262
+ 148 523 l 262
+ 147 522 146 521 145 521 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE425
+Encoding: 496 58405 495
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+145 365 m 260
+ 143 365 143 366 142 367 c 260
+ 141 368 140 368 140 369 c 260
+ 140 370 141 372 142 373 c 262
+ 248 477 l 262
+ 248 478 249 478 250 478 c 260
+ 251 478 252 478 253 477 c 260
+ 254 476 254 475 254 474 c 260
+ 254 473 254 473 253 472 c 262
+ 148 367 l 262
+ 147 366 146 365 145 365 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE426
+Encoding: 497 58406 496
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+5 304 m 256
+ 3 304 3 305 2 306 c 256
+ 1 307 0 307 0 308 c 256
+ 0 309 1 311 2 312 c 258
+ 108 416 l 258
+ 108 417 109 417 110 417 c 256
+ 111 417 112 417 113 416 c 256
+ 114 415 114 414 114 413 c 256
+ 114 412 114 412 113 411 c 258
+ 8 306 l 258
+ 7 305 6 304 5 304 c 256
+EndSplineSet
+EndChar
+
+StartChar: uniE427
+Encoding: 498 58407 497
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+145 241 m 260
+ 143 241 143 242 142 243 c 260
+ 141 244 140 244 140 245 c 260
+ 140 246 141 248 142 249 c 262
+ 248 353 l 262
+ 248 354 249 354 250 354 c 260
+ 251 354 252 354 253 353 c 260
+ 254 352 254 351 254 350 c 260
+ 254 349 254 349 253 348 c 262
+ 148 243 l 262
+ 147 242 146 241 145 241 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE42D
+Encoding: 499 58412 498
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+145 120 m 260
+ 143 120 143 121 142 122 c 260
+ 141 123 140 123 140 124 c 260
+ 140 125 141 127 142 128 c 262
+ 248 232 l 262
+ 248 233 249 233 250 233 c 260
+ 251 233 252 233 253 232 c 260
+ 254 231 254 230 254 229 c 260
+ 254 228 254 228 253 227 c 262
+ 148 122 l 262
+ 147 121 146 120 145 120 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE42E
+Encoding: 500 58413 499
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+143 0 m 256
+ 141 0 141 1 140 2 c 256
+ 139 3 138 3 138 4 c 256
+ 138 5 139 7 140 8 c 258
+ 246 112 l 258
+ 246 113 247 113 248 113 c 256
+ 249 113 250 113 251 112 c 256
+ 252 111 252 110 252 109 c 256
+ 252 108 252 108 251 107 c 258
+ 146 2 l 258
+ 145 1 144 0 143 0 c 256
 EndSplineSet
 EndChar
 EndChars
