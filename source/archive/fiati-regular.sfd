@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1578249596
-ModificationTime: 1579171954
+ModificationTime: 1579182924
 PfmFamily: 16
 TTFWeight: 400
 TTFWidth: 5
@@ -73,9 +73,9 @@ p5
 sS'openTypeOS2WeightClass'
 p6
 I400
-sS'openTypeOS2TypoDescender'
+sS'openTypeOS2WidthClass'
 p7
-I-2012
+I5
 sS'capHeight'
 p8
 I475
@@ -182,313 +182,313 @@ sS'recorderRH2ndDoubleHoleRightQuarterClosedLeft'
 p58
 S'uniE349'
 p59
-sS'saxophoneRH2ndFingerTrill'
-p60
-S'uniE2B2'
-p61
 sS'bassoonLTHighATrill'
-p62
+p60
 S'uniE220'
-p63
+p61
 sS'clarinetRHFTrill'
-p64
+p62
 S'uniE0F0'
-p65
+p63
 sS'oboeRH2ndFingerQuarterClosedLeft'
-p66
+p64
 S'uniE16E'
-p67
+p65
 sS'bassoonLHHighEFlatClosed'
-p68
+p66
 S'uniE1E4'
-p69
+p67
 sS'clarinetRH3rdSideClosed'
-p70
+p68
 S'uniE0B0'
-p71
+p69
 sS'oboeRH3rdFingerHalfClosedRight'
-p72
+p70
 S'uniE16A'
-p73
+p71
 sS'clarinetRegisterTrill'
-p74
+p72
 S'uniE0D9'
-p75
+p73
 sS'bassoonLTHighDClosed'
-p76
+p74
 S'uniE1F3'
-p77
+p75
 sS'oboeRH3rdFingerTrill'
-p78
+p76
 S'uniE189'
-p79
+p77
 sS'oboeRH3rdFingerRingOnly'
-p80
+p78
 S'uniE15F'
-p81
+p79
 sS'fluteRH2ndFingerRingOnly'
-p82
+p80
 S'uniE022'
-p83
+p81
 sS'recorderLHThumbClosed'
-p84
+p82
 S'uniE321'
-p85
+p83
 sS'clarinetRH3rdFingerQuarterClosedLeft'
-p86
+p84
 S'uniE0D2'
-p87
+p85
 sS'saxophoneLHLowBTrill'
-p88
+p86
 S'uniE2AB'
-p89
+p87
 sS'fluteRH3rdFingerHalfClosedLeft'
-p90
+p88
 S'uniE029'
-p91
+p89
 sS'saxophoneLHGSharpClosed'
-p92
+p90
 S'uniE28B'
-p93
+p91
 sS'clarinetLH2ndFingerHalfClosedRight'
-p94
+p92
 S'uniE0C8'
-p95
+p93
 sS'clarinetRHGSharpTrill'
-p96
+p94
 S'uniE0EE'
-p97
+p95
 sS'recorderLH1stFingerQuarterClosedRight'
-p98
+p96
 S'uniE34B'
-p99
+p97
 sS'clarinetRHBTrill'
-p100
+p98
 S'uniE0EB'
-p101
+p99
 sS'recorderLH1stFingerTrill'
-p102
+p100
 S'uniE355'
-p103
-sS'saxophoneBaritoneLHLowAOpen'
-p104
-S'uniE281'
-p105
+p101
 sS'clarinetRH1stSideClosed'
-p106
+p102
 S'uniE0AE'
-p107
+p103
 sS'clarinetRHFSharpClosed'
-p108
+p104
 S'uniE0B6'
-p109
+p105
 sS'clarinetLH1stFingerQuarterClosedRight'
-p110
+p106
 S'uniE0D3'
-p111
+p107
 sS'fluteRHGizmoClosed'
-p112
+p108
 S'uniE017'
-p113
+p109
 sS'recorderRH2ndDoubleHoleRightHalfClosedRight'
-p114
+p110
 S'uniE33F'
-p115
+p111
 sS'fluteRH3rdFingerQuarterClosedRight'
-p116
+p112
 S'uniE03B'
-p117
+p113
 sS'fluteKingmaDUpLeverClosed'
-p118
+p114
 S'uniE01E'
-p119
+p115
 sS'fluteBFoot'
-p120
+p116
 S'uniE002'
-p121
+p117
 sS'oboeLH3rdFingerRingOnly'
-p122
+p118
 S'uniE15C'
-p123
+p119
 sS'recorderLHThumbHalfClosedLeft'
-p124
+p120
 S'uniE32C'
-p125
+p121
 sS'oboeRHFTrill'
-p126
+p122
 S'uniE188'
-p127
+p123
 sS'oboeLH1stFingerHalfClosed'
-p128
+p124
 S'uniE160'
-p129
+p125
 sS'bassoonLHHighEFlatTrill'
-p130
+p126
 S'uniE211'
-p131
+p127
 sS'fluteRH1stFingerRingOnly'
-p132
+p128
 S'uniE021'
-p133
+p129
 sS'bassoonRH1stFingerHalfClosed'
-p134
+p130
 S'uniE203'
-p135
+p131
 sS'saxophoneRH2ndFingerClosed'
-p136
+p132
 S'uniE294'
-p137
+p133
 sS'fluteRH2ndFingerTrill'
-p138
+p134
 S'uniE046'
-p139
+p135
 sS'bassoonRHCSharpTrillClosed'
-p140
+p136
 S'uniE1EA'
-p141
+p137
 sS'saxophoneLHGSharpTrill'
-p142
+p138
 S'uniE2A9'
-p143
+p139
 sS'clarinetLH2ndFingerRingOnly'
-p144
+p140
 S'uniE0BC'
-p145
+p141
 sS'oboeLH2ndFingerQuarterClosedRight'
-p146
+p142
 S'uniE170'
-p147
+p143
 sS'saxophoneRHBFlatSideTrill'
-p148
+p144
 S'uniE2AF'
-p149
+p145
 sS'saxophoneLHFrontFClosed'
-p150
+p146
 S'uniE283'
-p151
+p147
 sS'fluteKingmaDUpLeverTrill'
-p152
+p148
 S'uniE054'
-p153
+p149
 sS'clarinetRegisterClosed'
-p154
+p150
 S'uniE0A2'
-p155
+p151
 sS'clarinetRH1stFingerRingOnly'
-p156
+p152
 S'uniE0BE'
-p157
+p153
+sS'saxophoneLH2ndFingerClosed'
+p154
+S'uniE286'
+p155
 sS'oboeRHLowEFlatKeyClosed'
-p158
+p156
 S'uniE159'
-p159
+p157
 sS'oboeLH2ndFingerQuarterClosedLeft'
-p160
+p158
 S'uniE16B'
-p161
+p159
 sS'saxophoneRHHighFSharpClosed'
-p162
+p160
 S'uniE292'
-p163
+p161
 sS'bassoonLTHighBTrill'
-p164
+p162
 S'uniE21F'
-p165
+p163
 sS'clarinetRHGSharpClosed'
-p166
+p164
 S'uniE0B7'
-p167
+p165
 sS'fluteRH3rdFingerClosed'
-p168
+p166
 S'uniE012'
-p169
+p167
 sS'recorderRH1stFingerHalfClosedRight'
-p170
+p168
 S'uniE33A'
-p171
+p169
 sS'fluteRHDTrillTrill'
-p172
+p170
 S'uniE045'
-p173
+p171
 sS'oboeRH2ndFingerHalfClosedRight'
-p174
+p172
 S'uniE169'
-p175
+p173
 sS'saxophoneLHOctaveClosed'
-p176
+p174
 S'uniE282'
-p177
+p175
 sS'clarinetLHGSharpClosed'
-p178
+p176
 S'uniE0A5'
-p179
+p177
 sS'clarinetLH1stFingerHalfClosedRight'
-p180
+p178
 S'uniE0C7'
-p181
+p179
 sS'bassoonRTLowFSharpClosed'
-p182
+p180
 S'uniE1FE'
-p183
+p181
 sS'recorderLH2ndFingerHalfClosedRight'
-p184
+p182
 S'uniE338'
-p185
+p183
 sS'oboeRH1stFingerRingOnly'
-p186
+p184
 S'uniE15D'
-p187
+p185
 sS'oboeRHFClosed'
-p188
+p186
 S'uniE154'
-p189
+p187
 sS'clarinetRH3rdFingerHalfClosedRight'
-p190
+p188
 S'uniE0CC'
-p191
+p189
 sS'oboeLH2ndFingerHalfClosedLeft'
-p192
+p190
 S'uniE161'
-p193
+p191
 sS'clarinetRHFSharpTrill'
-p194
+p192
 S'uniE0ED'
-p195
+p193
 sS'fluteRH1stFingerClosed'
-p196
+p194
 S'uniE00E'
-p197
+p195
 sS'bassoonLH2ndFingerClosed'
-p198
+p196
 S'uniE1E5'
-p199
+p197
 sS'clarinetChart'
-p200
+p198
 S'uniE0A0'
-p201
+p199
 sS'bassoonRTAFlatTrill'
-p202
+p200
 S'uniE22A'
-p203
+p201
 sS'recorderRH1stDoubleHoleLeftTrill'
-p204
+p202
 S'uniE35A'
-p205
+p203
 sS'recorderRH2ndDoubleHoleLeftHalfClosedRight'
-p206
+p204
 S'uniE33E'
+p205
+sS'bassoonChartThumbsHands'
+p206
+S'uniE1E1'
 p207
-sS'clarinetRH3rdFingerHalfClosedLeft'
-p208
-S'uniE0C6'
-p209
 sS'clarinetRH3rdFingerQuarterClosedRight'
-p210
+p208
 S'uniE0D8'
-p211
+p209
 sS'oboeRH1stFingerClosed'
-p212
+p210
 S'uniE151'
+p211
+sS'recorderRH2ndDoubleHoleLeftTrill'
+p212
+S'uniE35C'
 p213
 sS'bassoonLH3rdFingerThreeQuartersClosed'
 p214
@@ -518,9 +518,9 @@ sS'clarinetLH1stFingerQuarterClosedLeft'
 p226
 S'uniE0CD'
 p227
-sS'saxophoneLH2ndFingerClosed'
+sS'bassoonRHFSharpTrill'
 p228
-S'uniE286'
+S'uniE21C'
 p229
 sS'fluteLH3rdFingerClosed'
 p230
@@ -650,9 +650,9 @@ sS'clarinetLHEFlatClosed'
 p292
 S'uniE0A8'
 p293
-sS'recorderRH2ndDoubleHoleLeftTrill'
+sS'saxophoneBaritoneLHLowAOpen'
 p294
-S'uniE35C'
+S'uniE281'
 p295
 sS'bassoonRHAFlatClosed'
 p296
@@ -922,265 +922,265 @@ sS'bassoonRH2ndFingerTrill'
 p428
 S'uniE218'
 p429
-sS'recorderLHThumbTrill'
+sS'clarinetRH3rdFingerHalfClosedLeft'
 p430
-S'uniE354'
+S'uniE0C6'
 p431
-sS'fluteRH2ndFingerQuarterClosedLeft'
+sS'recorderLHThumbTrill'
 p432
-S'uniE034'
+S'uniE354'
 p433
-sS'bassoonRH2ndFingerRingClosed'
+sS'fluteRH2ndFingerQuarterClosedLeft'
 p434
-S'uniE1EC'
+S'uniE034'
 p435
-sS'recorderRH2ndDoubleHoleLeftQuarterClosedLeft'
+sS'bassoonRH2ndFingerRingClosed'
 p436
-S'uniE348'
+S'uniE1EC'
 p437
-sS'fluteRHEFlatPaddleClosed'
+sS'recorderRH2ndDoubleHoleLeftQuarterClosedLeft'
 p438
-S'uniE013'
+S'uniE348'
 p439
-sS'clarinetLHGSharpAltClosed'
+sS'fluteRHEFlatPaddleClosed'
 p440
-S'uniE0AC'
+S'uniE013'
 p441
-sS'saxophoneRH3rdFingerTrill'
+sS'clarinetLHGSharpAltClosed'
 p442
-S'uniE2B4'
+S'uniE0AC'
 p443
-sS'bassoonRH2ndFingerClosed'
+sS'saxophoneRH3rdFingerTrill'
 p444
-S'uniE1ED'
+S'uniE2B4'
 p445
-sS'clarinetLHFTrill'
+sS'bassoonRH2ndFingerClosed'
 p446
-S'uniE0E2'
+S'uniE1ED'
 p447
-sS'clarinetRHETrill'
+sS'clarinetLHFTrill'
 p448
-S'uniE0EF'
+S'uniE0E2'
 p449
-sS'saxophoneLH1stFingerHalfClosed'
+sS'clarinetRHETrill'
 p450
-S'uniE29A'
+S'uniE0EF'
 p451
-sS'fluteChart'
+sS'saxophoneLH1stFingerHalfClosed'
 p452
-S'uniE000'
+S'uniE29A'
 p453
-sS'recorderLH2ndFingerHalfClosedLeft'
+sS'fluteChart'
 p454
-S'uniE32E'
+S'uniE000'
 p455
-sS'fluteLH2ndFingerTrill'
+sS'recorderLH2ndFingerHalfClosedLeft'
 p456
-S'uniE03F'
+S'uniE32E'
 p457
-sS'fluteRHLowBClosed'
+sS'fluteLH2ndFingerTrill'
 p458
-S'uniE016'
+S'uniE03F'
 p459
-sS'fluteRH3rdFingerQuarterClosedLeft'
+sS'fluteRHLowBClosed'
 p460
-S'uniE035'
+S'uniE016'
 p461
-sS'clarinetRH3rdSideTrill'
+sS'fluteRH3rdFingerQuarterClosedLeft'
 p462
-S'uniE0E7'
+S'uniE035'
 p463
-sS'recorderLH2ndFingerQuarterClosedLeft'
+sS'clarinetRH3rdSideTrill'
 p464
-S'uniE342'
+S'uniE0E7'
 p465
-sS'bassoonLTLowDTrill'
+sS'recorderLH2ndFingerQuarterClosedLeft'
 p466
-S'uniE226'
+S'uniE342'
 p467
-sS'bassoonRHLowGClosed'
+sS'bassoonLTLowDTrill'
 p468
-S'uniE1EF'
+S'uniE226'
 p469
-sS'saxophoneRH3rdFingerClosed'
+sS'bassoonRHLowGClosed'
 p470
-S'uniE296'
+S'uniE1EF'
 p471
-sS'clarinetLHGSharpTrill'
+sS'saxophoneRH3rdFingerClosed'
 p472
-S'uniE0DC'
+S'uniE296'
 p473
-sS'recorderLH2ndFingerTrill'
+sS'clarinetLHGSharpTrill'
 p474
-S'uniE356'
+S'uniE0DC'
 p475
-sS'clarinetLHAClosed'
+sS'recorderLH2ndFingerTrill'
 p476
-S'uniE0A4'
+S'uniE356'
 p477
-sS'clarinetRH2ndFingerRingOnly'
+sS'clarinetLHAClosed'
 p478
-S'uniE0BF'
+S'uniE0A4'
 p479
-sS'recorderRH2ndFingerQuarterClosedLeft'
+sS'clarinetRH2ndFingerRingOnly'
 p480
-S'uniE345'
+S'uniE0BF'
 p481
-sS'oboeLH1stFingerRingOnly'
+sS'recorderRH2ndFingerQuarterClosedLeft'
 p482
-S'uniE15A'
+S'uniE345'
 p483
-sS'clarinetLH2ndFingerTrill'
+sS'oboeLH1stFingerRingOnly'
 p484
-S'uniE0DE'
+S'uniE15A'
 p485
-sS'bassoonLH1stFingerClosed'
+sS'clarinetLH2ndFingerTrill'
 p486
-S'uniE1E3'
+S'uniE0DE'
 p487
-sS'saxophoneLH2ndFingerTrill'
+sS'bassoonLH1stFingerClosed'
 p488
-S'uniE2A4'
+S'uniE1E3'
 p489
-sS'oboeRH1stFingerQuarterClosedLeft'
+sS'saxophoneLH2ndFingerTrill'
 p490
-S'uniE16D'
+S'uniE2A4'
 p491
-sS'oboeRH3rdFingerQuarterClosedLeft'
+sS'oboeRH1stFingerQuarterClosedLeft'
 p492
-S'uniE16F'
+S'uniE16D'
 p493
-sS'saxophoneLHEFlatPalmClosed'
+sS'oboeRH3rdFingerQuarterClosedLeft'
 p494
-S'uniE288'
+S'uniE16F'
 p495
-sS'clarinetLH3rdFingerQuarterClosedLeft'
+sS'saxophoneLHEFlatPalmClosed'
 p496
-S'uniE0CF'
+S'uniE288'
 p497
-sS'recorderRH1stDoubleHoleRightHalfClosedLeft'
+sS'clarinetLH3rdFingerQuarterClosedLeft'
 p498
-S'uniE333'
+S'uniE0CF'
 p499
-sS'bassoonRH1stFingerQuarterClosed'
+sS'recorderRH1stDoubleHoleRightHalfClosedLeft'
 p500
-S'uniE208'
+S'uniE333'
 p501
-sS'oboeLH3rdFingerHalfClosedLeft'
+sS'bassoonRH1stFingerQuarterClosed'
 p502
-S'uniE162'
+S'uniE208'
 p503
-sS'fluteRHGizmoTrill'
+sS'oboeLH3rdFingerHalfClosedLeft'
 p504
-S'uniE04D'
+S'uniE162'
 p505
-sS'fluteLH2ndFingerQuarterClosedRight'
+sS'fluteRHGizmoTrill'
 p506
-S'uniE037'
+S'uniE04D'
 p507
-sS'fluteRHDSharpTrillClosed'
+sS'fluteLH2ndFingerQuarterClosedRight'
 p508
-S'uniE011'
+S'uniE037'
 p509
-sS'fluteKingmaAuxCSharpTrillTrill'
+sS'fluteRHDSharpTrillClosed'
 p510
-S'uniE04F'
+S'uniE011'
 p511
-sS'clarinetRH4thSideClosed'
+sS'fluteKingmaAuxCSharpTrillTrill'
 p512
-S'uniE0B1'
+S'uniE04F'
 p513
-sS'bassoonLH1stFingerThreeQuartersClosed'
+sS'clarinetRH4thSideClosed'
 p514
-S'uniE20A'
+S'uniE0B1'
 p515
-sS'bassoonRTLowFSharpTrill'
+sS'bassoonLH1stFingerThreeQuartersClosed'
 p516
-S'uniE229'
+S'uniE20A'
 p517
-sS'oboeRH1stFingerHalfClosedLeft'
+sS'bassoonRTLowFSharpTrill'
 p518
-S'uniE163'
+S'uniE229'
 p519
-sS'bassoonRH2ndFingerHalfClosed'
+sS'oboeRH1stFingerHalfClosedLeft'
 p520
-S'uniE204'
+S'uniE163'
 p521
-sS'recorderRH2ndFingerQuarterClosedRight'
+sS'bassoonRH2ndFingerHalfClosed'
 p522
-S'uniE34F'
+S'uniE204'
 p523
-sS'oboeLHLowBTrill'
+sS'recorderRH2ndFingerQuarterClosedRight'
 p524
-S'uniE17F'
+S'uniE34F'
 p525
-sS'oboeLHBTrillClosed'
+sS'oboeLHLowBTrill'
 p526
-S'uniE145'
+S'uniE17F'
 p527
-sS'fluteRHEFlatPaddleTrill'
+sS'oboeLHBTrillClosed'
 p528
-S'uniE049'
+S'uniE145'
 p529
-sS'oboeLH1stFingerTrill'
+sS'fluteRHEFlatPaddleTrill'
 p530
-S'uniE177'
+S'uniE049'
 p531
-sS'clarinetLH1stFingerTrill'
+sS'oboeLH1stFingerTrill'
 p532
-S'uniE0DD'
+S'uniE177'
 p533
-sS'saxophoneRHBFlatSideClosed'
+sS'clarinetLH1stFingerTrill'
 p534
-S'uniE291'
+S'uniE0DD'
 p535
-sS'recorderRH1stDoubleHoleLeftHalfClosedRight'
+sS'saxophoneRHBFlatSideClosed'
 p536
-S'uniE33C'
+S'uniE291'
 p537
-sS'oboeLH2ndOctaveClosed'
+sS'recorderRH1stDoubleHoleLeftHalfClosedRight'
 p538
-S'uniE144'
+S'uniE33C'
 p539
-sS'recorderLHThumbHalfClosedRight'
+sS'oboeLH2ndOctaveClosed'
 p540
-S'uniE336'
+S'uniE144'
 p541
-sS'oboeRHDTrillClosed'
+sS'recorderLHThumbHalfClosedRight'
 p542
-S'uniE152'
+S'uniE336'
 p543
-sS'fluteRH3rdFingerHalfClosedRight'
+sS'oboeRHDTrillClosed'
 p544
-S'uniE02F'
+S'uniE152'
 p545
-sS'fluteKingmaSystem'
+sS'fluteRH3rdFingerHalfClosedRight'
 p546
-S'uniE005'
+S'uniE02F'
 p547
-sS'fluteLH3rdFingerHalfClosedLeft'
+sS'fluteKingmaSystem'
 p548
-S'uniE026'
+S'uniE005'
 p549
-sS'oboeRHLowCTrill'
+sS'fluteLH3rdFingerHalfClosedLeft'
 p550
-S'uniE18B'
+S'uniE026'
 p551
-sS'oboeLH2ndOctaveTrill'
+sS'oboeRHLowCTrill'
 p552
-S'uniE178'
+S'uniE18B'
 p553
-sS'bassoonChart'
+sS'oboeLH2ndOctaveTrill'
 p554
-S'uniE1E0'
+S'uniE178'
 p555
-sS'oboeRH2ndFingerHalfClosedLeft'
+sS'bassoonChart'
 p556
-S'uniE164'
+S'uniE1E0'
 p557
-sS'oboeLHCSharpTrillClosed'
+sS'oboeRH2ndFingerHalfClosedLeft'
 p558
-S'uniE148'
+S'uniE164'
 p559
 sS'oboeRH3rdFingerHalfClosedLeft'
 p560
@@ -1510,9 +1510,9 @@ sS'clarinetBassEFlatTrill'
 p722
 S'uniE0F1'
 p723
-sS'bassoonChartThumbsHands'
+sS'fluteLH2ndFingerHalfClosedRight'
 p724
-S'uniE1E1'
+S'uniE02B'
 p725
 sS'recorderRH2ndDoubleHoleRightQuarterClosedRight'
 p726
@@ -1562,9 +1562,9 @@ sS'fluteLHGSharpClosed'
 p748
 S'uniE00B'
 p749
-sS'fluteLH2ndFingerHalfClosedRight'
+sS'saxophoneRH2ndFingerTrill'
 p750
-S'uniE02B'
+S'uniE2B2'
 p751
 sS'clarinetRH2ndFingerQuarterClosedRight'
 p752
@@ -1614,9 +1614,9 @@ sS'clarinetBassEFlatOpen'
 p774
 S'uniE0A1'
 p775
-sS'bassoonRHFSharpTrill'
+sS'oboeLHCSharpTrillClosed'
 p776
-S'uniE21C'
+S'uniE148'
 p777
 sS'bassoonLTLowBFlatTrill'
 p778
@@ -1877,17 +1877,17 @@ sS'openTypeNameDescription'
 p903
 S'This font is licensed under the SIL Open Font License (http://scripts.sil.org/OFL).'
 p904
-sS'openTypeNameLicense'
+sS'openTypeOS2TypoDescender'
 p905
-S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
+I-2012
+sS'openTypeNameLicense'
 p906
-sS'copyright'
-p907
 S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
+p907
+sS'copyright'
 p908
-sS'openTypeOS2WidthClass'
+S'Copyright \\xc2\\xa9 2014, Steinberg Media Technologies GmbH (http://www.steinberg.net/) Copyright \\xc2\\xa9 2019, Eduardo de Moura Rodrigues (tecnyzer@gmail.com).This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007-----------------------------------------------------------PREAMBLEThe goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others.The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.DEFINITIONS\"Font Software\" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This mayinclude source files, build scripts and documentation.\"Reserved Font Name\" refers to any names specified as such after the copyright statement(s).\"Original Version\" refers to the collection of Font Software components as distributed by the Copyright Holder(s).\"Modified Version\" refers to any derivative made by adding to, deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.\"Author\" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.PERMISSION & CONDITIONSPermission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.TERMINATIONThis license becomes null and void if any of the above conditions are not met.DISCLAIMERTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.'
 p909
-I5
 sS'openTypeOS2UnicodeRanges'
 p910
 (lp911
@@ -2065,7 +2065,7 @@ NameList: AGL For New Fonts
 DisplaySize: -128
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 488 8 2
+WinInfo: 96 8 2
 BeginPrivate: 7
 BlueFuzz 1 1
 BlueScale 8 0.039625
@@ -2079,7 +2079,7 @@ Grid
 -500 857.5 m 0
  1500 857.5 l 1024
 EndSplineSet
-BeginChars: 501 500
+BeginChars: 502 501
 
 StartChar: uniE000
 Encoding: 1 57344 0
@@ -4864,18 +4864,18 @@ GlyphClass: 2
 LayerCount: 2
 Fore
 SplineSet
-87 178 m 257
- 67 178 51 162 51 142 c 257
- 51 123 67 107 87 107 c 257
- 106 107 122 123 122 142 c 257
- 122 162 106 178 87 178 c 257
- 87 178 l 257
-87 165 m 257
- 99 165 109 155 109 143 c 257
- 109 130 99 120 87 120 c 257
- 74 120 64 130 64 143 c 257
- 64 155 74 165 87 165 c 257
- 87 165 l 257
+87 178 m 261
+ 67 178 51 162 51 142 c 261
+ 51 123 67 107 87 107 c 261
+ 106 107 122 123 122 142 c 261
+ 122 162 106 178 87 178 c 261
+ 87 178 l 261
+87 165 m 261
+ 99 165 109 155 109 143 c 261
+ 109 130 99 120 87 120 c 261
+ 74 120 64 130 64 143 c 261
+ 64 155 74 165 87 165 c 261
+ 87 165 l 261
 EndSplineSet
 Validated: 5
 EndChar
@@ -13321,13 +13321,12 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-196 248 m 260
- 167 248 144 271 144 300 c 260
- 144 329 167 352 196 352 c 260
- 225 352 248 329 248 300 c 260
- 248 271 225 248 196 248 c 260
+196 248 m 256
+ 167 248 144 271 144 300 c 256
+ 144 329 167 352 196 352 c 256
+ 225 352 248 329 248 300 c 256
+ 248 271 225 248 196 248 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE3D6
@@ -13340,13 +13339,12 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-196 124 m 260
- 167 124 144 147 144 176 c 260
- 144 205 167 228 196 228 c 260
- 225 228 248 205 248 176 c 260
- 248 147 225 124 196 124 c 260
+196 124 m 256
+ 167 124 144 147 144 176 c 256
+ 144 205 167 228 196 228 c 256
+ 225 228 248 205 248 176 c 256
+ 248 147 225 124 196 124 c 256
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: uniE3D7
@@ -13359,11 +13357,11 @@ Flags: H
 LayerCount: 2
 Fore
 SplineSet
-196 0 m 256
- 167 0 144 23 144 52 c 256
- 144 81 167 104 196 104 c 256
- 225 104 248 81 248 52 c 256
- 248 23 225 0 196 0 c 256
+196 0 m 260
+ 167 0 144 23 144 52 c 260
+ 144 81 167 104 196 104 c 260
+ 225 104 248 81 248 52 c 260
+ 248 23 225 0 196 0 c 260
 EndSplineSet
 Validated: 1
 EndChar
@@ -13606,67 +13604,6 @@ Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-202 34 m 1
- 202 0 l 1
- 190 0 l 1
- 190 34 l 1
- 156 34 l 1
- 156 46 l 1
- 190 46 l 1
- 190 80 l 1
- 202 80 l 1
- 202 46 l 1
- 236 46 l 1
- 236 34 l 1
- 202 34 l 1
-EndSplineSet
-EndChar
-
-StartChar: uniE3F0
-Encoding: 458 58352 457
-Width: 0
-VWidth: 0
-Flags: HW
-LayerCount: 2
-Fore
-SplineSet
-247 34 m 1
- 247 0 l 1
- 235 0 l 1
- 235 34 l 1
- 201 34 l 1
- 201 46 l 1
- 235 46 l 1
- 235 80 l 1
- 247 80 l 1
- 247 46 l 1
- 281 46 l 1
- 281 34 l 1
- 247 34 l 1
-157 34 m 1
- 157 0 l 1
- 145 0 l 1
- 145 34 l 1
- 111 34 l 1
- 111 46 l 1
- 145 46 l 1
- 145 80 l 1
- 157 80 l 1
- 157 46 l 1
- 191 46 l 1
- 191 34 l 1
- 157 34 l 1
-EndSplineSet
-EndChar
-
-StartChar: uniE3F1
-Encoding: 459 58353 458
-Width: 0
-VWidth: 0
-Flags: HW
-LayerCount: 2
-Fore
-SplineSet
 196 772 m 261
  225 772 248 795 248 824 c 256
  248 853 225 876 196 876 c 261
@@ -13674,8 +13611,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3F2
-Encoding: 460 58354 459
+StartChar: uniE3F0
+Encoding: 458 58352 457
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13689,8 +13626,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3F3
-Encoding: 461 58355 460
+StartChar: uniE3F1
+Encoding: 459 58353 458
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13704,8 +13641,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3F4
-Encoding: 462 58356 461
+StartChar: uniE3F2
+Encoding: 460 58354 459
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13719,8 +13656,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3F5
-Encoding: 463 58357 462
+StartChar: uniE3F3
+Encoding: 461 58355 460
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13734,8 +13671,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3F6
-Encoding: 464 58358 463
+StartChar: uniE3F4
+Encoding: 462 58356 461
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13749,8 +13686,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3F7
-Encoding: 465 58359 464
+StartChar: uniE3F5
+Encoding: 463 58357 462
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13764,8 +13701,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3FD
-Encoding: 466 58365 465
+StartChar: uniE3F6
+Encoding: 464 58358 463
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13779,8 +13716,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3FE
-Encoding: 467 58366 466
+StartChar: uniE3F7
+Encoding: 465 58359 464
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13794,8 +13731,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE3FF
-Encoding: 468 58367 467
+StartChar: uniE3FD
+Encoding: 466 58365 465
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13809,8 +13746,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE400
-Encoding: 469 58368 468
+StartChar: uniE3FE
+Encoding: 467 58366 466
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13824,8 +13761,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE401
-Encoding: 470 58369 469
+StartChar: uniE3FF
+Encoding: 468 58367 467
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13839,8 +13776,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE402
-Encoding: 471 58370 470
+StartChar: uniE400
+Encoding: 469 58368 468
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13854,8 +13791,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE403
-Encoding: 472 58371 471
+StartChar: uniE401
+Encoding: 470 58369 469
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13869,8 +13806,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE404
-Encoding: 473 58372 472
+StartChar: uniE402
+Encoding: 471 58370 470
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13884,8 +13821,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE405
-Encoding: 474 58373 473
+StartChar: uniE403
+Encoding: 472 58371 471
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13899,8 +13836,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE406
-Encoding: 475 58374 474
+StartChar: uniE404
+Encoding: 473 58372 472
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13914,8 +13851,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE407
-Encoding: 476 58375 475
+StartChar: uniE405
+Encoding: 474 58373 473
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13929,8 +13866,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE40D
-Encoding: 477 58381 476
+StartChar: uniE406
+Encoding: 475 58374 474
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13944,8 +13881,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE40E
-Encoding: 478 58382 477
+StartChar: uniE407
+Encoding: 476 58375 475
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13959,8 +13896,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE40F
-Encoding: 479 58383 478
+StartChar: uniE40D
+Encoding: 477 58381 476
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13974,8 +13911,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE410
-Encoding: 480 58384 479
+StartChar: uniE40E
+Encoding: 478 58382 477
 Width: 0
 VWidth: 0
 Flags: HW
@@ -13989,8 +13926,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE411
-Encoding: 481 58385 480
+StartChar: uniE40F
+Encoding: 479 58383 478
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14004,8 +13941,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE412
-Encoding: 482 58386 481
+StartChar: uniE410
+Encoding: 480 58384 479
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14019,8 +13956,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE413
-Encoding: 483 58387 482
+StartChar: uniE411
+Encoding: 481 58385 480
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14034,8 +13971,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE414
-Encoding: 484 58388 483
+StartChar: uniE412
+Encoding: 482 58386 481
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14049,8 +13986,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE415
-Encoding: 485 58389 484
+StartChar: uniE413
+Encoding: 483 58387 482
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14064,8 +14001,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE416
-Encoding: 486 58390 485
+StartChar: uniE414
+Encoding: 484 58388 483
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14079,8 +14016,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE417
-Encoding: 487 58391 486
+StartChar: uniE415
+Encoding: 485 58389 484
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14094,8 +14031,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE41D
-Encoding: 488 58397 487
+StartChar: uniE416
+Encoding: 486 58390 485
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14109,8 +14046,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE41E
-Encoding: 489 58398 488
+StartChar: uniE417
+Encoding: 487 58391 486
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14124,8 +14061,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE41F
-Encoding: 490 58399 489
+StartChar: uniE41D
+Encoding: 488 58397 487
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14146,8 +14083,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE420
-Encoding: 491 58400 490
+StartChar: uniE41E
+Encoding: 489 58398 488
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14168,8 +14105,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE421
-Encoding: 492 58401 491
+StartChar: uniE41F
+Encoding: 490 58399 489
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14190,8 +14127,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE422
-Encoding: 493 58402 492
+StartChar: uniE420
+Encoding: 491 58400 490
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14212,8 +14149,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE423
-Encoding: 494 58403 493
+StartChar: uniE421
+Encoding: 492 58401 491
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14234,8 +14171,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE424
-Encoding: 495 58404 494
+StartChar: uniE422
+Encoding: 493 58402 492
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14256,8 +14193,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE425
-Encoding: 496 58405 495
+StartChar: uniE423
+Encoding: 494 58403 493
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14278,8 +14215,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE426
-Encoding: 497 58406 496
+StartChar: uniE424
+Encoding: 495 58404 494
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14300,8 +14237,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE427
-Encoding: 498 58407 497
+StartChar: uniE425
+Encoding: 496 58405 495
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14322,8 +14259,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uniE42D
-Encoding: 499 58412 498
+StartChar: uniE426
+Encoding: 497 58406 496
 Width: 0
 VWidth: 0
 Flags: HW
@@ -14344,6 +14281,52 @@ SplineSet
 EndSplineSet
 EndChar
 
+StartChar: uniE427
+Encoding: 498 58407 497
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+143 0 m 260
+ 141 0 141 1 140 2 c 260
+ 139 3 138 3 138 4 c 260
+ 138 5 139 7 140 8 c 262
+ 246 112 l 262
+ 246 113 247 113 248 113 c 260
+ 249 113 250 113 251 112 c 260
+ 252 111 252 110 252 109 c 260
+ 252 108 252 108 251 107 c 262
+ 146 2 l 262
+ 145 1 144 0 143 0 c 260
+EndSplineSet
+EndChar
+
+StartChar: uniE42D
+Encoding: 499 58412 498
+Width: 0
+VWidth: 0
+Flags: HW
+LayerCount: 2
+Fore
+SplineSet
+202 34 m 5
+ 202 0 l 5
+ 190 0 l 5
+ 190 34 l 5
+ 156 34 l 5
+ 156 46 l 5
+ 190 46 l 5
+ 190 80 l 5
+ 202 80 l 5
+ 202 46 l 5
+ 236 46 l 5
+ 236 34 l 5
+ 202 34 l 5
+EndSplineSet
+EndChar
+
 StartChar: uniE42E
 Encoding: 500 58413 499
 Width: 0
@@ -14352,17 +14335,75 @@ Flags: HW
 LayerCount: 2
 Fore
 SplineSet
-143 0 m 256
- 141 0 141 1 140 2 c 256
- 139 3 138 3 138 4 c 256
- 138 5 139 7 140 8 c 258
- 246 112 l 258
- 246 113 247 113 248 113 c 256
- 249 113 250 113 251 112 c 256
- 252 111 252 110 252 109 c 256
- 252 108 252 108 251 107 c 258
- 146 2 l 258
- 145 1 144 0 143 0 c 256
+247 34 m 5
+ 247 0 l 5
+ 235 0 l 5
+ 235 34 l 5
+ 201 34 l 5
+ 201 46 l 5
+ 235 46 l 5
+ 235 80 l 5
+ 247 80 l 5
+ 247 46 l 5
+ 281 46 l 5
+ 281 34 l 5
+ 247 34 l 5
+157 34 m 5
+ 157 0 l 5
+ 145 0 l 5
+ 145 34 l 5
+ 111 34 l 5
+ 111 46 l 5
+ 145 46 l 5
+ 145 80 l 5
+ 157 80 l 5
+ 157 46 l 5
+ 191 46 l 5
+ 191 34 l 5
+ 157 34 l 5
+EndSplineSet
+EndChar
+
+StartChar: uniE42F
+Encoding: 501 58414 500
+Width: 0
+VWidth: 0
+Flags: HWO
+LayerCount: 2
+Fore
+SplineSet
+179.817572099 15.1092236467 m 2
+ 177.291854441 16.1494563786 174.917630312 17.4344321234 172.71977297 18.9392776208 c 2
+ 212.659913221 88.3434557617 l 2
+ 215.11683956 87.2085254278 217.441242052 85.8312566606 219.601981913 84.2427882426 c 2
+ 179.817572099 15.1092236467 l 2
+212.766187845 15.5445231402 m 1
+ 235.835312824 55.6318550711 l 2
+ 235.94430099 54.4352208402 236 53.2237991989 236 52 c 0
+ 236 35.2493604506 226.452720878 21.6811472753 212.766187845 15.5445231402 c 1
+196 104 m 257
+ 167 104 144 81 144 52 c 257
+ 144 23 167 0 196 0 c 257
+ 225 0 248 23 248 52 c 257
+ 248 81 225 104 196 104 c 257
+160.242442114 70.2409649852 m 2
+ 162.595325858 74.3295826392 l 2
+ 166.847820607 80.792026923 172.95430765 85.9221455821 180.313624115 88.9548222324 c 1
+ 156.257751058 47.1528133143 l 2
+ 156.087265555 48.7350455313 156 50.3521229619 156 52 c 0
+ 156 58.5596337654 157.511341978 64.7636576537 160.242442114 70.2409649852 c 2
+189.958388218 12.4031008378 m 2
+ 227.146740808 77.0254840277 l 2
+ 229.048728696 74.6656099101 230.689335613 72.0873828854 232.023480451 69.335884063 c 2
+ 199.093286569 12.1129242019 l 2
+ 198.072126639 12.0380293512 197.040537361 12 196 12 c 0
+ 193.935116114 12 191.918592291 12.1370201755 189.958388218 12.4031008378 c 2
+193.730216386 91.9410317528 m 2
+ 194.479933949 91.98017332 195.236662528 92 196 92 c 0
+ 198.294521038 92 200.54553111 91.8042006565 202.737147086 91.4284851007 c 2
+ 165.045009248 25.9306718077 l 2
+ 163.125299282 28.2419184356 161.474254604 30.7939608715 160.128138528 33.5505358032 c 2
+ 193.730216386 91.9410317528 l 2
 EndSplineSet
 EndChar
 EndChars
