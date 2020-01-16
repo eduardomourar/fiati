@@ -17,19 +17,10 @@
       <point x="225" y="524"/>
     </contour>
     <contour>
-      <point x="215" y="616" type="move"/>
-    </contour>
-    <contour>
-      <point x="240" y="574" type="move"/>
-    </contour>
-    <contour>
       <point x="174" y="614" type="line"/>
       <point x="161" y="607"/>
       <point x="152" y="593"/>
       <point x="152" y="576" type="curve"/>
-    </contour>
-    <contour>
-      <point x="152" y="576" type="move"/>
     </contour>
     <contour>
       <point x="186" y="619" type="curve"/>
