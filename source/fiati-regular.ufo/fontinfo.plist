@@ -24,7 +24,7 @@
     </dict>
   </array>
   <key>openTypeHeadCreated</key>
-  <string>2020/01/16 22:26:41</string>
+  <string>2023/10/31 08:48:35</string>
   <key>openTypeHheaAscender</key>
   <integer>2012</integer>
   <key>openTypeHheaDescender</key>
@@ -52,7 +52,7 @@
   <key>openTypeNameSampleText</key>
   <string></string>
   <key>openTypeNameUniqueID</key>
-  <string>Steinberg Media Technologies GmbH: Fiati Regular: 2020</string>
+  <string>Steinberg Media Technologies GmbH: Fiati Regular: 2023</string>
   <key>openTypeNameVersion</key>
   <string>Version 0.301</string>
   <key>openTypeOS2CodePageRanges</key>
@@ -72,6 +72,10 @@
     <integer>0</integer>
     <integer>0</integer>
     <integer>0</integer>
+  </array>
+  <key>openTypeOS2Selection</key>
+  <array>
+    <integer>7</integer>
   </array>
   <key>openTypeOS2StrikeoutPosition</key>
   <integer>250</integer>
