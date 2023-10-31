@@ -8,59 +8,27 @@ on:
 
 jobs:
   release:
-    runs-on: ubuntu-18.04
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/silnrsi/smith:latest
+      volumes:
+        - /home/runner/work/_temp/_github_home/smith:/smith
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@master
-      - name: Install smith toolchain
-        id: install-smith
+      - uses: actions/checkout@v7
+      - name: Configure / build / release
         run: |
-          sudo add-apt-repository -sy ppa:silnrsi/smith-py3
-          sudo add-apt-repository -sy ppa:fontforge/fontforge
-          sudo add-apt-repository -y ppa:jonathonf/texlive-2019
-          sudo add-apt-repository -y ppa:git-core/ppa
-          sudo apt-get update -qy
-          sudo apt-get remove *php* *mono* *dotnet* -y
-          sudo apt-get autoremove -y
-          sudo apt-get upgrade -qy
-          sudo apt-get install python3-pip python3-setuptools git zip -y
-          sudo pip3 install --upgrade git+https://github.com/googlefonts/fontbakery.git@master#egg=fontbakery
-          sudo apt-get install libjson-perl libtext-csv-perl libharfbuzz-bin -y
-          sudo apt-get install smith-font -y --no-install-recommends
-      - name: Configure / build / test / release
-        id: build-font
-        run: |
-          ./preflight
-          smith version
-          smith configure
-          smith build
-          smith test
-          smith ttfcheck
-          smith fontlint
-          # smith zip
-          # smith release
-          cp ./*.txt results/
-          cd ./results
-          zip -R ./releases/fiati.zip "*.txt" "*.otf" "*.ttf" "*.woff"
+          chmod +x ./run.sh
+          ./run.sh --release
       - name: Get the version
         id: get_version
         run: echo ::set-output name=VERSION::${GITHUB_REF#refs/tags/}
       - name: Create Release
-        id: create_release
-        uses: actions/create-release@v1.0.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: softprops/action-gh-release@v3
         with:
-          tag_name: ${{ github.ref }}
-          release_name: Release ${{ steps.get_version.outputs.VERSION }}
+          name: Release ${{ steps.get_version.outputs.VERSION }}
           draft: false
           prerelease: true
-      - name: Upload Release Asset
-        id: upload-release-asset 
-        uses: actions/upload-release-asset@v1.0.1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./results/releases/fiati.zip
-          asset_name: fiat-${{ steps.get_version.outputs.VERSION }}.zip
-          asset_content_type: application/zip
+          files: |
+            /smith/results/releases/fiati-*.zip
