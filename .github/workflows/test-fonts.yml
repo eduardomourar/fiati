@@ -10,25 +10,23 @@ jobs:
     container:
       image: ghcr.io/silnrsi/smith:latest
       volumes:
-        - /home/runner/work/_temp:/smith
+        - /home/runner/work/_temp/_github_home/smith:/smith
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Install smith toolchain
         id: install-smith
         run: |
-          sudo apt-get update -qy
-          sudo apt-get install -qy --no-install-recommends fontforge
-          sudo pip3 install fontbakery
+          apt-get update -qy
+          apt-get install -qy --no-install-recommends fontforge
+          pip3 install fontbakery
       - name: Configure / build / test
         id: build-font
         run: |
-          cp -R source/* tests/* preflight run.sh wscript /smith/
-          cd /smith
           chmod +x ./run.sh
           ./run.sh --test
       - name: Upload artifacts
         id: upload-artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v7
         with:
           name: artifacts
           path: /smith/results
