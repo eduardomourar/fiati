@@ -21,9 +21,7 @@ jobs:
           pip3 install fontbakery
       - name: Configure / build / test
         id: build-font
-        run: |
-          chmod +x ./run.sh
-          ./run.sh --test
+        run: python3 run.py --test
       - name: Upload artifacts
         id: upload-artifacts
         uses: actions/upload-artifact@v7

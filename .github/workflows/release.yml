@@ -1,0 +1,55 @@
+---
+name: release
+
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
+      tag_name: ${{ steps.release.outputs.tag_name }}
+    steps:
+      - uses: googleapis/release-please-action@v5
+        id: release
+        with:
+          config-file: .github/release-please-config.json
+          manifest-file: .github/release-please-manifest.json
+
+  build-and-release:
+    needs: [release-please]
+    if: ${{ needs.release-please.outputs.release_created }}
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/silnrsi/smith:latest
+      volumes:
+        - /home/runner/work/_temp/_github_home/smith:/smith
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Configure / build / release
+        run: python3 run.py --release
+      - name: Commit stamped UFO version
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add source/fiati-regular.ufo/fontinfo.plist source/fiati-regular.ufo/lib.plist
+          git commit -m "chore: stamp UFO version for ${{ needs.release-please.outputs.tag_name }}"
+          git push origin HEAD:main
+      - name: Publish release assets
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ needs.release-please.outputs.tag_name }}
+          prerelease: true
+          files: |
+            /smith/results/releases/fiati-*.zip
