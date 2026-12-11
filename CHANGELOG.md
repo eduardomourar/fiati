@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.4.0](https://github.com/eduardomourar/fiati/compare/v0.3.1...v0.4.0) (2026-12-11)
+
+
+### Features
+
+* set 1-unit advance width on all glyphs for musescore 3.7+ ([#13](https://github.com/eduardomourar/fiati/issues/13)) ([3c24e59](https://github.com/eduardomourar/fiati/commit/3c24e5950a6ef66f78babe719c8e1f2086c439f2))
+
+
+### Bug Fixes
+
+* linting issues in glyph files ([9951bfe](https://github.com/eduardomourar/fiati/commit/9951bfe1ffbeee179925504d59d18b483ca4886c))
+
 ## [0.3.1](https://github.com/eduardomourar/fiati/compare/v0.3.0...v0.3.1) (2020-01-17)
 
 
