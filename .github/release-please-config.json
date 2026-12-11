@@ -5,17 +5,7 @@
       "changelog-path": "CHANGELOG.md",
       "bump-minor-pre-major": true,
       "bump-patch-for-minor-pre-major": false,
-      "prerelease": true,
-      "extra-files": [
-        {
-          "type": "generic",
-          "path": "source/fiati-regular.ufo/fontinfo.plist"
-        },
-        {
-          "type": "generic",
-          "path": "source/fiati-regular.ufo/lib.plist"
-        }
-      ]
+      "prerelease": true
     }
   }
 }
