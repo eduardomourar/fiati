@@ -8,8 +8,8 @@
       <point x="205" y="985" type="line"/>
       <point x="205" y="985"/>
       <point x="205" y="895"/>
-      <point x="205" y="887" type="curve"/>
-      <point x="205" y="876" type="line"/>
+      <point x="205" y="887" type="curve" smooth="yes"/>
+      <point x="205" y="876" type="line" smooth="yes"/>
       <point x="205" y="872"/>
       <point x="205" y="868"/>
       <point x="204" y="865" type="curve" smooth="yes"/>

@@ -70,7 +70,7 @@ Usage notes for Fiati
 
 Unicode Character Data
 ======================
-Each glyph name and the corresponding hexadecimal code can be found in the source/glyph_data.csv file in this repository (https://github.com/eduardomourar/fiati/blob/master/source/glyph_data.csv). 
+Each glyph name and the corresponding hexadecimal code can be found in the source/glyph_data.csv file in this repository (https://github.com/eduardomourar/fiati/blob/main/source/glyph_data.csv). 
 
 Scale factor
 ============
@@ -78,9 +78,9 @@ Fiati is scaled such that the height of a five-line staff (e.g. U+E014 in Bravur
 
 Zero-width characters
 =====================
-Symbols in Fiati have zero width to allow other musical symbols to be printed on top of them.
+Symbols in Fiati have a near-zero advance width (1 unit, 1/1000 em) so other musical symbols can be printed on top of them. Earlier versions used a true zero width, but MuseScore 3.7 and 4.x do not draw zero-width glyphs.
 
-All glyphs have zero side-bearings, i.e. the advance width of each glyph is exactly equal to the bounding box of its symbol.
+Apps that stack symbols may drift by up to 1/1000 em per glyph; apps that round advances to whole pixels may shift by up to 1 pixel.
 
 Space characters
 ================

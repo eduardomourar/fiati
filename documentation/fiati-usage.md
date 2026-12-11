@@ -1,7 +1,5 @@
 # An introduction to using Fiati
 
-_Version 0.301, 17 January 2020_
-
 Fiati is a font containing musical symbols intended for use in text-based applications such as word processors, text editors, desktop publishers and musical scoring software.
 
 Fiati is licensed under the [SIL Open Font License][1], which means it is free to use, redistribute, and modify, but please do respect the conditions set out in the license.
@@ -72,9 +70,9 @@ Fiati is scaled such that the height of a five-line staff (e.g. U+E014) from the
 
 ### Zero-width characters
 
-Symbols in Fiati have zero width to allow other musical symbols to be printed on top of them.
+Symbols in Fiati have a near-zero advance width (1 unit, 1/1000 em) so other musical symbols can be printed on top of them. Earlier versions used a true zero width, but MuseScore 3.7 and 4.x do not draw zero-width glyphs.
 
-All glyphs have zero side-bearings, i.e. the advance width of each glyph is exactly equal to the bounding box of its symbol.
+Apps that stack symbols may drift by up to 1/1000 em per glyph; apps that round advances to whole pixels may shift by up to 1 pixel.
 
 ### Space characters
 
@@ -90,4 +88,4 @@ Detailed technical support is not available for the use of Fiati, but if you enc
 [2]: http://scripts.sil.org/cms/scripts/page.php?item_id=inputtoollinks 'SIL Unicode input resources'
 [3]: http://helpingthings.com/index.php/insert-unicode-characters 'CatchChar'
 [4]: http://www.babelstone.co.uk/Software/BabelMap.html 'BabelMap'
-[5]: https://github.com/eduardomourar/fiati/blob/master/source/glyph_data.csv 'source/glyph_data.csv'
+[5]: https://github.com/eduardomourar/fiati/blob/main/source/glyph_data.csv 'source/glyph_data.csv'
