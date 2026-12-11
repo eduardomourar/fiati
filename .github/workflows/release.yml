@@ -41,6 +41,7 @@ jobs:
         run: python3 run.py --release
       - name: Commit stamped UFO version
         run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add source/fiati-regular.ufo/fontinfo.plist source/fiati-regular.ufo/lib.plist
