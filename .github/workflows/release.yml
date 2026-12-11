@@ -54,3 +54,63 @@ jobs:
           prerelease: true
           files: |
             /smith/results/releases/fiati-*.zip
+      - name: Upload font artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: fiati-fonts
+          path: /smith/results/releases/fiati-*.zip
+
+  publish-oci:
+    needs: [release-please, build-and-release]
+    if: ${{ needs.release-please.outputs.release_created }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: fiati-fonts
+          path: artifact
+      - name: Extract release zip
+        run: |
+          mkdir -p fonts
+          unzip -q artifact/fiati-*.zip -d extracted
+          mv extracted/*/* fonts/
+      - uses: docker/setup-qemu-action@v4
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Write font image Dockerfile
+        run: |
+          cat > Dockerfile.fonts <<'EOF'
+          FROM scratch
+          COPY fonts/ /
+          EOF
+      - name: Compute Docker tags
+        id: docker_tags
+        env:
+          TAG_NAME: ${{ needs.release-please.outputs.tag_name }}
+        run: |
+          VERSION="${TAG_NAME#v}"
+          MAJOR="${VERSION%%.*}"
+          MINOR="${VERSION%.*}"
+          {
+            echo "version=$VERSION"
+            echo "major=$MAJOR"
+            echo "minor=$MINOR"
+          } >> "$GITHUB_OUTPUT"
+      - uses: docker/build-push-action@v7
+        with:
+          context: .
+          file: Dockerfile.fonts
+          push: true
+          platforms: linux/amd64,linux/arm64
+          tags: |
+            ghcr.io/${{ github.repository }}:${{ steps.docker_tags.outputs.version }}
+            ghcr.io/${{ github.repository }}:${{ steps.docker_tags.outputs.minor }}
+            ghcr.io/${{ github.repository }}:${{ steps.docker_tags.outputs.major }}
+            ghcr.io/${{ github.repository }}:latest
