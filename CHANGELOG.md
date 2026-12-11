@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/eduardomourar/fiati/compare/v0.4.0...v0.4.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* register safe.directory before committing stamped UFO version ([4179192](https://github.com/eduardomourar/fiati/commit/4179192e04e6f15766a59c4cd037319817f28c32))
+
 ## [0.4.0](https://github.com/eduardomourar/fiati/compare/v0.3.1...v0.4.0) (2026-12-11)
 
 
